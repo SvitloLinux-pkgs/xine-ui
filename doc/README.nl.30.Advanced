@@ -1,0 +1,13 @@
+Meer geavanceerd gebruik van xine zal worden besproken in aparte documenten waarnaar we van hier verwijzen:
+
+Voor het gebruik van xine vanaf de commandoregel of het aansturen over een netwerk, raden wij u aansturen
+om de manpages van xine en xine-remote te lezen.
+
+Voor het kijken naar DVB (Digital Video Broadcast) televisie met xine, moet u 
+de instructies volgen die beschreven worden in README.dvb in de map "doc" van xine-lib.
+
+Om uw DXR3 of Hollywood+ MPEG decoder kaart met xine te gebruiken, raden wij u aan om het bestand
+README.dxr3 in de map "doc"van xine-lib te lezen.
+
+Om audio CD's of DVD's over een netwerk te spelen, raden wij u aan om het bestand README.network_dvd in de map
+"doc"van xine-lib te lezen.

@@ -1,0 +1,58 @@
+VCD staat voor "Video Compact Disc" en is eigenlijk een CD waarop
+bewegende afbeeldingen en geluid staat. xine kan deze en die met een hogere kwaliteit
+SVCDs, XVCDs en XSVCD afspelen. Afspelen is zowel mogelijk van een fysieke disk als van
+een image op uw harde schijf.
+
+Eerst moeten enige termen duidelijk gemaakt worden:
+
+"Tracks" corresponderen met continue niet-overlappende secties van de CD disk, en
+de verzameling tracks tezamen vormt de complete CD. De CD specificatie-standaards zeggen
+dat tussen de tracks er een 150-sector ruimte moet zijn.
+
+In het algemeen gebruiken we de eerste track niet, welke we "Track 0" zouden moeten noemen,
+maar andere programma's zoals VCDimager, cdinfo, en de CD-lees wereld noemen dit meestal "Track 1".
+Op deze eerste track staat meestal een in ISO 9660-formaat bestandssysteem
+met metadata dat beschrijft wat op de CD staat. Er kunnen ook "segmenten" of
+kleine MPEGs aanwezig zijn die meestal voor still frames en menu's worden gebruikt.
+Behalve de segmenten die slechts kleine stukjes van track 0 beslaan, heeft het geen zin om te proberen om
+ te proberen om track 0 (of track 1 afhankelijk van hoe u wilt tellen) af te "spelen".
+Het lijkt normaal te zijn om het het eerste ding dat u wilt afspelen "track
+1" te noemen (wat eigenlijk voor alle anderen track 2 is).
+
+Er zijn twee andere units die deze plugin gebruikt. Een noemen we een "entry". Dit is
+een startpunt van een track dat kan ook het het begin van een track zijn, en als een
+entry naar het begin van een track wijst, dan is dit het equivalent van het luisteren
+naar een track. Video CD's hebben echter vaak meerdere entry points voor een track.
+Logisch gesproken komt dit overeen met een "Hoofdstuk" of "Scene" van een grotere ononderbroken
+unit. U zal wellicht denken dat een CD "track" voor dit doel kan dienen waarbij een collectie
+tracks te samen een werk of een film maken. Helaas is er een "track pregap" gat tussen
+tracks die verschijnen als een gat met stilte als hardware players van de ene track naar de volgende track gaat -
+iets wat niet hoeft te gebeuren bij het omschakelen tussen entries omdat in het echt er geen gat is.
+
+Een andere unit die we gebruiken wordt een "segment" genoemd. Deze wordt gebruikt in menu's en still
+frames. Een menu hoeft geen bijbehorende still-frame te hebben; Een menu
+kan wellicht een korte herhalende filmclip hebben. De specificaties van Video CD 
+staan still frames toe die een hogere resolutie hebben dan motion clips.
+Track 0 kan meerdere segmenten hebben.
+
+Een "afspeellijst item" (ook een "list id of LID genoemd) combineert "entries" en
+"segments" en "tracks" samen met wat navigatie logica. "Playback Control"
+is het eenvoudig starten van het afspelen van een item op een bepaalde afspeelijst, en tenzij anders
+opgegeven, zal u starten met het afspeel-item die we P1 noemen.
+
+Bij het afspelen van een VideoCD, begrijpt xine numerieke invoer
+zodat u dit kan gebruiken voor de selectie van entries, tracks, segments of afspeelijst-selecties.
+U kunt naar een dergelijk logisch item omschakelen door het gewenste getal in te voeren
+ en daarna op de "Enter"-toets te drukken.
+ (Dit is met de standaard keymapping.)
+
+Om naar het volgende of het vorige item te gaan, kunt u de PgUp (cijfertoets 9) en PgDn
+(cijfertoets 3) toetsen gebruiken. U kunt dit vooraf laten gaan door een cijfer en dit zal hetzelfde effect hebben
+ als de functie hetzelfde aantal keren indrukken. Bijvoorbeeld, het invoeren
+van "2 PgDn" (dat is de 2-toets gevolgt door de PgDn-toets) zal 2 items verder gaan.
+
+Twee toetsen die Video CD spelers voor navigatie en selectie gebruiken en die aanwezig zijn in xine zijn "return" en "standaard selectie". Omdat de toetsen Menu1 en
+Menu2 geen beteknis hebben in een Video CD speler, is Menu1 verbonden met "return"
+en "Menu2" is verbonden met "standaard selectie".
+
+Menu3 met een ingevoerd getal kan worden gebruikt om een debug-waarde in te stellen.

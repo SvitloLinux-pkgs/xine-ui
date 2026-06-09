@@ -1,0 +1,90 @@
+Wat u ziet als "xine" bestaat in werkelijkheid uit hoofd-gedeeltes:
+* xine-lib of libxine is de zogenoemde engine, hierin zit alle basis-functionaliteit van xine
+  zoals het ophalen van de media uit de verschillende bronnen die gebruikt kunnen worden,
+  het decoderen van video en audio, het gesynchroniseerd afspelen en nabewerkingen.
+  Dit gedeelte van xine is alleen maar een verzameling van mogelijkheden, programmeurs
+  noemen dit een bibliotheek (library). Eindgebruikers kunnen dit niet direct gebruiken, omdat er geen 
+  interface is waarmee u in contact met xine-lib kunt komen.
+* Het tweede gedeelte is de zogeheten frontend. Dit plaatst een gebruikers-interface voor
+  xine-lib, zodat het voor iedereen bruikbaar wordt.
+
+Het voordeel van deze verdeling is dat u kunt kiezen uit de verzameling verschillende 
+frontends. Diegenen die u nu gebruikt staat bekend als "xine-ui". Enkele
+interessante onderdelen van xine-ui worden hieronder kort beschreven:
+
+
+Het menu
+--------
+
+U heeft toegang tot alle hoofdfuncties van xine via het hoofdmenu van xine-ui
+die wordt geopend als u rechtsklikt in het video window of in het paneel.
+De meeste items spreken voor zich.
+
+
+MRL browser
+-----------
+
+De manier waarop xine de media beschrijft die afgespeeld moeten worden zijn MRLs.
+U kan meer over dit interessante concept lezen in de sectie over MRL's.
+Vanwege de mogelijkheden daarvan, is een gewone
+bestandsbeheerder niet genoeg om xine te vertellen welke stream afgespeeld moet worden.
+De MRL browser geeft u daarom niet alleen de mogelijkheid om door uw bestanden te bladeren, u kunt ook 
+daarmee andere mediatypes als invoer selecteren,die elk hun eigen keuze geven welke media afgespeeld kan worden.
+U kunt de MRL browser openen via het betreffende icon in
+u favoriete skin of door Openen->Locatie in het menu te selecteren.
+
+Een gewoon bestandsbeheerder is ook beschikbaar, U opent het via Openen->Bestand in
+het menu.
+
+
+Afspeellijsten
+---------
+
+xine-ui kan uiteraard ook afspeellijsten hanteren. Met de afspeellijst-editor, te openen via
+Afspeellijst->Bewerken of via de betreffende knop in uw huidige skin,
+kunt u afspeellijsten openen, laden en bewerken.
+Met de mediamark editor kunt u het huidige afspeellijst-item in detail bewerken en verdere afspeel-opties instellen,
+zoals een apart ondertitel-bestand. Standaard kan de mediamark editor worden geopend door
+Ctrl-e in te drukken.
+
+
+Autoscan knoppen
+----------------
+
+U vind de autoscan-knoppen in het xine paneel en in de afspeellijst-editor.
+Dit zijn knoppen waarmee u een afspeellijst creëert voor een bepaalde, bekende mediabron en,
+met de standaard instellingen, ook begint ze af te spelen. Als voorbeeld, door
+de autoscan-knop gelabeld "DVD" in te drukken, zal het doen wat de naam al suggereert: Het start
+met het afspelen van de DVD in uw drive door een afspeellijst te creëren die het best geschikt is voor deze opdracht.
+
+
+Post effecten
+------------
+
+xine heeft ook een groeiende verzameling nabewerking-effecten die u kunt toepassen op uw
+video. Open in het menu via Video->Nabewerking->Kettingreactie het venster voor Kettingreacties,
+Hier kunt u een set van effecten creëren die op de video zullen worden toegepast.
+Maak in de keuzelijst een keuze welke nabewerkingfilter u wilt gebruiken
+en stel deze naar wens in wat betreft de beschikbare opties.
+Klik op "Nieuw filter" om nog een effect aan de ketting toe te voegen.
+
+
+Navigatie via het media menu
+---------------------
+
+Enkele media-types zijn interactive, de meest bekende heden ten dage zijn DVD's,
+waar allerlei keuzes kan maken in de soms erg uitgebreide menu's.
+xine heeft diverse manieren om door dergelijke content te navigeren.
+* Ten eerste, kunt u direct met uw muis op items in het videovenster klikken.
+* Ten tweede, kunt u het zogeheten event-zend-paneel gebruiken, wat u kunt openen
+  in het menu via Menu's->Navigatie.
+* Ten derde, kunt u de menu entries onder Menu's gebruiken om direct naar
+  de submenu's van uw interactive medium te gaan. Dit werkt alleen, als
+  de bron die u wilt afspelen het betreffende menu aanbiedt.
+* En tenslotte, kunt u ook het toetsenbord gebruiken. Standaard zullen de pijltjestoetsen
+  bij de numerieke toetsen u een ander menu-item laten oplichten en Enter zal
+  het oplichtende knop selecteren.
+  Enkele andere interessante mogelijkheden zijn ook via de numerieke toetsen beschikbaar:
+  (De genoemde toetsen zijn diegene in de standaard toetsen.)
+  PgUp en PgDown laat u heen en weer springen tussen hoofdstukken.
+  Home en End zullen de hoek selecteren waarmee afgespeeld wordt in veelhoek-menu's.

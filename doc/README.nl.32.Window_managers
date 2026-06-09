@@ -1,0 +1,23 @@
+De vensters van xine-ui zijn in het algemeen zodanig ontworpen dat er
+geen decoratie (rand en titel) aan wordt toegevoegd door de windowmanager,
+en enkele zijn bedoeld om te worden geplaatst op een positie die wordt bepaald
+door xine-ui in plaats van automatisch te worden geplaatst.
+
+Om dat te laten functioneren, moeten windowmanagers het MWM (motif window manager)
+decoration hint accepteren met daarbij de door het programma opgegeven posities voor de vensters, zowel globally
+maar in ieder geval voor de vensters van xine-ui.
+
+Bij enkele windowmanagers zal het nodig zijn om van toepassing zijnde regels in hun configuratiebestand te plaatsen
+zoals hieronder opgegeven:
+
+
+fvwm2:
+
+  Plaats de volgende regels in uw .fvwm2rc configuratiebestand:
+
+    Style "xine" MwmDecor,UsePPosition
+    Style "Xitk" MwmDecor,UsePPosition
+
+  ("xine" en "Xitk" zijn de class-namen van de verschillende xine-ui vensters).
+  Deze opdrachten zijn alleen nodig als ze niet worden geregeld of omgekeerd door andere
+  'Style "*" ...' opdrachten. Echter, het is niet fout om ze altijd toe te voegen.

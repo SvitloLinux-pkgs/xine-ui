@@ -1,0 +1,106 @@
+# xine-toolkit - deutsche Übersetzung.
+# Copyright (C) 2002,2007 the xine project (http://xine.sf.net).
+# Siggi Langauf <siggi at users dot sf dot net>, 2002.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xine-toolkit 0.9.23\n"
+"Report-Msgid-Bugs-To: xine-devel@lists.sourceforge.net\n"
+"POT-Creation-Date: 2023-01-07 21:29+0200\n"
+"PO-Revision-Date: 2007-04-23 23:05+0200\n"
+"Last-Translator: Torsten Jager <t.jager@gmx.de>\n"
+"Language-Team: German <de@li.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, c-format
+msgid "Unable to initialize Imlib\n"
+msgstr "Kann Imlib nicht starten\n"
+
+#, c-format
+msgid "Cannot open display\n"
+msgstr "Kann Anzeigegerät nicht öffnen\n"
+
+#, c-format
+msgid "Warning! Synchronized X activated - this is very slow...\n"
+msgstr "Warnung: Synchrones X Protokoll aktiviert - dies ist sehr langsam...\n"
+
+#, c-format
+msgid ""
+"\n"
+"XInitThreads failed - looks like you don't have a thread-safe xlib.\n"
+msgstr ""
+"\n"
+"XInitThreads fehlgeschlagen - xlib ist anscheinend nicht Thread-sicher.\n"
+
+msgid "..."
+msgstr "..."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Question?"
+msgstr "Frage?"
+
+msgid "Select current entry"
+msgstr "Wähle momentanen Eintrag"
+
+msgid "Close MRL browser window"
+msgstr "MRL-Auswahlfenster schließen"
+
+msgid "Play selected entry"
+msgstr "Spiele momentanen Eintrag"
+
+msgid "More sources..."
+msgstr "Weitere Quellen..."
+
+msgid "Information"
+msgstr "Information"
+
+msgid "Warning"
+msgstr "Warnung"
+
+msgid "Error"
+msgstr "Fehler"
+
+#, c-format
+msgid "gui_main: selected visual %#lx does not exist, trying default visual\n"
+msgstr ""
+"gui_main: gewünschtes Ausgabeformat %#lx nicht vorhanden, versuche "
+"Standardformat\n"
+
+#, c-format
+msgid "gui_main: couldn't find true color visual.\n"
+msgstr "gui_main: kein Echtfarben-Ausgabeformat vorhanden.\n"
+
+#, c-format
+msgid "XF86VidMode Extension (%d.%d) detected, trying to use it.\n"
+msgstr ""
+
+#, c-format
+msgid "XF86VidMode Extension: %d modelines found.\n"
+msgstr ""
+
+#, c-format
+msgid "XF86VidModeModeLine %dx%d isn't valid: discarded.\n"
+msgstr ""
+
+#, c-format
+msgid ""
+"XF86VidMode Extension: could not get list of available modelines. Failed.\n"
+msgstr ""
+
+#, c-format
+msgid "XF86VidMode Extension: initialization failed, not using it.\n"
+msgstr ""

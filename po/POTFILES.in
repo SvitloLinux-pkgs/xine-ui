@@ -1,0 +1,40 @@
+# For updating this file, look at the result of:
+#  head -n 4 po/POTFILES.in > /tmp/POTFILES.in && grep -l '[^A-Za-z_]_(' src/aaui/*.[chy] src/common/*.[chy] src/dfb/*.[chy] src/fb/*.[chy] src/xitk/*.[chy] --exclude '*/session_ctrl.c' | sed -e 's:^\./::' >> /tmp/POTFILES.in && cp /tmp/POTFILES.in po/
+# To avoid some strange faults in application menus, pull up "menus.c" to the top of the list.
+
+src/xitk/menus.c
+src/common/config_wrapper.c
+src/common/getopt.c
+src/xitk/acontrol.c
+src/xitk/actions.c
+src/xitk/control.c
+src/xitk/download.c
+src/xitk/errors.c
+src/xitk/event.c
+src/xitk/event_sender.c
+src/xitk/file_browser.c
+src/xitk/help.c
+src/xitk/i18n.h
+src/xitk/kbindings.c
+src/xitk/kbindings_common.c
+src/xitk/lang.c
+src/xitk/lirc.c
+src/xitk/main.c
+src/xitk/mediamark.c
+src/xitk/mrl_browser.c
+src/xitk/osd.c
+src/xitk/panel.c
+src/xitk/playlist.c
+src/xitk/post.c
+src/xitk/session.c
+src/xitk/setup.c
+src/xitk/skins.c
+src/xitk/skins_download.c
+src/xitk/snapshot.c
+src/xitk/splash.c
+src/xitk/stdctl.c
+src/xitk/stream_infos.c
+src/xitk/tvout.c
+src/xitk/tvset.c
+src/xitk/videowin.c
+src/xitk/viewlog.c

@@ -1,0 +1,636 @@
+.\" -*-Nroff-*-
+.\" 
+.\" NAME should be all caps, SECTION should be 1-8, maybe w/ subsection
+.\" other parms are allowed: see man(7), man(1)
+.\" 
+.\" Zuletzt synchronisiert mit en/xine.1.in 1.54 2003-10-10
+
+.de Vb \" Begin verbatim text
+.ft CW
+.nf
+.ne \\$1
+..
+.de Ve \" End verbatim text
+.ft R
+
+.fi
+..
+.TH "XINE" "1" "30. April 2002" "Das xine Projekt" ""
+.SH "NAME"
+xine \- Ein freier Video\-Player
+.SH "SYNTAX"
+.B xine
+.I "[Optionen] [MRL] ..."
+.SH "BESCHREIBUNG"
+Diese Handbuchseite beschreibt kurz den
+.BR xine
+Audio/Video\-Player.
+.PP 
+.B xine
+spielt MPEG system streams (Ton und Video), MPEG elementary streams (Z.B. .mp3 oder .mpv Dateien), MPEG transport streams, OGG Dateien, AVI Dateien, ASF Dateien, Quicktime Dateien, (S)VCDs und DVDs ab.
+.SH "OPTIONEN"
+Dieses Programm folgt dem üblichen Format der GNU Kommandozeilenoptionen, in dem lange Optionen mit 2 Minuszeichen (`\-') beginnen.
+Eine Zusammenfassung der Optionen ist unten aufgeführt.
+Für eine vollständige Beschreibung wird auf die \fIREADME\fP und \fIFAQ\fP in \fI/usr/local/share/doc/xine-ui\fP oder auf die xine\-Homepage verwiesen.
+
+.TP 
+.B \-h,\ \-\-help
+Zeigt eine Zusammenfassung der Optionen und die verfügbaren Ausgabe\-Treiber (Plugins) an.
+.TP 
+.BI \-\-verbose\  [=Stufe]
+Setze Stufe der `Geschwätzigkeit'.
+.TP 
+.BI \-c,\ \-\-config\  <Datei>
+Benutze \fI<Datei>\fP anstatt der normalen \fBconfig\fP Datei.
+.TP 
+.BI \-a,\ \-\-audio\-channel\  <Zahl>
+Wählt die angegebene Tonspur. \fI<Zahl>\fP ist die Nummer der Tonspur, normalerweise \fB0\fP.
+.br 
+Xine 0.5 und neuer versucht, möglichst viele gültige Tonspuren (ac3, mpeg audio, avi audio, ...) des Titels zu sammeln und ordnet diese sogenannten "Virtuellen Kanälen" zu, die von \fB0\fP an beginnend durchnummeriert sind.
+.TP 
+.BI \-V,\ \-\-video\-driver\  <Treiber>
+Wählt den Video\-Treiber aus. \fIxine \-\-help\fP zeigt eine Liste der Video\-Treiber an, die auf diesem System verfügbar sind. Diese Auswahl wird automatisch in \fI~/.xine/config\fP gespeichert, so daß der Video\-Treiber nur einmalig gewählt werden braucht.
+.TP 
+.BI \-A,\ \-\-audio\-driver\  <Treiber>
+Wählt den Audio\-Treiber aus. \fIxine \-\-help\fP zeigt eine Liste der Audio\-Treiber an, die auf diesem System verfügbar sind. Diese Auswahl wird automatisch in \fI~/.xine/config\fP gespeichert, so daß der Audio\-Treiber nur einmalig gewählt werden braucht.
+.TP 
+.BI \-u,\ \-\-spu\-channel\  <Zahl>
+Wählt einen Bilduntertitel\-Kanal aus. \fI<Zahl>\fP gibt die Nummer des Kanals an. \fB\-1\fP steht für "keinen Untertitel" und ist die Standardeinstellung.
+.TP 
+.BI \-p,\ \-\-auto\-play= [f][F][h][w][q][d][v]
+Startet die Wiedergabe sofort nach dem Laden den Programms.
+Folgende Optionen können angehängt werden:
+.br
+`\fIf\fP' Vollbildmodus,
+.br
+`\fIF\fP' Xinerama Vollbildmodus,
+.br
+`\fIh\fP' GUI (Steuerfenster, etc...) ausblenden,
+.br
+`\fIw\fP' Videoausgabefenster ausblenden,
+.br
+`\fIq\fP' Programm nach Abspielen beenden,
+.br
+Es ist auch möglich, eine Spielliste von DVD `\fId\fP' oder `\fIv\fP' anzufordern.
+Dafür gibt es inzwischen die allgemeinere Option \fI\-\-auto\-scan\fP, mehr dazu siehe weiter unten.
+.TP 
+.BI \-s,\ \-\-auto\-scan\  <plugin>
+Titelliste automatisch vom Input\-Plugin erstellen. Viele Plugins erlauben es, eine Standard-Titelliste zu erstellen, die "alles" enthält. Dies funktioniert zum Beispiel gut mit DVDs und VCDs. Das Benutzen dieser Option hat die gleiche Wirkung, als wenn der zugehörige Knopf im xine\-Hauptfenster gedrückt wird.
+
+Diese Option ist besonders nützlich im Zusammenhang mit auto\-play.
+Durch Starten von \fIxine \-\-auto\-play \-\-auto\-scan dvd\fP kann eine gesamte DVD abgespielt werden, ohne einen weiteren Knopf zu betätigen.
+Dies funktioniert auch mit Plugins, die nicht mit xine ausgeliefert werden, indem einfach der Name des Knopfes angegeben wird, wie er im xine\-Fenster dargestellt wird.
+.TP 
+.B \-f, \-\-fullscreen
+Schaltet xine nach dem Start in den Vollbildschirmmodus.
+(Wie das Betätigen von `\fBf\fP')
+.TP 
+.B \-f, \-\-xineramafull
+Schaltet xine nach dem Start in den Xinerama Vollbildschirmmodus.
+(Wie das Betätigen von `\fBF\fP')
+Dadurch werden mehrere Bildschirme (festgelegt durch die Konfigurationsdatei) zur Anzeige verwendet.
+.TP 
+.B \-g, \-\-hide\-gui
+Verdeckt nach dem Start nur das Steuerfenster, das Video\-Fenster bleibt sichtbar.
+(Wie das Betätigen von `\fBG\fP')
+.TP 
+.BI \-G,\ \-\-geometry\  <BxH[+X+Y]>
+Position und Größe des Video\-Fensters als X-Geometrie angeben (siehe \fIX\fP(7)). Position \fBX\fP und \fBY\fP sind optional.
+.TP
+.B \-B,\ \-\-borderless
+Rahmen vom Video\-Fenster entfernen (Nur im Fenster\-Modus).
+.TP
+.BI \-N,\ \-\-animation\  <mrl>
+Eine oder mehrere MRLs zum Abspielen, falls kein Videoanteil vorhanden ist.
+.TP
+.BI \-P,\ \-\-playlist\  <Dateiname>
+Benutzt die Datei als Wiedergabeliste. Mögliche Formate sind: asx, toxine, m3u, pls, sfv und rohe Textdateien.
+.TP
+.BI \-l,\ \-\-loop\  [=Modus]
+Setzt den Wiedergabeliste-Wiederholmodus. Wenn der Modus nicht angegeben ist, wird `\fBloop\fP' verwendet. MÖgliche Modi sind:
+.br
+`\fIloop\fP': Gesamte Wiedergabeliste wiederholen.
+.br
+`\fIrepeat\fP': Aktuellen Wiedergabelisteneintrag wiederholen.
+.br
+`\fIshuffle\fP': Zufälligen Eintrag aus noch nicht gespielter Wiedergabeliste auswählen.
+.br
+`\fIshuffle+\fP': Dasselbe wie shuffle, nur wird die Playliste unendlich oft wiederholt.
+.TP
+.BI \-\-skin\-server\-url\  <url>
+Definiert die URL für den Skin-Server.
+.TP
+.BI \-\-enqueue\  <mrl>
+Eine oder mehrere MRLs an laufende Sitzung (Sitzung 0) anhängen.
+.br
+Wenn eine andere Sitzung verwendet werden soll, kann diese mit \fB\-S session=\fP\fIx\fP angegeben werden.
+.TP
+.BI \-S,\ \-\-session\  <Option1,Option2,...>
+Sitzungsverwaltung. Alle Optionen bis auf \fBsession\fP können mehr als einmal angegeben werden. Die Optionen sind:
+.br
+\fBsession=\fP\fIn\fP: Spezifiziert die Sitzungsnummer \fIn\fP,
+.br
+\fBmrl=\fP\fIm\fP: Fügt MRL \fIm\fP der Wiedergabeliste hinzu.
+.br
+\fBaudio=\fP\fIc\fP: Wählt Audiokanal (\fIc\fP: \fBnext\fP oder \fBprev\fP),
+.br
+\fBspu=\fP\fIc\fP: Wählt SPU-Kanal (\fIc\fP: \fBnext\fP oder \fBprev\fP),
+.br
+\fBvolume=\fP\fIv\fP: Setzt Lautstärke (\fIv\fP: 0 bis 100),
+.br
+\fBamp=\fP\fIv\fP: Setzt Verstärkungslevel (\fIv\fP: 0 bis 200),
+.br
+\fBplaylist\fP|\fBpl=\fP\fIp\fP
+.br
+ \<\fIp\fP\> kann folgendes sein:
+.br
+    \fBclear\fP: Wiedergabeliste leeren,
+    \fBnext\fP: Nächsten Eintrag wiedergeben,
+    \fBprev\fP: Vorherigen Eintrag wiedergeben,
+    \fBload:\fP\fIs\fP: Wiedergabeliste aus Datei \fIs\fP laden.
+.br
+Weiterhin sind folgende Optionen benutzbar:
+    \fBplay\fP, \fBslow2\fP, \fBslow4\fP, \fBpause\fP, \fBfast2\fP, \fBfast4\fP, \fBstop\fP, \fBquit\fP, \fBfullscreen\fP, \fBeject\fP.
+.TP
+.B \-Z
+Wiedergabe nicht automatisch starten (Beeinflusst nur den Autostart im Smart-Modus).
+.TP
+.BI \-D,\ \-\-deinterlace\  [Nach[:..][;]]
+Deinterlace Video-Fenster.
+Konfigurationsoptionen der Nach-Plugins können überschrieben werden, die zum Deinterlacing des Ausgabebilds verwendet werden.
+Siehe \fI\-\-post\fP für die Syntax.
+.TP
+.BI \-r,\ \-\-aspect\-ratio\  <Modus>
+Setze das Seitenverhältnis für die Video-Ausgabe. Mögliche Modi sind:
+\fBauto\fP, \fBsquare\fP, \fB4:3\fP, \fBanamorphic\fP, \fBdvb\fP.
+.TP
+.BI \-\-broadcast\-port\  <Port>
+Setzt den Port für den xine Broadcaster (Sender-Seite), Empfänger werden mit 'xine slave://Adresse:Port' gestartet.
+.TP
+.B \-\-no\-logo
+Das Logo nicht anzeigen.
+.TP
+.B \-E,\ \-\-no\-reload
+Alte Playlist nicht laden.
+Die Playlist wird beim Beenden von xine gesichert und erneut geladen, wenn xine das nächste mal gestartet wird.
+Diese Funktion kann über das Setup deaktiviert werden.
+.TP
+.BI \-\-post\  <Plugin>[:Parameter=Wert][,...][;...]
+Lädt ein oder mehrere Post-Plugin(s).
+Parameter sind Komma-separiert.
+Diese Option kann mehrfach angegeben werden, um zwei oder mehr Video-Nachbearbeitungs-Plugins in Reihe zu schalten.
+Zwei oder mehr Plugins können mit Semikolon ';' getrennt angegeben werden.
+.TP
+.B \-\-disable\-post
+Post-Plugins nicht aktivieren.
+Auf diese Weise können mehrere Plugins mit der \fB\-\-post\fP-Option angegeben werden, ohne daß diese Effekte aktiviert werden.
+.TP
+.B \-H, \-\-hide\-video
+Verdeckt nach dem Start nur das Video\-Fenster.
+(Wie das Betätigen von `\fBH\fP')
+.TP
+.B \-L, \-\-no\-lirc
+Deaktiviert die LIRC Unterstützung.
+Diese Option steht nur zur Verfügung, wenn xine mit LIRC-Unterstützung übersetzt wurde.
+.TP
+.B \-\-stdctl
+Aktiviert die Steuerung von xine über die Standardeingabe.
+.TP 
+.BI \-\-visual\  <Visual\-Klasse\-oder\-id>
+Bestimmtes X11\-Visual für xine\-Fenster verwenden.
+Der \fI<Visual\-Klasse\-oder\-id>\fP Parameter kann entweder der Name einer X11\-visual\-Klasse (\fBStaticGray\fP, \fBGrayScale\fP, \fBStaticColor\fP, \fBPseudoColor\fP, \fBTrueColor\fP oder \fBDirectColor\fP) oder ein \fBhexadezimaler Wert\fP derselben sein.
+
+Wenn ein symbolischer Name benutz wird, versucht xine ein solches Visual in der Farbtiefe \fB15\fP bzw. \fB16\fP, \fB24\fP bzw. \fB32\fP, oder \fB8\fP (in dieser Reihenfolge) zu finden.
+Die Standardeinstellung der visual\-Klasse, die bei Abwesenheit der \fI\-\-visual\-Option\fP benutzt wird, ist \fBTrueColor\fP.
+
+Wenn kein benutzbares Visual gefunden wird, greift xine auf das Standard\-Visual zurück, daß vom Hauptfenster des X11\-Servers benutzt wird.
+.TP 
+.B \-\-install
+Wenn ein X11\-visual mit veränderlichen Farben (Farbtabellen) benutzt wird, installiert xine eine eigene Farbtabelle. Mit einer eigenen Farbtabelle kann xine mehr Farben anfordern, so daß die Video\-Ausgabe besser aussieht.
+.TP 
+.BI \-\-keymap\  [=Optionen]
+Zeigt die Tastenbelegung an.
+Optionen sind:
+.br
+`\fBdefault\fP' Zeigt die Standard-Tastenbelegung an,
+.br
+`\fBlirc\fP' Zeigt die Tastenbelegung aus der \fI~/.lircrc\fP-Konfigurationsdatei an,
+.br
+`\fBremapped\fP' Zeigt die benutzerspezifische Tastenbelegung an,
+.br
+`\fBfile:<Datei>\fP' Benutze Tastenbelegung aus \fBDatei\fP.
+.br
+Wird keine Option angegeben, wird `\fBdefault\fP' ausgewählt.
+.TP
+.B \-n, \-\-network
+Aktiviert netzwerkbasierte Fernsteuerung.
+Für die Benutzung der netzwerkbasierten Fernsteuerung wird eine Passwortdatei benötigt.
+Wenn xine diese nicht finden kann, wird der Server gestoppt.
+Die Syntax der Passwortdatei folgt dem (bekannten) Schema <\fIIdentifikation\fP>:<\fIPasswort\fP>.
+Weil Kryptographie in einigen Ländern gesetzlichen Beschränkungen unterliegt, wird das Passwort unverschlüsselt gespeichert und übertragen, weshalb Netzwerkverbindungen besonders zu beachten sind.
+Zusätzlichen stehen zwei (optionale) allgemeine Regeln zur Verfügung, die sich gegenseitig ausschließen
+.nf
+\fBALL:ALLOW\fP oder \fBALL:DENY\fP
+.fi
+Im ersten Fall können alle Klienten alle Kommandos ohne Einschränkungen ausführen.
+Im zweiten Fall können keine Klienten irgendwelche Kommandos ausführen, außer identifizierten Benutzern (durch das \fBidentify\fP-Kommando).
+
+Wenn ein Passworteintrag mit einem Stern `\fB*\fP' beginnt, wird der Benutzer blockiert.
+Wenn das Passwortfeld leer ist, wird der komplette Eintrag ignoriert.
+Hier ein Beispiel für eine kleine \fI~/.xine/passwd\fP Datei:
+.nf
+
+ALL:DENY
+daniel:mypasswd
+foo:*
+
+.fi
+Dieses erlaubt nur 'daniel' die Ausführung von Kommandos, nachdem er sich erfolgreich identifiziert hat.
+
+Der Standart-Port des Servers ist \fB6789\fP und ist vollkommen willkürlich.
+Der Server kann mit einem einfachen \fItelnet\fP Kommando kontaktiert werden:
+.nf
+\fBtelnet\~localhost\~6789\fP
+.fi
+Um den Standard-Port zu ändern, editiere als "root" die Datei \fI/etc/services\fP und füge folgenden Eintrag hinzu:
+.nf
+
+xinectl    7890/tcp        # xine control
+
+.fi
+Das wird den Standard-Port von \fB6789\fP auf \fB7890\fP ändern und einen Benutzer-Service mit dem Namen \fIxinectl\fP hinzufügen.
+
+Der Server selbst bietet folgende Befehle:
+.br
+.BI help\  [Kommando]
+.br
+Ohne die Angabe von \fIKommando\fP werden alle verfügbaren Befehle aufgelistet.
+Wenn ein Kommand angegeben ist, wird ein kurzer Text mit der Bescreibung der Funktionalität des Befehls ausgegeben.
+.br
+.BI syntax\  <Kommando>
+.br
+Zeigt die Syntax von \fIKommando\fP an.
+.TP
+.B \-R, \-\-root
+Benutzt den Desktophintergrund zur Videoausgabe.
+.TP
+.B MRL (media resource locator)
+MRLs sind ähnlich wie URLs im Web\-Browser und beschreiben die zu spielenden Titel. Gültige MRLs können einfache Dateinamen sein oder folgendermaßen aussehen:
+.RS
+.TP 
+.BI file: <Pfad>
+.TP 
+.BI fifo: <Pfad>
+.TP 
+.BR stdin:/
+.TP 
+.BI dvd:/ <Titel> . <Part>
+.TP 
+.BI vcd:// <Titelnummer>
+.TP 
+.BI tcp:// <host> : <port>
+.TP 
+.BI rtp:// <host> : <port>
+.TP 
+.BI udp:// <host> : <port> <?iface=interface>
+.TP
+.BI mms:// <host>...
+.TP
+.BI http:// <host>...
+.TP 
+.BI cdda:// <Titelnummer>
+.PP 
+Mehrere MRLs können angegeben werden, um mehrere Titel nacheinander zu spielen. Die oben aufgeführten MRLs werden standardmäßig von libxine unterstützt. Zusätzliche Plugins können diese Liste um weitere MRLs ergänzen.
+.PP 
+Wenn keine MRL angegeben wird, muß eine Datei per drag'n\-drop ausgewählt werden.
+Das Herüberziehen vom \fBGNOME Midnight Commander\fP (gmc), \fBNautilus\fP und \fBKonqueror\fP funktioniert.
+.TP
+.B Externe Untertiteldateien (Jede MRL)
+.br
+Dateien mit Textuntertiteln können an die Datei-MRL angehängt werden:
+.br
+.BI <mrl>:: <Untertiteldateien>
+.br
+Dies ist eine xine-ui spezifische Option, um Untertitel anzugeben. Der Dateiname wird vom Frontend extrahiert, wodurch der Eintrag editierbar und abspeicherbar ist.
+.br
+.BI <mrl>#subtitle: <Untertiteldatei>
+.br
+Dies ist eine xine-lib spezifische Option, um Untertitel anzugeben. Das Frontend wird diese Option ignorieren.
+.TP
+.B Abspieloptionen
+.br
+Nach einem trennenden \fB#\fP
+können Parameter für den Abspielvorgang angegeben werden:
+.TP
+.B novideo
+Videodaten werden ignoriert
+.TP
+.B noaudio
+Tondaten werden ignoriert
+.TP
+.B nospu
+Untertitel werden ignoriert
+.TP
+.BI demux: <Demuxer\ Name>
+bestimmt das zu verwendende Demuxer Plugin
+.TP
+.BI volume: <Pegel>
+setzt die Lautstärke
+.TP
+.BI compression: <Pegel>
+setzt die Dynamikkompression
+.TP
+.IB <Konfigurationseintrag> : <Wert>
+weist einem Konfigurationseintrag einen neuen Wert zu
+.TP
+.BI cfg:/ <Konfigurationseintrag> : <Wert>
+Konfigurationseintrag 'on the fly' ändern. Im Unterschied zu Datenstromoptionen können so alle Optionen \fIvor\fP der Wiedergabe geändert werden.
+.RE
+
+.SH "BEDIENTASTEN"
+Viele Funktionen können durch Tastendrücken gesteuert werden.
+`\fBM-\fP' ist die Meta Taste (`\fBAlt\fP' Taste auf PC Tastaturen),
+`\fBC-\fP' ist die Control/Steuerungs `\fBCTRL\fP'/`\fBSTRG\fP' Taste.
+Andere spzielle Tasten sind mit '\fB<\fP' und '\fB>\fP' Zeichen umklammert, z.B.: die `\fBHOME\fP/\fBPos1\fP' Taste ist dargestellt als \fB<Pos1>\fP.
+Die Standard-Tastaturbelegung ist:
+.IP  "\fB0\fP .. \fB9\fP"
+Zu 0%..90% des momentanen Titels springen.
+.IP  "\fB/\fP"
+Springe zum angegebenen Prozentsatz. Diese Möglichkeit ist allgemeiner als die "\fB0\fP .. \fB9\fP" Kommandos von oben. Siehe dazu auch die Sektion "\fBNumerische Eingabe\fP" weiter unten.
+.IP  "\fBA\fP"
+Seitenverhältnis (AUTO/16:9/4:3/DVB) umschalten.
+.IP  "\fBC\fP-\fBa\fP"
+Mediamarke für aktuelle Abspielposition der Wiedergabeliste hinzufügen.
+.IP  "\fBM\fP\-\fBC\fP"
+Fenster mit Video\-Einstellungen anzeigen/verdecken.
+.IP  "\fBE\fP"
+Momentanes Medium/Titel auswerfen.
+.IP  "\fBf\fP"
+Vollbildmodues umschalten.
+.IP  "\fBF\fP"
+Xinerama Vollbildmodues umschalten.
+.IP  "\fBG\fP"
+Bedienfenster anzeigen/verdecken.
+.IP  "\fBH\fP"
+Video\-Ausgabefenster anzeigen/verdecken.
+.IP  "\fBi\fP | \fBI\fP"
+Deinterlace\-Methode umschalten.
+.IP  "\fBl\fP"
+Zwischen Wiederholungsmodi umschalten.
+.IP  "\fBM\fP\-\fBl\fP
+Fenster mit Meldungen anzeigen/verdecken.
+.IP  "\fBM\fP\-\fBm\fP"
+Fenster mit MRL\-Browser anzeigen/verdecken.
+.IP  "\fBC\fP\-\fBm\fP"
+Ton\-Stummschaltung umschalten.
+.IP  "\fBCM\fP\-\fBo\fP"
+TV\-Modus der DXR3 umschalten.
+.IP "\fBC\fP\-\fBo\fP"
+Dateibrowser öffnen.
+.IP  "\fBM\fP\-\fBp\fP"
+Fenster mit Wiedergabeliste anzeigen/verdecken.
+.IP  "\fBQ\fP"
+Beenden.
+.IP  "\fBd\fP"
+Monitor in DPMS-Bereitschaftsmodus schalten.
+.IP  "\fBs\fP"
+Zoom auf 1:1 zurücksetzen.
+.IP  "\fBS\fP"
+Wiedergabe anhalten.
+.IP  "\fBM\fP\-\fBs\fP"
+Fenster mit Einstellungen anzeigen/verdecken.
+.IP  "\fBz\fP | \fBZ\fP"
+Hinein/hinaus zoomen.
+.IP  "\fBM\fP\-\fBC\fP\-\fBz\fP"
+Zoom zurücksetzen.
+.IP  "\fBv\fP"
+Lautstärke verringern.
+.IP  "\fBV\fP"
+Lautstärke erhöhen.
+.IP  "\fBC\fP\-\fBv\fP"
+Verstärkungslevel verringern.
+.IP  "\fBC\fP\-\fBV\fP"
+Verstärkungslevel erhöhen.
+.IP  "\fBC\fP\-\fBA\fP"
+Verstärkungslevel zurücksetzen.
+.IP  "\fBt\fP"
+Bildschirmschnappschuß machen.
+.IP  "\fB<RETURN>\fP"
+Wiedergabe.
+.IP  "\fB<LEERZEICHEN>\fP"
+Pause.
+.IP  "\fB<Oben>\fP | \fB<Untenn>\fP"
+Schnelle / langsame Wiedergabe.
+.IP  "\fBc\fP\-\fB<Links>\fP | \fBC\fP\-\fB<Rechts>\fP"
+\-+ 15 Sekunden spulen.
+.IP  "\fB<Links>\fP | \fB<Rechts>\fP"
+\-+ 60 Sekunden spulen.
+.IP  "\fB<Bild\ hoch>\fP"
+Zum vorherigen Titel in der Wiedergabeliste springen.
+.IP  "\fB<Bild\ runter>\fP"
+Zum nächsten Titel in der Wiedergabeliste springen.
+.IP  "\fB<\fP"
+Ausgabefenster verkleinern.
+.IP  "\fB>\fP"
+Ausgabefenster vergrößern.
+.IP  "\fBM\fP\-1"
+Video-Fenstergröße auf 50% setzen.
+.IP  "\fBM\fP\-2"
+Video-Fenstergröße auf 100% setzen.
+.IP  "\fBM\fP\-3"
+Video-Fenstergröße auf 200% setzen.
+.IP  "\fB.\fP"
+Nächsten Untertitel\-Kanal auswählen.
+.IP  "\fB,\fP"
+Vorherigen Untertitel\-Kanal auswählen.
+.IP  "\fB+\fP"
+Nächsten Tonkanal auswählen. (Der Wechsel kann sich bis zu einigen Sekunden verzögern)
+.IP  "\fB\-\fP"
+Vorherigen Tonkanal auswählen.
+.IP  "\fB<Esc>\fP"
+Menü 1 (insbesondere Hauptmenü)
+.IP  "\fB<F1>\fP"
+Menü 2 (insbesondere Titelmenü)
+.IP  "\fB<F2>\fP"
+Menü 3
+.IP  "\fB<Einfg>\fP"
+Mauszeiger ein\-/ausblenden
+.IP  "\fBM\fP-\fBe\fP"
+Ereignissendefenster anzeichen/verdecken.
+.IP  "\fBM\fP-\fBi\fP"
+Fenster mit Datenstrominformationen anzeichen/verdecken.
+.IP  "\fBC\fP-\fBt\fP"
+Anzeigemodus zwischen MRL und Identifikatoren umschalten.
+.IP  "\fBC\fP-\fBs\fP"
+Datenstrominformationen in Wiedergabeliste aktualisieren (falls verfügbar).
+.IP  "\fBC\fP-\fBe\fP"
+Erlaubt das Ändern der Mediamarkinformationen (Identifikator, MRL, Start- und Endzeit) im Wiedergabelistenfenster.
+
+.SS Zusätzliche Plugins
+Die folgenden Belegungen werden von zusätzlichen Plugins verwendet, normalerweise zur DVD\-Navigation:
+.IP  "\fB<Tastenfeld\ Hoch>\fP"
+Ein Ereignis hoch.
+.IP  "\fB<Tastenfeld\ Runter>\fP"
+Ein Ereignis runter.
+.IP  "\fB<Tastenfeld\ Links>\fP"
+Ein Ereignis links.
+.IP  "\fB<Tastenfeld\ Rechts>\fP"
+Ein Ereignis rechts.
+.IP  "\fB<Tastenfeld\ Bild\ Hoch>\fP"
+Ein Ereignis vorher.
+.IP  "\fB<Tastenfeld\ Bild\ Runter>\fP"
+Ein Ereignis weiter.
+.IP  "\fB<Tastenfeld\ Ende>\fP"
+Vorheriges Blickwinkel\-Ereignis.
+.IP  "\fB<Tastenfeld\ Pos1>\fP"
+Nächstes Blickwinkel\-Ereignis.
+.IP  "\fB<Tastenfeld Enter>\fP"
+Ereignis auswählen.
+
+.SS "Synchonisationsfeinheiten"
+Einige Titel haben schlechte Zeitmarken, so daß die Synchonisation nicht funktioniert.
+Dies kann mit folgenden Tasten korrigiert werden:
+.IP  "\fBn\fP"
+Falls das Video dem Ton hinterherhinkt.
+.IP  "\fBm\fP"
+Falls das Video dem Ton vorauseilt.
+.IP  "\fB<Pos1>\fP"
+Video/Ton\-Differenz auf \fB0\fP zurücksetzen, so daß die Zeitmarken unverändert bleiben.
+
+.SS "Untertitelsynchronisation"
+Die Synchronisation der Untertitel kann mit folgenden Tasten korrigiert werden:
+.IP  "\fBN\fP | \fBM\fP"
+
+.SS Numerische Eingabe
+Die Zifferntasten können zur Eingabe von Zahlen verwendet werden, aber aus Rückwärtskompatibilitätsgründen sind die Zifferntasten nicht mit den korrespondierenden Zahlen belegt. Vielmehr sind sie mit Symbolen belegt, die normalerweise nicht mit der Tastatur erzeugt werden können. Deshalb ist die numerische Eingabe standardmäßig deaktiviert.
+.PP
+Diese Einstellungen lassen sich aber verändern, indem "SetPosition\fI<X>\fR%" und "Number\fI<Y>\fR" Tasten zugeordnet werden (\fIX\fP ist 0, 10, .. 90 und \fIY\fP ist 0..9). Dazu müssen in der xine keymap-Datei \fI~/.xine/keymap\fP folgende Zeile ersetzt werden:
+
+.Vb
+# Setze Position auf den Anfang bzw. 10..90% des Datemstroms.
+SetPosition0% {
+	key = 0
+	modifier = mod3
+}
+SetPosition10% {
+	key = 1
+	modifier = mod3
+}
+SetPosition20% {
+	key = 2
+	modifier = mod3
+}
+SetPosition30% {
+	key = 3
+	modifier = mod3
+}
+SetPosition40% {
+	key = 4
+	modifier = mod3
+}
+SetPosition50% {
+	key = 5
+	modifier = mod3
+}
+SetPosition60% {
+	key = 6
+	modifier = mod3
+}
+SetPosition70% {
+	key = 7
+	modifier = mod3
+}
+SetPosition80% {
+	key = 8
+	modifier = mod3
+}
+SetPosition90% {
+	key = 9
+	modifier = mod3
+}
+
+# Eingabe der Ziffern 0..9.
+Number0 {
+	key = 0
+	modifier = none
+}
+Number1 {
+	key = 1
+	modifier = none
+}
+Number2 {
+	key = 2
+	modifier = none
+}
+Number3 {
+	key = 3
+	modifier = none
+}
+Number4 {
+	key = 4
+	modifier = none
+}
+Number5 {
+	key = 5
+	modifier = none
+}
+Number6 {
+	key = 6
+	modifier = none
+}
+Number7 {
+	key = 7
+	modifier = none
+}
+Number8 {
+	key = 8
+	modifier = none
+}
+Number9 {
+	key = 9
+	modifier = none
+}
+.Ve
+.PP
+Nach den obigen Änderungen können numerische Eingaben genutzt werden, um Zahlen für Kommandos einzugeben. Dazu wird zuerst die Zahl und danach das eigentliche Kommando eingegeben. Die Eingabe "99/" (zweimal die `9'-Taste und danach die `/'-Taste) würde zum Beispiel an die Position 99% des Eingabedatenstroms springen.
+.PP
+Das neue, experimentelle VCD/SVCD-Plugin `VCDX' erlaubt die numerische Eingabe. Die Eingabe einer Zahl gefolgt von "Ereignis-Auswahl" (normalerweise \fBZiffernblock Enter\fP) springt in das angegebene "Kapitel" (Track oder Eintrag). Im Laufer der Zeit werden sicherlich weitere Plugins diese neue Funktionalität benutzen.
+.PP
+Die Kommandos "nächste/vorherige MRL" (\fBMRL_NEXT\fP, \fBMRL_PRIOR\fP), "nächster/vorheriger Untertitel" (\fBSPU_NEXT\fP, \fBSPU_PRIOR\fP) und "nächster/vorheriger Tonkanal" (\fBAUDIOCHAN_NEXT\fP, \fBAUDIOCHAN_PRIOR\fP) nutzen bereits die Funktion der numerischen Eingabe. Wird vor diesen Kommandos eine Zahl eingegeben, so wird das Kommando sooft wie angegeben ausgeführt. Eine "0" wird hier als "einmal" interpretiert, da dies ansonsten sinnlos wäre.
+
+.SH "DATEIEN"
+.TP \w'~/.xine/passwdXX'u
+~/.xine/config
+Hauptkonfigurationsdatei.
+.TP 
+~/.xine/keymap
+Tastaturbelegung von xine\-ui.
+.TP
+~/.xine/passwd
+Passwortdatei für xine\-ui.
+.TP
+~/.xine/xinerc
+Zusätzliche Kommandozeilenoptionen
+.br
+Jede Zeile entspricht einer zusätzlichen Kommandozeilenoption (Eine Option pro Zeile):
+.nf
+\-\-geometry 720x576+0+0
+\-\-network
+\-s DVD
+\-p
+.fi
+
+.SH "SIEHE AUCH"
+.BR xine-remote (1),
+.BR aaxine (1)
+.br
+Die vollständige Dokumentation befindet sich auf der xine\-Homepage:
+.UR http://xine.sourceforge.net/
+.I  "http://xine.sourceforge.net/"
+.UE
+
+.SH "AUTOR"
+Diese Hilfe wurde von Philipp Hahn <pmhahn@users.sf.net> für das xine Project übersetzt.
+
+Das englische Original wurde von Siggi Langauf <siggi@debian.org> für das xine Projekt geschrieben.
+Viele Ergänzungen stammen von Guenter Bartsch <guenter@users.sourceforge.net> und Daniel Caujolle\-Bert <f1rmb@users.sourceforge.net>

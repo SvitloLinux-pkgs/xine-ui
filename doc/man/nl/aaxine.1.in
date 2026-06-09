@@ -1,0 +1,165 @@
+.\" -*-Nroff-*-
+.\" 
+.TH AAXINE 1 "Augustus 29, 2001" "Het xine project"
+
+.SH NAME
+aaxine \- een ASCII art videospeler
+
+.SH SAMENVATTING
+.B aaxine 
+.RI [ aalib-options ] 
+.RI [ -A <audio-driver>] 
+.RI [ -a <audio-channel>] 
+.RI [ -R <rec-by>] 
+.RI [ MRL ...]
+.br
+
+.SH OMSCHRIJVING
+Deze handleiding beschrijft het programma
+.B aaxine
+. Aaxine, is een op aalib gebaseerde frontend voor libxine, een compleet
+video/multimedia speler.
+.PP
+\fBaaxine\fP is voor diegene die geen dure videokaart hebben, en alleen maar
+DVD's willen bekijken op hun oude vt100 ;-)
+
+Net zoals xine, kan \fBaaxine\fP het volgende afspelen: MPEG systeemen (audio en video) streams, mpeg
+elementary streams (b.v. .mp3 of .mpv bestanden), avi bestanden (met gebruik van win32 codecs
+of ffmpeg), (S)VCDs, DVDs en nog veel meer. Kortom, alles dat door xine-lib kan worden afgespeeld.
+
+.SH OPTIES
+Het programma volgt de normale GNU command line syntax,
+met lange opties beginnend met twee dashes (\`\-\').
+Een korte opsomming van de opties vindt u hieronder.
+Voor een complete beschrijving, zie \fIREADME\fP en \fIFAQ\fP in \fI@XINE_DOCDIR@\fP
+of op de homepagina van XINE.
+
+.TP
+.B \-h,\ \-\-help
+Toont een korte opsomming van de opties en beschikbare output drivers (plugins).
+.PP
+Een groot aantal van deze opties worden geleverd door aalib.
+Ga daarom voor deze opties naar de documentatie van aalib!
+.PP
+De overige opties, gelabeld als
+.B AAXINE opties:
+worden opgenoemd als u "\fIaaxine \-\-help\fP" gebruikt, worden hier uitgelegd.
+.TP
+.BI \-A,\ \-\-audio-driver\  <drv>
+Gebruikt de opgegeven audio driver. De beschikbare drivers worden opgesomd als u "aaxine \-\-help" gebruikt.
+.TP
+.BI \-a,\ \-\-audio-channel\  <num>
+Gebruikt het opgegeven kanaal.
+Kanalen worden opeenvolgend genummerd vanaf 0 voor de eerste audio track. 
+.TP
+.BI \-R,\ \-\-recognize-by\  [optie]
+Bepaalt de methode die word gebruikt om het type stream te bepalen.
+De mogelijke opties zijn:
+.br
+`\fBdefault\fP': door de inhoud, en vervolgens door de extensie,
+.br
+`\fBrevert\fP': door de extensie, en vervolgens door de inhoud,
+.br
+`\fBcontent\fP': alleen door de inhoud,
+.br
+`\fBextension\fP': alleen door de extensie.
+.br
+Als \fB\-R\fP wordt opgegeven zonder extra opties, dan wordt `\fBrevert\fP' geselecteerd.
+
+.SH MRLs
+MRLs zijn vergelijkbaar met URL's in uw web browser.
+Ze beschrijven de media die uitgelezen moeten worden.
+Geldige MRLs kunnen gewone bestandsnamen zijn of een van de volgende:
+.br
+.BI file: <path>
+.br
+.BI fifo: <path>
+.br
+.B stdin:/
+.br
+.BI dvd:/ <title> . <part>
+.br
+.BI vcd:/ <tracknumber>
+.br
+.BI tcp:// <host> : <port>
+.br
+.BI rtp:// <host> : <port>
+.br
+.BI udp:// <host> : <port>
+.br
+.BI mms:// <host>...
+.br
+.BI http:// <host>...
+.br
+.BI cdda:// <tracknumber>
+.LP
+U kunt meerdere MRLs opgeven om een aantal streams opeenvolgend af te spelen.
+Extra input plugins kunnen het mogelijk maken dat extra MRL types kunnen worden afgespeeld.
+Die hierboven worden opgesomd zijn beschikbaar met de standaard libxine...
+.br
+Na een \fB#\fP kunt u meerdere stream parameters opgeven:
+.TP
+.B novideo
+Video zal worden genegeerd.
+.TP
+.B noaudio
+Audio zal worden genegeerd.
+.TP
+.B nospu
+Ondertitels zullen worden genegeerd.
+.TP
+.BI demux: <demux\ name>
+Specificeert welke demux plugin moet worden gebruikt.
+.TP
+.BI volume: <level>
+Stelt het audio volume in.
+.TP
+.BI compression: <level>
+Stelt de audio dynamic range compression in.
+.TP
+.IB <config\ entry> : <config\ value>
+Wijst een nieuwe waarde toe aan een configuratie-item.
+
+.SH CONTROL KEYS
+Veel functionaliteit kunt u controleren via sneltoetsen.
+De standaard sneltoetsen zijn:
+.IP "\fB<RETURN>\fP / \fBR\fP"
+Start afspelen.
+.IP "\fB<SPACE>\fP / \fBP\fP"
+Pause tijdens het afspelen.
+.IP "\fB0\fP"
+Ga naar het begin van huidige stream.
+.IP "\fB1\fP .. \fB9\fP"
+Ga naar 10%..90% van huidige stream.
+.IP "\fB<PgUp>\fP"
+Ga naar vorige stream in afspeellijst.
+.IP "\fB<PgDown>\fP"
+Ga naar volgende stream in afspeellijst.
+.IP "\fB+\fP"
+Selecteert het volgende audio kanaal (dit kan een paar seconde duren).
+.IP "\fB\-\fP"
+Selecteert het vorige audio kanaal.
+.IP "\fBQ\fP"
+Sluit het programma af.
+
+.SH BUGS
+geen, uiteraard ;-)
+Wel, natuurlijk zijn er een paar daarvan. U kunt waarschijnlijk het beste voor hulp
+vragen (en bugs rapporteren) op onze mailing list op <xine-user@lists.sf.net>.
+
+.SH ZIE OOK
+.BR xine (1),
+.UR http://www.xine-project.org/
+.BR http://www.xine-project.org/,
+.UE
+.UR http://aa\-project.sourceforge.net/aalib/
+.BR http://aa\-project.sf.net/aalib,
+.UE
+.BR xine-lib (3)
+
+.SH AUTEUR
+Deze handleiding is door Ronald Stroethoff <stroet43@zonnet.nl> voor het XINE-project vertaald.
+Het Engelse origineel is door Siggi Langauf voor het XINE-project  geschreven.
+
+.SH COPYRIGHT
+Auteursrecht \(co 2001 Het xine project.

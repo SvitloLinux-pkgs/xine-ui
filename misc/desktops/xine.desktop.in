@@ -1,0 +1,10 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=xine
+Comment=Video Player
+Exec=xine %U
+Icon=xine
+Terminal=false
+Type=Application
+Categories=Application;AudioVideo;Player;
+MimeType=

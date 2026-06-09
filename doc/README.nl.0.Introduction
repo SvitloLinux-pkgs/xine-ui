@@ -1,0 +1,34 @@
++++++++++++++++++++++++++                           +++++++++++++++++++++++++
+                           XINE: Een vrije (free) Video Speler       
++++++++++++++++++++++++++                           +++++++++++++++++++++++++
+
+
+xine is een vrije, onder GPL licentie staande media speler ontworpen om alles wat u wilt af te spelen.
+(We hebben wellicht dat nog niet bereikt, maar we zijn er heel dicht bij.)
+
+Dit is de documentatie voor de eindgebruiker van xine. U kunt meer documentatie vinden in
+de documentatie-mappen van de xine-lib en xine-ui pakketten, meestal zullen ze
+te vinden zijn in /usr/share/doc/ of /usr/share/doc/packages, of, als
+u zelf xine compileerd in /usr/local/share/doc/ of
+/usr/local/share/doc/packages.
+
+Verdere informatie zoals een lijst met de functionaliteiten,
+de software van andere projecten die we gebruiken en de lijst met wensen
+van de ontwikkelaars in het geval dat u xine wilt helpen met een donatie
+kan gevonden worden op de website van xine op http://www.xine-project.org/.
+
+Als u met xine problemen ondervindt, ga dan eerst kijken in de
+FAQ, die samen met xine-lib moet komen. Daarnaast kunt u altijd de laatste versie
+vinden op de website http://www.xine-project.org/faq.
+
+Er is ook documentatie voor ontwikkelaars beschikbaar, genaamd de xine hacker's guide.
+Als u wilt gaan helpen met het uitbreiden van xine of gewoon wilt weten hoe xine
+intern werkt, dan moet deze bestuderen. U zou het op uw systeem geïnstalleerd moeten vinden
+in HTML vorm, maar u kunt ook de laatste versie vinden op
+http://www.xine-project.org/hackersguide.
+
+Als alles faalt en u heeft nog steeds vragen, vraag het dan op de xine-user mailing
+list op sourceforge voor gebruikers-problemen of de xine-devel list voor vragen over
+xine development.
+
+Veel plezier met xine.

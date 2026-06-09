@@ -1,0 +1,74 @@
+.\" -*-Nroff-*-
+.\""
+.\" NAME should be all caps, SECTION should be 1-8, maybe w/ subsection
+.\" other parms are allowed: see man(7), man(1)
+.\""
+.TH XINE-REMOTE 1 2002-04-16 "Het xine project"
+.SH NAME
+xine-remote \- een klein programmaatje om contact te maken met de XINE remote control server.
+.SH SYNOPSIS
+.B xine-remote
+.I "[options]"
+.SH "OMSCHRIJVING"
+Deze pagina in de handleiding beschrijft kort het programma
+.BR xine-remote
+.PP
+.B xine-remote
+kan een \fIraw\fP telnet verbinding naar een XINE remote control server vervangen.
+Het gebruikt de \fBreadline\fP faciliteiten (aanvulling, vi/emacs sneltoetsen, commando geschiedenis, enz...).
+Standaard probeert het een verbinding te maken met de localhost, waarbij het de standaard poort gebruikt (zie \fIxine\fP(1)).
+.SH OPTIES
+Het programma volgt de normale GNU command line syntax,
+met lange opties beginnend met twee dashes (\`\-\').
+Een korte opsomming van de opties vindt u hieronder.
+.TP
+.BR \-H,\ \-\-host\  <hostname>
+Probeert een verbinding op te bouwenmet  <\fBhostname\fP>.
+.TP
+.BR \-P,\ \-\-port\  <port>
+Probeert met de host te verbinden met gebruik van <\fBport\fP>.
+.TP
+.BR \-c,\ \-\-command\  <command>
+Zend <\fBcommand\fP> naar de server en sluit dan af.
+Om het commando moeten single quotes (´) worden gebruikt als er spaties of speciale karakters
+in voorkomen.
+.TP
+.BR \-n,\ \-\-noconnect
+Maak geen verbinding bij het opstarten.
+.TP
+.BR \-v,\ \-\-version
+Toont versie.
+.TP
+.BR \-h,\ \-\-help
+Toont een korte opsomming van de beschikbare opties.
+.br
+.SH COMMANDOS
+Een paar commando's zijn beschikbaar voor het openen en sluiten van een verbinding:
+.TP
+.B ?
+Toont alle beschikbare commando's (die van xine-remote + en die van de server voor als de verbinding is gemaakt).
+.TP
+.BR help\  <command>
+Toont het doel van <\fBcommand\fP>, als wordt weggelaten, dan toont het alle beschikbare commando's.
+.TP
+.BR syntax\  <command>
+Toont het gebruik van <\fBcommand\fP>.
+.TP
+.B version
+Toont de versie.
+.TP
+.BR open\  <server[:port]>
+Opent een verbinding met de \fBserver\fP. 
+Een \fBport\fP kan optioneel worden opgegeven, door de dubbele punt (\fB:\fP) als separator te gebruiken.
+.TP
+.B close
+Sluit de verbinding.
+.TP
+.B quit
+Verlaat xine-remote.
+.SH "Zie ook"
+.BR xine (1).
+
+.SH AUTEUR
+Deze handleiding is door Ronald Stroethoff <stroet43@zonnet.nl> voor het XINE-project vertaald.
+Deze pagina in de handleiding is geschreven door Daniel Caujolle-Bert <f1rmb@users.sourceforge.net> voor het XINE project.

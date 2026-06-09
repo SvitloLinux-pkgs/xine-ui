@@ -1,0 +1,49 @@
+Xine kan op afstand worden bediend met een IR (afstandbediening voor de televisie). Hiervoor moet u
+LIRC (http://www.lirc.org) hebben geïnstalleerd.
+      
+U moet dan enkele items aan uw ~/.lircrc toevoegen, zoiets als dit:
+
+       begin
+               remote = SAMSUNG
+               button = Button_Play
+               prog   = xine
+               repeat = 0
+               config = Play
+       end
+       begin
+               remote = SAMSUNG
+               button = Button_1
+               prog   = xine
+               repeat = 0
+               config = SetPosition10%
+       end
+
+xine kan zelf een voorstel voor lirc items generen, gebruik hiervoor 'xine --keymap=lirc',
+waarvan u vervolgens het resultaat naar een bestand kan sturen om vervolgens de instellingen naar wens aan te passen.
+
+Elk item zal er als volgt zien:
+
+       # Reduce the output window size.
+       begin
+               remote = xxxxx
+               button = xxxxx
+               prog   = xine
+               repeat = 0
+               config = WindowReduce
+       end
+
+Het is dan uw taak om de gewenste naam en knop op de IR te specificeren.
+
+
+Om een afspeellijst uit een geselecteerde plugin te krijgen, kunt u 
+de speciale trefwoord 'PlaylistFrom:' gebruiken, gevolgd door de naam van de plugin (hetzelfde
+als bij de knop in het paneelvenster):
+
+       # Retrieve playlist from DVD plugin.
+       begin
+               remote = xxxxx
+               button = xxxxx
+               prog   = xine
+               repeat = 0
+               config = PlaylistFrom:DVD
+       end

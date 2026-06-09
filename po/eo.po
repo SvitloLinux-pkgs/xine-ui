@@ -1,0 +1,3297 @@
+# Esperanto language support for xine.
+# Copyright (C) - the same YEARS of the xine project
+# This file is distributed under the same license as the Xine package.
+# Antonio C. Codazzi "la Filozofo" <f_sophia@libero.it>, 2007.
+#
+# Esperanto's special letters = ĉŝĝĥĵ
+#
+# Special terms: Demuxer (Malmuksoro => Malmultipleksoro), Playlist (legolisto),
+# Deinterlace (Malplektado), Framegrabber (ekprenilo de filmeroj), Modeline (Reĝimlinio),
+# Rate (kvanto)
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: eo\n"
+"Report-Msgid-Bugs-To: xine-devel@lists.sourceforge.net\n"
+"POT-Creation-Date: 2023-01-07 21:29+0200\n"
+"PO-Revision-Date: 2007-04-25 00:55+0200\n"
+"Last-Translator: Antonio Codazzi <f_sophia@libero.it>\n"
+"Language-Team: Esperanto\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms:  nplurals=2; plural=(n != 1);\n"
+
+msgid "Audio Volume"
+msgstr "Laŭteco"
+
+msgid "Playlist: no loop."
+msgstr "Legolisto: neniu iteracio."
+
+msgid "Playlist: loop."
+msgstr "Legolisto: iteracio."
+
+msgid "Playlist: entry repeat."
+msgstr "Legolisto: ripetu "
+
+msgid "Playlist: shuffle."
+msgstr "Legolisto: miksu"
+
+msgid "Playlist: shuffle forever."
+msgstr "Legolisto: miksu ĉiam"
+
+#. TRANSLATORS: the next snippets define a menu tree.
+#. * Wherever you got something like "foo", "foo/bar" and "foo/bar/buff",
+#. * make sure to translate all "foo"s the same way,
+#. * and all "bar"s aother same way.
+#. * Also, just leave "SEP" as is.
+#. * Different translations for the same word sometimes are good style.
+#. * However, here they will create unintended extra branches.
+msgid "Show controls"
+msgstr "Montru regilojn"
+
+msgid "Show video window"
+msgstr "Montru fenestron de filmo"
+
+msgid "Fullscreen"
+msgstr "Tutekrane"
+
+msgid "Window frame"
+msgstr ""
+
+msgid "Open/File..."
+msgstr "Malfermu/Dosiero..."
+
+msgid "Open/Playlist..."
+msgstr "Malfermu/Legolisto..."
+
+msgid "Open/Location..."
+msgstr "Malfermu/Loko..."
+
+msgid "Playback/Play"
+msgstr "Legado/Legu"
+
+msgid "Playback/Stop"
+msgstr "Legado/Haltu"
+
+msgid "Playback/Pause"
+msgstr "Legado/Paŭzu"
+
+msgid "Playback/SEP"
+msgstr "Legado/SEP"
+
+msgid "Playback/Next MRL"
+msgstr "Legado/Sekva MRL"
+
+msgid "Playback/Previous MRL"
+msgstr "Legado/Antaŭa MRL"
+
+msgid "Playback/Increase Speed"
+msgstr "Legado/Pliigu Rapidon"
+
+msgid "Playback/Decrease Speed"
+msgstr "Legado/Malpliigu Rapidon"
+
+msgid "Playlist/Get from"
+msgstr "Legolisto/Akiru el"
+
+msgid "Playlist/Load..."
+msgstr "Legolisto/Ŝargu..."
+
+msgid "Playlist/Editor..."
+msgstr "Legolisto/Redaktilo..."
+
+msgid "Playlist/SEP"
+msgstr "Legolisto/SEP"
+
+msgid "Playlist/Loop modes"
+msgstr "Legolisto/Interaciaj modusoj"
+
+msgid "Playlist/Loop modes/Disabled"
+msgstr "Legolisto/Interaciaj modusoj/Malebligu"
+
+msgid "Playlist/Loop modes/Loop"
+msgstr "Legolisto/Interaciaj modusoj/Interacio"
+
+msgid "Playlist/Loop modes/Repeat Selection"
+msgstr "Legolisto/Interaciaj modusoj/Ripetu Elektaĵon"
+
+msgid "Playlist/Loop modes/Shuffle"
+msgstr "Legolisto/Interaciaj modusoj/Mikso"
+
+msgid "Playlist/Loop modes/Non-stop Shuffle"
+msgstr "Legolisto/Interaciaj modusoj/Senhalta Mikso"
+
+msgid "Playlist/Continue Playback"
+msgstr "Legolisto/Daŭra Legado"
+
+msgid "Menus/Navigation..."
+msgstr "Menuoj/Foliumo..."
+
+msgid "Menus/SEP"
+msgstr "Menuoj/SEP"
+
+msgid "Stream/Information..."
+msgstr "Datumstrio/Informoj..."
+
+msgid "Stream/Information (OSD)"
+msgstr "Datumstrio/Informoj (OSD)"
+
+msgid "Video/Deinterlace"
+msgstr "Video/Malplektado"
+
+msgid "Video/SEP"
+msgstr "Video/SEP"
+
+msgid "Video/Aspect ratio"
+msgstr "Video/Proporcio"
+
+msgid "Video/Aspect ratio/Automatic"
+msgstr "Video/Proporcio/Aŭtomata"
+
+msgid "Video/Aspect ratio/Square"
+msgstr "Video/Proporcio/Kvadrata"
+
+msgid "Video/Aspect ratio/4:3"
+msgstr "Video/Proporcio/4:3"
+
+msgid "Video/Aspect ratio/Anamorphic"
+msgstr "Video/Proporcio/Anamorfia"
+
+msgid "Video/Aspect ratio/DVB"
+msgstr "Video/Proporcio/DVB"
+
+msgid "Video/200%"
+msgstr "Video/200%"
+
+msgid "Video/100%"
+msgstr "Video/100%"
+
+msgid "Video/50%"
+msgstr "Video/50%"
+
+msgid "Video/mirrored"
+msgstr ""
+
+msgid "Video/upside down"
+msgstr ""
+
+msgid "Video/Postprocess/Chain Reaction..."
+msgstr "Video/Postprocezado/Ĉenreakcio..."
+
+msgid "Video/Postprocess/Enable Postprocessing"
+msgstr "Video/Postprocezado/Ebligu Postprocezadon"
+
+msgid "Audio/Volume/Mute"
+msgstr "Aŭdo/Laŭteco/Mutigu"
+
+msgid "Audio/Volume/Increase 10%"
+msgstr "Aŭdo/Laŭteco/Pliigu je 10%"
+
+msgid "Audio/Volume/Decrease 10%"
+msgstr "Aŭdo/Laŭteco/Malpliigu je 10%"
+
+msgid "Audio/Channel"
+msgstr "Aŭdo/Kanalo"
+
+msgid "Audio/Visualization"
+msgstr "Aŭdo/Videbligo"
+
+msgid "Audio/SEP"
+msgstr "Aŭdo/SEP"
+
+msgid "Audio/Postprocess"
+msgstr "Aŭdo/Postprocezado"
+
+msgid "Audio/Postprocess/Chain Reaction..."
+msgstr "Aŭdo/Postprocezado/Ĉenreakcio..."
+
+msgid "Audio/Postprocess/Enable Postprocessing"
+msgstr "Aŭdo/Postprocezado/Ebligu Postprocezado"
+
+msgid "Subtitle/Channel"
+msgstr "Surskribaĵoj/Kanalo"
+
+msgid "Settings/Setup..."
+msgstr "Agordoj/Agordaĵo..."
+
+msgid "Settings/Skin Downloader..."
+msgstr "Agordoj/Elŝutilo de Etosoj..."
+
+msgid "Settings/Keymap Editor..."
+msgstr "Agordoj/Redaktilo de Klavarmapo"
+
+msgid "Settings/Video..."
+msgstr "Agordoj/Video..."
+
+msgid "Settings/Audio..."
+msgstr "Agordoj/Audio..."
+
+msgid "Settings/TV Analog..."
+msgstr "Agordoj/Analoga TV..."
+
+msgid "Help..."
+msgstr "Helpilo..."
+
+msgid "Logs..."
+msgstr "Protokoloj"
+
+msgid "Quit"
+msgstr "Eliro"
+
+#, c-format
+msgid "xine %s"
+msgstr "xine %s"
+
+msgid "Open/Subtitle..."
+msgstr "Malfermu/Surskribaĵoj"
+
+msgid "Playlist/Save..."
+msgstr "Legolisto/Konservu..."
+
+msgid "Audio/Visualization/None"
+msgstr "Aŭdo/Videbligo/Nenio"
+
+msgid "Audio/Channel/Off"
+msgstr "Aŭdo/Kanalo/Elkluda pos."
+
+msgid "Audio/Channel/Auto"
+msgstr "Aŭdo/Kanalo/Aŭtomata"
+
+msgid "Subtitle/Channel/Off"
+msgstr "Surkribaĵoj/Kanalo/Elkluda pos."
+
+msgid "Subtitle/Channel/Auto"
+msgstr "Surskribaĵoj/Kanalo/Aŭtomata"
+
+msgid "Menu 1"
+msgstr "Menuo 1"
+
+msgid "Menu 2"
+msgstr "Menuo 2"
+
+msgid "Menu 3"
+msgstr "Menuo 3"
+
+msgid "Menu 4"
+msgstr "Menuo 4"
+
+msgid "Menu 5"
+msgstr "Menuo 5"
+
+msgid "Menu 6"
+msgstr "Menuo 6"
+
+msgid "Menu 7"
+msgstr "Menuo 7"
+
+msgid "Menu toggle"
+msgstr "Mastrumu menuon"
+
+msgid "Title"
+msgstr "Titolo"
+
+msgid "Root"
+msgstr "Radiko"
+
+msgid "Subpicture"
+msgstr "Subbildo"
+
+msgid "Audio"
+msgstr "Aŭdo"
+
+msgid "Angle"
+msgstr "Angulo"
+
+msgid "Part"
+msgstr "Parto"
+
+msgid "Top Menu"
+msgstr ""
+
+msgid "Popup Menu"
+msgstr ""
+
+msgid "Menus"
+msgstr "Menuoj"
+
+msgid "Playback"
+msgstr "Legado"
+
+msgid "Add Mediamark"
+msgstr "Aldonu Plurmedian markon"
+
+msgid "Off"
+msgstr "Elkluda pos."
+
+msgid "Auto"
+msgstr "Aŭtomate"
+
+msgid "Subtitle"
+msgstr "Surskribaĵoj"
+
+msgid "Scan"
+msgstr "Skanado"
+
+msgid "Add"
+msgstr "Aldonu"
+
+msgid "Play"
+msgstr "Legu/Ludu"
+
+msgid "Edit"
+msgstr "Redaktu"
+
+msgid "Delete"
+msgstr "Forigu"
+
+msgid "Delete All"
+msgstr "Forigu ĉion"
+
+msgid "Move Up"
+msgstr "Movu Supren"
+
+msgid "Move Down"
+msgstr "Movu Suben"
+
+msgid "Playlist"
+msgstr "Legolisto"
+
+msgid "Reset video settings"
+msgstr "Reŝargu agordordojn de video"
+
+#. TRANSLATORS: last of menu tree snippets.
+msgid "Video Control"
+msgstr "Videoregiloj"
+
+#, c-format
+msgid ""
+"You tried to change the configuration with a cfg: MRL.\n"
+"This is not allowed unless you enable the 'misc.implicit_config' setting "
+"after reading and understanding its help text."
+msgstr ""
+"Vi provis ŝanĝi agordadon per cfg dosiero: MRL.\n"
+"Tio ne estas permesita krome se vi ebligas agordoj pri 'misc."
+"implicit_config'post kiam vi legis kaj komprenis ĝian helpan tekston."
+
+#, c-format
+msgid ""
+"For security reason, you're not allowed to change the configuration entry "
+"named '%s'."
+msgstr ""
+"Pro kialo de sekureco, vi ne rajtas ŝanĝi la agordan eron nomiĝita '%s'."
+
+#, c-format
+msgid "%s: option `%s' is ambiguous\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `--%s' doesn't allow an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `%c%s' doesn't allow an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `%s' requires an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: unrecognized option `--%s'\n"
+msgstr ""
+
+#, c-format
+msgid "%s: unrecognized option `%c%s'\n"
+msgstr ""
+
+#, c-format
+msgid "%s: illegal option -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: invalid option -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option requires an argument -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `-W %s' is ambiguous\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `-W %s' doesn't allow an argument\n"
+msgstr ""
+
+msgid "xine audio control Window"
+msgstr ""
+
+msgid "Audio amplification"
+msgstr "Nivelo de amplifo"
+
+msgid "Neutral sound"
+msgstr ""
+
+msgid "Dismiss"
+msgstr "Rezignu"
+
+msgid "Close control window"
+msgstr "Fermu fenestron de regiloj"
+
+#, c-format
+msgid ""
+"The stream '%s' isn't supported by xine:\n"
+"\n"
+msgstr ""
+"La datumstrio '%s' ne estas subtenita de xine:\n"
+"\n"
+
+#, c-format
+msgid ""
+"The stream '%s' uses an unsupported codec:\n"
+"\n"
+msgstr ""
+"La datumstrio '%s' uzas nesubtenitan kodaĵon:\n"
+"\n"
+
+#, c-format
+msgid "Video Codec: %s (%s)\n"
+msgstr "Videokodaĵo: %s (%s)\n"
+
+msgid "Unavailable"
+msgstr "Nedisponebla"
+
+#, c-format
+msgid "Audio Codec: %s (%s)\n"
+msgstr "Aŭdokodaĵo: %s (%s)\n"
+
+msgid "Start Playback ?"
+msgstr "Ĉu mi devas startigi legon?"
+
+msgid ""
+"\n"
+"Start playback anyway ?\n"
+msgstr ""
+"\n"
+"Ĉu mi devas startigi legon ĉiukaze?\n"
+
+msgid "No MRL (input stream) specified"
+msgstr "Neniu MRL (eniga datumstrio) estis specifita"
+
+#, c-format
+msgid "Aspect ratio: %s"
+msgstr "Proporcio: %s"
+
+#, c-format
+msgid "Deinterlace: %s"
+msgstr "Malplektado: %s"
+
+msgid "enabled"
+msgstr "ebligita"
+
+msgid "disabled"
+msgstr "malebligita"
+
+#, c-format
+msgid "%s(): can't create new thread (%s)\n"
+msgstr "%s(): estas neeble krei novan fadenon (%s)\n"
+
+#, c-format
+msgid "Video post plugins: %s."
+msgstr "Kromaĵo por videa postprocezado: %s."
+
+msgid "Amplification Level"
+msgstr "Nivelo de amplifo"
+
+#, c-format
+msgid "Audio post plugins: %s."
+msgstr "Kromaĵo por aŭda postprocezado: %s."
+
+#, c-format
+msgid "TV Mode: %d"
+msgstr "TV Moduso: %d"
+
+msgid "Select"
+msgstr "Elektu"
+
+msgid "Select all"
+msgstr "Elektu ĉion"
+
+msgid "Stream(s) Loading"
+msgstr "Ŝargo de datumstrio(j)"
+
+msgid "Pick a subtitle file"
+msgstr "Prenu dosieron de surskribaĵoj"
+
+msgid "Hue"
+msgstr "Nuan"
+
+msgid "Saturation"
+msgstr "Saturado"
+
+msgid "Brightness"
+msgstr "Heleco"
+
+msgid "Contrast"
+msgstr "Kontrasto"
+
+msgid "Gamma"
+msgstr ""
+
+msgid "Sharpness"
+msgstr ""
+
+msgid "Noise"
+msgstr ""
+
+msgid "Control HUE value"
+msgstr "Regilo por valoro de NUANCO"
+
+msgid "Control SATURATION value"
+msgstr "Regilo por valoro de SATURADO"
+
+msgid "Control BRIGHTNESS value"
+msgstr "Regilo por valoro de HELECO"
+
+msgid "Control CONTRAST value"
+msgstr "Regilo por valoro de KONTRASTO"
+
+msgid "Control GAMMA value"
+msgstr "Regilo por valoro de GAMMA"
+
+msgid "Control SHARPNESS value"
+msgstr ""
+
+msgid "Control NOISE REDUCTION value"
+msgstr ""
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Hue"
+msgstr "Nuan"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Sat"
+msgstr "Sat"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Brt"
+msgstr "Hel"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Ctr"
+msgstr "Ktr"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Gam"
+msgstr ""
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Sha"
+msgstr "Sat"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Noi"
+msgstr ""
+
+msgid "hue value"
+msgstr "valoro de nuanco"
+
+msgid "saturation value"
+msgstr "valoro de saturado."
+
+msgid "brightness value"
+msgstr "valoro de heleco."
+
+msgid "contrast value"
+msgstr "valoro de kontrasto"
+
+msgid "gamma value"
+msgstr "valoro de gamma"
+
+msgid "sharpness value"
+msgstr ""
+
+msgid "noise reduction value"
+msgstr ""
+
+msgid "Hue value."
+msgstr "Valoro de nuanco."
+
+msgid "Saturation value."
+msgstr "Valoro de saturado."
+
+msgid "Brightness value."
+msgstr "Valoro de heleco."
+
+msgid "Contrast value."
+msgstr "Valoro de kontrasto"
+
+msgid "Gamma value."
+msgstr "Valoro de gamma."
+
+msgid "Sharpness value."
+msgstr ""
+
+msgid "Noise reduction value."
+msgstr ""
+
+msgid "control: couldn't find image for background\n"
+msgstr "regilo: estas neeble trovi bildon por malfono\n"
+
+msgid "xine Control Window"
+msgstr "Fenestro de Regiloj por xine"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Choose a Skin"
+msgstr "Elektu Etoson"
+
+#, c-format
+msgid "%s(): couldn't find image for background\n"
+msgstr "%s(): estas neeble trovi bildon por malfono\n"
+
+msgid "Download in progress"
+msgstr "Plenumante elŝuton"
+
+#. TRANSLATORS: only ASCII characters (skin)
+#, c-format
+msgctxt "skin"
+msgid "Download progress: %d%%."
+msgstr "Plenumante elsuton: %d%%."
+
+msgid "Done"
+msgstr "Farite"
+
+msgid "More..."
+msgstr "Pli..."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"There is no input plugin available to handle '%s'.\n"
+"Maybe MRL syntax is wrong or file/stream source doesn't exist."
+msgstr ""
+"- eraro de xine-motoro -\n"
+"\n"
+"Ne estas eniga kromaĵo disponebla por mastrumi '%s'.\n"
+"Eble la MRL-sintako estas malĝusta aŭ la fonto de dosiero/datumstio ne "
+"ekzistas."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"There is no demuxer plugin available to handle '%s'.\n"
+"Usually this means that the file format was not recognized."
+msgstr ""
+"- eraro de xine-motoro -\n"
+"\n"
+"Ne estas disponebla kromaĵo de malmuksoro por mastrumi '%s'.\n"
+"Kutime tio signifas ke la dosierformato ne estas rekonita."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Demuxer failed. Maybe '%s' is a broken file?\n"
+msgstr ""
+"- eraro de xine-motoro -\n"
+"\n"
+"Malmuksoro malsukcesis. Ĉu eble '%s' estas difekta dosiero?\n"
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Malformed mrl. Mrl '%s' seems malformed/invalid.\n"
+msgstr ""
+"- eraro de xine-motoro -\n"
+"\n"
+"Miskvalita MRL. La MRL '%s' ŝajnas difekta/nevalida.\n"
+"\n"
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Input plugin failed to open mrl '%s'\n"
+msgstr ""
+"- eraro de xine-motoro -\n"
+"\n"
+"Eniga kromaĵo malsukcesis malfermi MRL '%s'\n"
+
+msgid ""
+"- xine engine error -\n"
+"\n"
+"!! Unhandled error !!\n"
+msgstr ""
+"- eraro de xine-motoro -\n"
+"\n"
+"!! Nemastrumita Eraro !!\n"
+
+msgid "Opening mozilla web browser, this might take a while..."
+msgstr "Malfermante Mozilla retumilon, ĝi bezonus iomete da tempo... "
+
+msgid ""
+"The amount of dropped frame is too high, your system might be slow, not "
+"properly optimized or just too loaded.\n"
+"\n"
+"http://www.xine-project.org/faq#SPEEDUP"
+msgstr ""
+"Kvanto da forĵetitaj filmeroj estas tro granda, do via sistemo povus esti "
+"malrapida aŭ ne taŭge optimumigita aŭ nur tro ŝarĝita.\n"
+"\n"
+"http://www.xine-project.org/faq#SPEEDUP"
+
+msgid "Warn user when too much frames are dropped."
+msgstr "Ĝi avertas la Uzanton kiam tro multaj filmeroj estas forĵetitaj."
+
+msgid "Learn More..."
+msgstr "Lernu Pli multe..."
+
+msgid "Disable this warning."
+msgstr "Malebligu ĉi tiun averton"
+
+msgid "Zoom: 1:1"
+msgstr "Zomo: 1:1"
+
+#, c-format
+msgid "Zoom: 200%%"
+msgstr "Zomo: 200%%"
+
+#, c-format
+msgid "Zoom: 50%%"
+msgstr "Zomo: 50%%"
+
+#, c-format
+msgid "A/V offset: %s"
+msgstr "A/V aspekto: %s"
+
+msgid "A/V Offset: reset."
+msgstr "A/V Aspekto: re-agordo."
+
+#, c-format
+msgid "SPU Offset: %s"
+msgstr "SPU Aspekto: %s"
+
+msgid "SPU Offset: reset."
+msgstr "SPU Aspekto: re-agordo."
+
+msgid "No text to display!"
+msgstr "Neniu tekston por montri!"
+
+#, c-format
+msgid "Playlist: %s"
+msgstr "Legolisto: %s"
+
+msgid "Stop (persistent)"
+msgstr ""
+
+msgid "Stop"
+msgstr "Halto"
+
+msgid "Continue"
+msgstr "Daŭro"
+
+msgid "Video upright"
+msgstr ""
+
+msgid "Video mirrored"
+msgstr ""
+
+msgid "Video upside down"
+msgstr ""
+
+msgid "Video upside down and mirrored"
+msgstr ""
+
+msgid "Enable extra XLib thread safety."
+msgstr ""
+
+msgid ""
+"This is needed for some very old XLib/XCB versions.\n"
+"Otherwise, it may boost or brake performance - just try out."
+msgstr ""
+
+msgid "Synchronized X protocol (debug)"
+msgstr "Sinkronigita X protokolo (senĉimigo)"
+
+msgid ""
+"Do X transactions in synchronous mode. Very slow, use only for debugging!"
+msgstr ""
+"Ĝi plenumas transakciojn de X en sinkronigita moduso. Ĝi estas tre "
+"malrapida, do uzu ĝin nur por senĉimigo!"
+
+msgid "Windows stacking"
+msgstr "Stako de fenestroj"
+
+msgid ""
+"Use WM layer property to place windows on top\n"
+"except for the video window in non-fullscreen mode."
+msgstr ""
+"Ĝi uzas ecojn de tavolo de fenestradministrilo por lokigi la fenestroj sur "
+"la pinto,\n"
+"tamen ne por fenestro de filmo tutekrane."
+
+msgid "Windows stacking (more)"
+msgstr "Stako de fenestroj (pli)"
+
+msgid ""
+"Use WM layer property to place windows on top\n"
+"for all windows (surpasses the 'layer_above' setting)."
+msgstr ""
+"Ĝi uzas ecojn de tavolo de fenestradministrilo por lokigi la fenestroj sur "
+"la pinto\n"
+"por ĉiuj fenestroj (pli 'layer_above')."
+
+msgid "Snapshot location"
+msgstr "Lokado de ekfotoj"
+
+msgid "Where snapshots will be saved."
+msgstr "Kie ekfotoj estos konservitaj"
+
+msgid "Screensaver reset interval (s)"
+msgstr "Intervalo de reagordo de ekrankurteno (sek.)"
+
+msgid ""
+"Time, in seconds, between two faked events to keep a screensaver quiet, 0 to "
+"disable."
+msgstr ""
+"Tempo, en sekundoj, inter du falsaj eventoj por teni ekrankurtenon "
+"trankvila, 0 por malebligi."
+
+msgid "Chapter hopping"
+msgstr "Transsaltu ĉapitron"
+
+msgid "Play next|previous chapter instead of mrl (dvdnav)"
+msgstr "Ĝi legas la antaŭan|sekvan ĉapitron anstataŭ MRL (dvdnav)"
+
+msgid "Visibility behavior of output window"
+msgstr "Agmaniero de videbleco de eliga fenestro"
+
+msgid "Hide video output window if there is no video in the stream"
+msgstr "Kaŝu la fenestron de videoeligo se ne estas filmo en datumstio"
+
+msgid "Visiblility behavior of panel"
+msgstr "Agmaniero de videbleco de panelo"
+
+msgid ""
+"Automatically show/hide panel window, according to "
+"auto_video_output_visibility"
+msgstr ""
+"Ĝi aŭtomate montras/kaŝas fenestron de panelo, konforme al "
+"auto_video_output_visibility"
+
+msgid "Event sender behavior"
+msgstr "Agmaniero de sinkronigilo de eventoj"
+
+msgid "Event sender window stick to main panel"
+msgstr "Fenestro de sinkronigilo de eventoj algluita al ĉefa panelo"
+
+msgid "Visual animation style"
+msgstr "Stilo de videa animacio"
+
+msgid ""
+"Display some video animations when current stream is audio only (eg: mp3)."
+msgstr ""
+"Ĝi montras kelkajn videajn animaciojn se la nuna datumstrio estas nur aŭda "
+"(eg: mp3)."
+
+msgid "Stream information"
+msgstr "Pri datumstrio"
+
+msgid "Update stream information (in stream info window) each half seconds."
+msgstr ""
+"Ĝi ĝisdatigas informojn pri datumstrio (en fenestro de informoj pri "
+"datumstrio) je ĉiu duonsekundo"
+
+msgid "Skin Server Url"
+msgstr "URL de Servilo por Etosoj"
+
+msgid "From where we can get skins."
+msgstr "El kie ni povas akiri etosojn"
+
+msgid "Enable OSD support"
+msgstr "Ebligu subtenon por OSD"
+
+msgid ""
+"Enabling OSD permit one to display some status/informations in output window."
+msgstr "Ebligante OSD, ĝi permitas montri staton/informojn en eliga fenestro."
+
+msgid "Use unscaled OSD"
+msgstr "Uzu neskalitan OSD"
+
+msgid "Use unscaled (full screen resolution) OSD if possible"
+msgstr "Ĝi uzas neskalitan OSD (tutekrana difino) se ĝi estas ebla"
+
+msgid "Dismiss OSD time (s)"
+msgstr "Rezignu tempo(j)n de OSD"
+
+msgid "Persistence time of OSD visual, in seconds."
+msgstr "Pludaŭra tempo de OSD-vido, en sekundoj."
+
+msgid "Change xine's behavior for unexperienced user"
+msgstr "Ŝanĝu agmanieron de xine por malspertaj uzantoj"
+
+msgid "In this mode, xine take some decisions to simplify user's life."
+msgstr ""
+"En ĉi moduso, xine alprenas kelkajn decidojn por simpligi la vivon de la "
+"uzanto"
+
+msgid "Ask user for playback with unsupported codec"
+msgstr "Demandu al uzanto pri lego per nesubtenita kodaĵo"
+
+msgid ""
+"If xine don't support audio or video codec of current stream the user will "
+"be asked if the stream should be played or not"
+msgstr ""
+"Se xine ne subtenas aŭdan aŭ videan kodaĵon de nuna datumstrio, la uzanto "
+"estos pridemandita pri legi aŭ ne legi la datumstrion"
+
+msgid "Configuration experience level"
+msgstr "Agordo de spertnivelo"
+
+msgid ""
+"Level of user's experience, this will show more or less configuration "
+"options."
+msgstr ""
+"Nivelo de sperteco de la uzanto, ĝi montros pli aŭ malpli da opcioj laŭ "
+"agordo."
+
+msgid "Amplification level"
+msgstr "Nivelo de amplifo"
+
+msgid "Display splash screen"
+msgstr "Montru startbildon"
+
+msgid "If enabled, xine will display its splash screen"
+msgstr "Se ĝi estas ebligita, xine montros sian startbildon"
+
+msgid "Audio mixer control method"
+msgstr "Mastruma metodo por aŭda miksilo"
+
+msgid "Which method used to control audio volume."
+msgstr "Metodo uzata por mastrumi laŭtecon."
+
+msgid "Menu shortcut style"
+msgstr "Stilo de menuo-kurtvojo"
+
+msgid "Shortcut representation in menu, 'Ctrl,Alt' or 'C,M'."
+msgstr "Prezento de kurtvojo en menuo, 'Strkl,Alt' aŭ 'S,M'."
+
+msgid "Up"
+msgstr "Supre"
+
+msgid "Left"
+msgstr "Maldekstre"
+
+msgid "Right"
+msgstr "Dekstre"
+
+msgid "Down"
+msgstr "Sube"
+
+msgid "Angle +"
+msgstr "Angulo +"
+
+msgid "Angle -"
+msgstr "Angulo -"
+
+msgid "Menu"
+msgstr "Menuo"
+
+msgid "Red"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Yellow"
+msgstr ""
+
+msgid "Blue"
+msgstr ""
+
+msgid "xine Event Sender"
+msgstr "Sinkronigilo de eventoj por xine"
+
+msgid "Close"
+msgstr "Fermu"
+
+#, fuzzy
+msgid "All"
+msgstr "Alt"
+
+#, fuzzy
+msgid "Media"
+msgstr "Mutigita"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Images"
+msgstr ""
+
+#, fuzzy
+msgid "Subtitles"
+msgstr "Surskribaĵoj"
+
+#, fuzzy
+msgid "Playlists"
+msgstr "Legolisto"
+
+msgid "Apply"
+msgstr "Apliku"
+
+msgid "Cancel"
+msgstr "Rezignu"
+
+#, c-format
+msgid "Unable to open directory '%s': %s."
+msgstr "Estas neeble malfermi dosierujon '%s': %s."
+
+#, c-format
+msgid "Unable to delete file '%s': %s."
+msgstr "Estas neeble forigi dosieron '%s': %s."
+
+msgid "Confirm deletion ?"
+msgstr "Ĉu vi konfirmas forigon?"
+
+#, c-format
+msgid "Unable to rename file '%s' to '%s': %s."
+msgstr "Estas neeble renomi dosieron '%s' per '%s': %s."
+
+msgid "Rename file"
+msgstr "Renomu dosieron"
+
+#, c-format
+msgid "Unable to create the directory '%s': %s."
+msgstr "Estas neeble krei dosierujon '%s': %s."
+
+msgid "Create a new directory"
+msgstr "Kreu novan dosierujon"
+
+msgid "File Browser"
+msgstr "Foliumilo"
+
+msgid "Show hidden file"
+msgstr "Montru kaŝitajn dosierojn"
+
+msgid "Rename"
+msgstr "Renomu"
+
+msgid "Create a directory"
+msgstr "Kreu dosierujon"
+
+msgid "Undefined"
+msgstr "Nedifinita"
+
+msgid "Help"
+msgstr "Helpilo"
+
+msgid "No Help Section Available"
+msgstr "Neniu helpa sekcio disponebla"
+
+msgid "OOCH: key binding table is NULL.\n"
+msgstr "HUJ: la tabelo de klavorespondo estas NULL.\n"
+
+msgid "Ctrl"
+msgstr "Strkl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "None"
+msgstr "Nenio"
+
+msgid "Nothing selected"
+msgstr "Nenio elektita"
+
+msgid "Grab"
+msgstr "Prenu"
+
+msgid "No more space for additional entries!"
+msgstr ""
+
+#, c-format
+msgid ""
+"This key binding is redundant with action:\n"
+"\"%s\".\n"
+msgstr ""
+"Ĉi tiu klavorespondo estas redundanca kun ago:\n"
+"\"%s\".\n"
+
+msgid "Store new key binding"
+msgstr ""
+"Ĉu %s memoriĝas kiel\n"
+"'%s' klavorespondo?"
+
+msgid "Press keyboard keys to bind..."
+msgstr "Premu Klavoj de Klavaro..."
+
+msgid "Key Binding Editor"
+msgstr "Redaktilo de klavorespondo"
+
+msgid "Binding Action"
+msgstr "Ago de klavorespondo"
+
+msgid "Key"
+msgstr "Klavo"
+
+msgid "Modifiers"
+msgstr "Modifiloj"
+
+msgid "Alias"
+msgstr "Kromnomo"
+
+msgid "Save"
+msgstr "Konservu"
+
+msgid "Reset"
+msgstr "Reŝargu"
+
+msgid "ctrl"
+msgstr "strkl"
+
+msgid "meta"
+msgstr "meta"
+
+msgid "mod3"
+msgstr "mod3"
+
+msgid "mod4"
+msgstr "mod4"
+
+msgid "mod5"
+msgstr "mod5"
+
+msgid "start playback"
+msgstr "Ĉu mi devas startigi legon?"
+
+msgid "playback pause toggle"
+msgstr "Legado/Paŭzu"
+
+msgid "stop playback"
+msgstr "Haltu legon"
+
+msgid "close stream"
+msgstr ""
+
+msgid "take a snapshot"
+msgstr "Ekfoto"
+
+msgid "eject the current medium"
+msgstr "Elĵetu nunan plurmediaĵon"
+
+msgid "select and play next MRL in the playlist"
+msgstr ""
+
+msgid "select and play previous MRL in the playlist"
+msgstr ""
+
+msgid "select and play MRL in the playlist"
+msgstr ""
+
+msgid "loop mode toggle"
+msgstr ""
+
+msgid "stop playback after played stream"
+msgstr ""
+
+msgid "scan playlist to grab stream infos"
+msgstr ""
+
+msgid "add a mediamark from current playback"
+msgstr ""
+
+msgid "edit selected mediamark"
+msgstr "Aldonu Plurmedian markon"
+
+msgid "set position to -60 seconds in current stream"
+msgstr ""
+
+msgid "set position to +60 seconds in current stream"
+msgstr ""
+
+msgid "set position to -30 seconds in current stream"
+msgstr ""
+
+msgid "set position to +30 seconds in current stream"
+msgstr ""
+
+msgid "set position to -15 seconds in current stream"
+msgstr ""
+
+msgid "set position to +15 seconds in current stream"
+msgstr ""
+
+msgid "set position to -7 seconds in current stream"
+msgstr ""
+
+msgid "set position to +7 seconds in current stream"
+msgstr ""
+
+msgid "set position to beginning of current stream"
+msgstr ""
+
+msgid "set position to 1/10 of current stream"
+msgstr ""
+
+msgid "set position to 2/10 of current stream"
+msgstr ""
+
+msgid "set position to 3/10 of current stream"
+msgstr ""
+
+msgid "set position to 4/10 of current stream"
+msgstr ""
+
+msgid "set position to 5/10 of current stream"
+msgstr ""
+
+msgid "set position to 6/10 of current stream"
+msgstr ""
+
+msgid "set position to 7/10 of current stream"
+msgstr ""
+
+msgid "set position to 8/10 of current stream"
+msgstr ""
+
+msgid "set position to 9/10 of current stream"
+msgstr ""
+
+msgid "set position to end of current stream"
+msgstr ""
+
+msgid "increment playback speed"
+msgstr ""
+
+msgid "decrement playback speed"
+msgstr ""
+
+msgid "reset playback speed"
+msgstr ""
+
+msgid "increment audio volume"
+msgstr ""
+
+msgid "decrement audio volume"
+msgstr ""
+
+msgid "increment amplification level"
+msgstr ""
+
+msgid "decrement amplification level"
+msgstr ""
+
+msgid "reset amplification to default value"
+msgstr ""
+
+msgid "audio muting toggle"
+msgstr "Ŝanĝu en mutigita"
+
+msgid "select next audio channel"
+msgstr "Sekva aŭdokanalo"
+
+msgid "select previous audio channel"
+msgstr "Antaŭa aŭdokanalo"
+
+msgid "visibility toggle of audio post effect window"
+msgstr ""
+
+msgid "toggle post effect usage"
+msgstr ""
+
+msgid "select next sub picture (subtitle) channel"
+msgstr ""
+
+msgid "select previous sub picture (subtitle) channel"
+msgstr ""
+
+msgid "interlaced mode toggle"
+msgstr ""
+
+msgid "cycle aspect ratio values"
+msgstr "Proporcio"
+
+msgid "reduce the output window size by factor 1.2"
+msgstr ""
+
+msgid "enlarge the output window size by factor 1.2"
+msgstr ""
+
+msgid "set video output window to 50%"
+msgstr ""
+
+msgid "set video output window to 100%"
+msgstr ""
+
+msgid "set video output window to 200%"
+msgstr ""
+
+msgid "zoom in"
+msgstr ""
+
+msgid "zoom out"
+msgstr ""
+
+msgid "zoom in horizontally"
+msgstr ""
+
+msgid "zoom out horizontally"
+msgstr ""
+
+msgid "zoom in vertically"
+msgstr ""
+
+msgid "zoom out vertically"
+msgstr ""
+
+msgid "reset zooming"
+msgstr ""
+
+msgid "resize output window to stream size"
+msgstr ""
+
+msgid "flip video sideways"
+msgstr ""
+
+msgid "flip video upside down"
+msgstr ""
+
+msgid "fullscreen toggle"
+msgstr "Tutekrane"
+
+msgid "Xinerama fullscreen toggle"
+msgstr ""
+
+msgid "jump to media Menu"
+msgstr ""
+
+msgid "jump to Title Menu"
+msgstr ""
+
+msgid "jump to Root Menu"
+msgstr ""
+
+msgid "jump to Subpicture Menu"
+msgstr ""
+
+msgid "jump to Audio Menu"
+msgstr ""
+
+msgid "jump to Angle Menu"
+msgstr ""
+
+msgid "jump to Part Menu"
+msgstr ""
+
+msgid "menu navigate up"
+msgstr ""
+
+msgid "menu navigate down"
+msgstr ""
+
+msgid "menu navigate left"
+msgstr ""
+
+msgid "menu navigate right"
+msgstr ""
+
+msgid "menu select"
+msgstr ""
+
+msgid "jump to next chapter"
+msgstr ""
+
+msgid "jump to previous chapter"
+msgstr ""
+
+msgid "select next angle"
+msgstr ""
+
+msgid "select previous angle"
+msgstr ""
+
+msgid "visibility toggle of help window"
+msgstr ""
+
+msgid "visibility toggle of video post effect window"
+msgstr ""
+
+msgid "visibility toggle of output window"
+msgstr ""
+
+msgid "bordered window toggle of output window"
+msgstr ""
+
+msgid "visibility toggle of UI windows"
+msgstr ""
+
+msgid "visibility toggle of control window"
+msgstr ""
+
+msgid "visibility toggle of audio control window"
+msgstr ""
+
+msgid "visibility toggle of mrl browser window"
+msgstr ""
+
+msgid "visibility toggle of playlist editor window"
+msgstr ""
+
+msgid "visibility toggle of the setup window"
+msgstr ""
+
+msgid "visibility toggle of the event sender window"
+msgstr ""
+
+msgid "visibility toggle of analog TV window"
+msgstr ""
+
+msgid "visibility toggle of log viewer"
+msgstr ""
+
+msgid "visibility toggle of stream info window"
+msgstr ""
+
+msgid "display stream information using OSD"
+msgstr "Datumstrio/Informoj (OSD)"
+
+msgid "display information using OSD"
+msgstr ""
+
+msgid "show OSD menu"
+msgstr ""
+
+msgid "enter key binding editor"
+msgstr "Redaktilo de klavorespondo"
+
+msgid "enable key bindings (not useful to bind a key to it!)"
+msgstr ""
+
+msgid "open file selector"
+msgstr ""
+
+msgid "select a subtitle file"
+msgstr "Prenu dosieron de surskribaĵoj"
+
+msgid "download a skin from the skin server"
+msgstr ""
+
+msgid "display MRL/Ident toggle"
+msgstr ""
+
+msgid "grab pointer toggle"
+msgstr ""
+
+msgid "enter the number 0"
+msgstr ""
+
+msgid "enter the number 1"
+msgstr ""
+
+msgid "enter the number 2"
+msgstr ""
+
+msgid "enter the number 3"
+msgstr ""
+
+msgid "enter the number 4"
+msgstr ""
+
+msgid "enter the number 5"
+msgstr ""
+
+msgid "enter the number 6"
+msgstr ""
+
+msgid "enter the number 7"
+msgstr ""
+
+msgid "enter the number 8"
+msgstr ""
+
+msgid "enter the number 9"
+msgstr ""
+
+msgid "add 10 to the next entered number"
+msgstr ""
+
+msgid "set position in current stream to numeric percentage"
+msgstr ""
+
+msgid "set position forward by numeric argument in current stream"
+msgstr ""
+
+msgid "set position back by numeric argument in current stream"
+msgstr ""
+
+msgid "change audio video syncing (delay video)"
+msgstr ""
+
+msgid "change audio video syncing (delay audio)"
+msgstr ""
+
+msgid "reset audio video syncing offset"
+msgstr ""
+
+msgid "change subtitle syncing (delay video)"
+msgstr ""
+
+msgid "change subtitle syncing (delay subtitles)"
+msgstr ""
+
+msgid "reset subtitle syncing offset"
+msgstr ""
+
+msgid "toggle TV modes (on the DXR3)"
+msgstr ""
+
+msgid "switch Monitor to DPMS standby mode"
+msgstr ""
+
+msgid "increase hue by 10"
+msgstr ""
+
+msgid "decrease hue by 10"
+msgstr ""
+
+msgid "increase saturation by 10"
+msgstr ""
+
+msgid "decrease saturation by 10"
+msgstr ""
+
+msgid "increase brightness by 10"
+msgstr ""
+
+msgid "decrease brightness by 10"
+msgstr ""
+
+msgid "increase contrast by 10"
+msgstr ""
+
+msgid "decrease contrast by 10"
+msgstr ""
+
+msgid "increase gamma by 10"
+msgstr ""
+
+msgid "decrease gamma by 10"
+msgstr ""
+
+msgid "increase sharpness by 10"
+msgstr ""
+
+msgid "decrease sharpness by 10"
+msgstr ""
+
+msgid "increase noise reduction by 10"
+msgstr ""
+
+msgid "decrease noise reduction by 10"
+msgstr ""
+
+msgid "quit the program"
+msgstr ""
+
+msgid "input_pvr: set input"
+msgstr ""
+
+msgid "input_pvr: set frequency"
+msgstr ""
+
+msgid "input_pvr: mark the start of a new stream section"
+msgstr ""
+
+msgid "input_pvr: set the name for the current stream section"
+msgstr ""
+
+msgid "input_pvr: save the stream section"
+msgstr ""
+
+msgid "Open playlist"
+msgstr ""
+
+msgid "VDR Red button"
+msgstr ""
+
+msgid "VDR Green button"
+msgstr ""
+
+msgid "VDR Yellow button"
+msgstr ""
+
+msgid "VDR Blue button"
+msgstr ""
+
+msgid "VDR Play"
+msgstr ""
+
+msgid "VDR Pause"
+msgstr ""
+
+msgid "VDR Stop"
+msgstr ""
+
+msgid "VDR Record"
+msgstr ""
+
+msgid "VDR Fast forward"
+msgstr ""
+
+msgid "VDR Fast rewind"
+msgstr ""
+
+msgid "VDR Power"
+msgstr ""
+
+msgid "VDR Channel +"
+msgstr ""
+
+msgid "VDR Channel -"
+msgstr ""
+
+msgid "VDR Schedule menu"
+msgstr ""
+
+msgid "VDR Channel menu"
+msgstr ""
+
+msgid "VDR Timers menu"
+msgstr ""
+
+msgid "VDR Recordings menu"
+msgstr ""
+
+msgid "VDR Setup menu"
+msgstr ""
+
+msgid "VDR Command menu"
+msgstr ""
+
+msgid "VDR Command back"
+msgstr ""
+
+msgid "VDR User command 0"
+msgstr ""
+
+msgid "VDR User command 1"
+msgstr ""
+
+msgid "VDR User command 2"
+msgstr ""
+
+msgid "VDR User command 3"
+msgstr ""
+
+msgid "VDR User command 4"
+msgstr ""
+
+msgid "VDR User command 5"
+msgstr ""
+
+msgid "VDR User command 6"
+msgstr ""
+
+msgid "VDR User command 7"
+msgstr ""
+
+msgid "VDR User command 8"
+msgstr ""
+
+msgid "VDR User command 9"
+msgstr ""
+
+msgid "VDR Volume +"
+msgstr ""
+
+msgid "VDR Volume -"
+msgstr ""
+
+msgid "VDR Mute audio"
+msgstr ""
+
+msgid "VDR Audio menu"
+msgstr ""
+
+msgid "VDR Command info"
+msgstr ""
+
+msgid "VDR Previous channel"
+msgstr ""
+
+msgid "VDR Subtiles menu"
+msgstr ""
+
+#, c-format
+msgid "xine-ui: Too many Alias entries in keymap file, entry ignored.\n"
+msgstr ""
+
+msgid ""
+"The following key bindings pairs are identical:\n"
+"\n"
+msgstr ""
+"La jena paro de respondaj klavoj estas identa:\n"
+"\n"
+
+msgid "and"
+msgstr "kaj"
+
+msgid ""
+".\n"
+"\n"
+"What do you want to do ?\n"
+msgstr ""
+".\n"
+"\n"
+"Ĉu vi volas fari?\n"
+
+msgid "Keybindings error!"
+msgstr "Eraro de klavorespondo"
+
+msgid "Editor"
+msgstr "Redaktilo"
+
+msgid "Unknown"
+msgstr "Nekonata"
+
+#, c-format
+msgid "This is xine (X11 gui) - a free video player v%s"
+msgstr "Tiu ĉi estas xine (X11 GUI) - iu libera videolegilo v%s"
+
+#, c-format
+msgid ""
+".\n"
+"(c) %s The xine Team.\n"
+msgstr ""
+
+#, c-format
+msgid "Built with xine library %d.%d.%d (%s)\n"
+msgstr "Komponita per xine-bibliotekaj dosieroj %d.%d.%d (%s)\n"
+
+#, c-format
+msgid "Found xine library version: %d.%d.%d (%s).\n"
+msgstr "Estis trovita biblioteko de xine laŭ versio: %d.%d.%d (%s).\n"
+
+msgid "   -Audio output:\n"
+msgstr "   -Aŭda eligo:\n"
+
+msgid "   -Video output:\n"
+msgstr "   -Videa eligo:\n"
+
+msgid "   -Demuxer:\n"
+msgstr "   -Malmuksoro:\n"
+
+msgid "   -Input:\n"
+msgstr "   -Enigo:\n"
+
+msgid "   -Subpicture:\n"
+msgstr "   -Subbildo:\n"
+
+msgid "   -Post processing:\n"
+msgstr "   -Postprocezado:\n"
+
+msgid "   -Audio decoder:\n"
+msgstr "   -Aŭda malkodilo:\n"
+
+msgid "   -Video decoder:\n"
+msgstr "   -Videa malkodilo:\n"
+
+#, c-format
+msgid ""
+"\n"
+" Available xine's plugins:\n"
+msgstr ""
+"\n"
+" Disponeblaj kromaĵoj de xine:\n"
+
+#, c-format
+msgid "No available plugins found of %s type!\n"
+msgstr "Ne estis trovita neniu disponebla kromaĵo de %s speco!\n"
+
+#, c-format
+msgid "Usage: xine [OPTIONS]... [MRL]\n"
+msgstr "Uzo: xine [OPCIOJ]... [MRL]\n"
+
+#, c-format
+msgid "OPTIONS are:\n"
+msgstr "OPCIOJ estas:\n"
+
+#, c-format
+msgid "  -v, --version                Display version.\n"
+msgstr "  -v, --version                Montru version.\n"
+
+#, c-format
+msgid "      --verbose [=level]       Set verbosity level. Default is 1.\n"
+msgstr ""
+"      --verbose [=nivelo]       Agordu paroleman nivelon. Defaŭlte 1.\n"
+
+#, c-format
+msgid ""
+"  -c, --config <file>          Use config file instead of default one.\n"
+msgstr ""
+"  -c, --config <file>          Uzu iun agorddosieron anstataŭ defaŭlta.\n"
+
+#, c-format
+msgid ""
+"  -V, --video-driver <drv>     Select video driver by id. Available "
+"drivers: \n"
+msgstr ""
+"  -V, --video-driver <drv>     Elektu videozorgilon per ID. Disponeblaj "
+"zorgiloj: \n"
+
+#, c-format
+msgid ""
+"  -A, --audio-driver <drv>     Select audio driver by id. Available "
+"drivers: \n"
+msgstr ""
+"  -A, --audio-driver <drv>     Elektu aŭdozorgilon per ID. Disponeblaj "
+"zorgiloj: \n"
+
+#, c-format
+msgid "  -u, --spu-channel <#>        Select SPU (subtitle) channel '#'.\n"
+msgstr ""
+"  -u, --spu-channel <#>        Elektu SPU (surskribaĵan) kanalon '#'.\n"
+
+#, c-format
+msgid "  -a, --audio-channel <#>      Select audio channel '#'.\n"
+msgstr "  -a, --audio-channel <#>      Elektu aŭdan kanalon '#'.\n"
+
+#, c-format
+msgid ""
+"  -p, --auto-play [opt]        Play on start. Can be followed by:\n"
+"                    'f': in fullscreen mode.\n"
+"                    'h': hide GUI (panel, etc.).\n"
+"                    'w': hide video window.\n"
+"                    'q': quit when play is done.\n"
+"                    'd': retrieve playlist from DVD. (deprecated. use -s "
+"DVD)\n"
+"                    'v': retrieve playlist from VCD. (deprecated. use -s "
+"VCD)\n"
+msgstr ""
+"  -p, --auto-play [opt]        Lanĉu dum starto. Estas aldoneblaj ankaŭ :\n"
+"                    'f': tutekrane.\n"
+"                    'h': kaŝu GUI (panelo, ktp.).\n"
+"                    'w': kaŝu fenestron de filmo.\n"
+"                    'q': fermu kiam la filmo finiĝis.\n"
+"                    'd': eltiru legoliston el DVD. (senvaloriĝinta. uzu -s "
+"DVD)\n"
+"                    'v': eltiru legoliston el VCD. (senvaloriĝinta. uzu -s "
+"VCD)\n"
+
+#, c-format
+msgid "                    'F': in xinerama fullscreen mode.\n"
+msgstr "                    'F': tutekrane en 'xinerama' moduso.\n"
+
+#, c-format
+msgid "  -s, --auto-scan <plugin>     auto-scan play list from <plugin>\n"
+msgstr ""
+"  -s, --auto-scan <kromaĵo>     mem-skanita legolisto far de <kromaĵo>\n"
+
+#, c-format
+msgid "  -f, --fullscreen             start in fullscreen mode,\n"
+msgstr "  -f, --fullscreen             startigu tutekrane,\n"
+
+#, c-format
+msgid ""
+"  -F, --xineramafull           start in xinerama fullscreen (display on "
+"several screens),\n"
+msgstr ""
+"  -F, --xineramafull           startigu tutekrane per xinerama (montru en "
+"pluraj ekranoj),\n"
+
+#, c-format
+msgid "  -g, --hide-gui               hide GUI (panel, etc.)\n"
+msgstr "  -g, --hide-gui               kaŝu GUI (panelon, ktp.)\n"
+
+#, c-format
+msgid "  -I, --no-gui                 disable GUI\n"
+msgstr "  -I, --no-gui                 malebligu GUI\n"
+
+#, c-format
+msgid "      --no-mouse               disable mouse event\n"
+msgstr "      --no-mouse               malebligu eventojn de muso\n"
+
+#, c-format
+msgid "  -H, --hide-video             hide video window\n"
+msgstr "  -H, --hide-video             kaŝu fenestron de filmo\n"
+
+#, c-format
+msgid "  -L, --no-lirc                Turn off LIRC support.\n"
+msgstr "  -L, --no-lirc                Malaktivigu subtenon por LIRC.\n"
+
+#, c-format
+msgid ""
+"      --visual <class-or-id>   Use the specified X11 visual. <class-or-id>\n"
+"                               is either an X11 visual class, or a visual "
+"id.\n"
+msgstr ""
+"      --visual <klaso-aŭ-ID>   Uzu specifitan X11-vidon. <klaso-aŭ-ID>\n"
+"                               estas aŭ X11-vida klaso, au ID de vido.\n"
+
+#, c-format
+msgid "      --install                Install a private colormap.\n"
+msgstr "      --install                Instalu personan kolormapon.\n"
+
+#, c-format
+msgid ""
+"      --keymap [=option]       Display keymap. Option are:\n"
+"                                 'default': display default keymap table,\n"
+"                                 'lirc': display draft of a .lircrc config "
+"file.\n"
+"                                 'remapped': user remapped keymap table.\n"
+"                                 'file:<filename>': use <filename> as "
+"keymap.\n"
+"                                 -if no option is given, 'default' is "
+"selected.\n"
+msgstr ""
+"      --keymap [=opcio]       Montru klavarmapon. Opcioj estas:\n"
+"                                 'default': montru defaŭltan tabelon de "
+"klavarmapo\n"
+"                                 'lirc': montru skizon de .lircrc agordo.\n"
+"                                 'remapped': tabelo de klavarmapo re-mapita "
+"far de uzanto.\n"
+"                                 'file:<dosiernomo>': uzu <dosiernomo>n kiel "
+"klavarmapo.\n"
+"                                 -en la okazo de neniu opcio, 'default' "
+"estas elektita.\n"
+
+#, c-format
+msgid "  -n, --network                Enable network remote control server.\n"
+msgstr ""
+"  -n, --network                Ebligu retan servilon por fora regado.\n"
+
+#, c-format
+msgid "      --network-port           Specify network server port number.\n"
+msgstr ""
+"      --network-port           Specifu numeron de pordo de reta servilo.\n"
+
+#, c-format
+msgid "  -R, --root                   Use root window as video window.\n"
+msgstr ""
+"  -R, --root                   Uzu fenestron de ĉefuzanto kiel fenestro de "
+"filmo.\n"
+
+#, c-format
+msgid "  -W, --wid                    Use a window id.\n"
+msgstr "  -W, --wid                    Uzu ID de fenestro.\n"
+
+#, c-format
+msgid "  -G, --geometry <WxH[+X+Y]>   Set output window geometry (X style).\n"
+msgstr ""
+"  -G, --geometry <WxH[+X+Y]>   Agordu geometrion de eliga fenestro (X-"
+"stilo).\n"
+
+#, c-format
+msgid "  -B, --borderless             Borderless video output window.\n"
+msgstr "  -B, --borderless             Sen-randa eligofenestro de filmo.\n"
+
+#, c-format
+msgid ""
+"  -N, --animation <mrl>        Specify mrl to play when video output isn't "
+"used.\n"
+"                                 -can be used more than one time.\n"
+msgstr ""
+"  -N, --animation <mrl>        Specifu MRL por legado kiam videa eligo ne "
+"estas uzata.\n"
+"                                 -ĝi estas uzebla plurfoje.\n"
+
+#, c-format
+msgid "  -P, --playlist <filename>    Load a playlist file.\n"
+msgstr "  -P, --playlist <dosiernomo>    Ŝargu dosieron de legolisto.\n"
+
+#, c-format
+msgid ""
+"  -l, --loop [=mode]           Set playlist loop mode (default: loop). Modes "
+"are:\n"
+"                                 'loop': loop entire playlist.\n"
+"                                 'repeat': repeat current playlist entry.\n"
+"                                 'shuffle': select randomly a yet unplayed "
+"entry from playlist\n"
+"                                 'shuffle+': same as 'shuffle', but "
+"indefinetely replay the playlist.\n"
+msgstr ""
+"  -l, --loop [=mode]           Agordu interacian moduson de legolisto "
+"(defaŭlte: loop). Modusoj estas:\n"
+"                                 'loop': interaciu tutan legoliston.\n"
+"                                 'repeat': ripetu nunan eron de legolisto.\n"
+"                                 'shuffle': elektu aleatore iun el ne "
+"ankoraŭ legitaj eroj de legolisto\n"
+"                                 'shuffle+': egale al 'shuffle', tamen ĝi "
+"plurfoje legas la legolisto nedifinite.\n"
+
+#, c-format
+msgid "      --skin-server-url <url>  Define the skin server url.\n"
+msgstr "      --skin-server-url <url>  Agordu url de servilo por etosoj.\n"
+
+#, c-format
+msgid ""
+"      --enqueue <mrl> ...      Enqueue mrl of a running session (session 0)\n"
+msgstr ""
+"      --enqueue <mrl> ...      Atendovicigu MRL de plenumanta sesio (sesio "
+"0)\n"
+
+#, c-format
+msgid ""
+"  -S, --session <option1,option2,...>\n"
+"                               Session managements. Options can be:\n"
+"                    session=n   specify session <n> number,\n"
+"                    mrl=m       add mrl <m> to the playlist,\n"
+"                    audio=c     select audio channel (<c>: 'next' or "
+"'prev'),\n"
+"                    spu=c       select spu channel (<c>: 'next' or 'prev'),\n"
+"                    volume=v    set audio volume,\n"
+"                    amp=v       set amplification level,\n"
+"                    loop=m      set loop mode (<m>: 'none' 'loop' 'repeat' "
+"'shuffle' or 'shuffle+'),\n"
+"                    get_speed   get speed value (see man page for returned "
+"value).\n"
+"                    (playlist|pl)=p\n"
+"                                 <p> can be:\n"
+"                                   'clear'  clear the playlist,\n"
+"                                   'first'  play first entry in the "
+"playlist,\n"
+"                                   'prev'   play previous playlist entry,\n"
+"                                   'next'   play next playlist entry,\n"
+"                                   'last'   play last entry in the "
+"playlist,\n"
+"                                   'load:s' load playlist file <s>,\n"
+"                                   'stop'   stop playback at the end of "
+"current playback.\n"
+"                                   'cont'   continue playback at the end of "
+"current playback.\n"
+"                    play, slow2, slow4, pause, fast2,\n"
+"                    fast4, stop, quit, fullscreen, eject.\n"
+msgstr ""
+"  -S, --session <option1,option2,...>\n"
+"                               Administrado de sesiono. Opcioj povas esti:\n"
+"                    session=n   specifu <n> numeron de sesio,\n"
+"                    mrl=m       aldonu MRL <m> al la legolisto,\n"
+"                    audio=c     elektu aŭdan kanalon (<c>: 'next' aŭ "
+"'prev'),\n"
+"                    spu=c       elektu spu kanalon (<c>: 'next' aŭ 'prev'),\n"
+"                    volume=v    agordu laŭtecon,\n"
+"                    amp=v       agordu nivelon de amplifo,\n"
+"                    loop=m      agordu interacian moduson (<m>: 'none' "
+"'loop' 'repeat' 'shuffle' aŭ 'shuffle+'),\n"
+"                    get_speed   ĝi havigas valoron de rapideco (vidu "
+"manlibron por revenvaloroj).\n"
+"                    (playlist|pl)=p\n"
+"                                 <p> povas esti:\n"
+"                                   'clear'  vakigu legoliston,\n"
+"                                   'first'  legu unuan eron de legolisto,\n"
+"                                   'prev'   legu antaŭan eron de legolisto,\n"
+"                                   'next'   legu sekvan eron de legolisto,\n"
+"                                   'last'   legu lastan eron de legolisto,\n"
+"                                   'load:s' ŝargu dosieron de legolisto "
+"<s>,\n"
+"                                   'stop'   fermu legon al la fino de nuna "
+"lego.\n"
+"                                   'cont'   daŭru legi al la fino de nuna "
+"lego.\n"
+"                    play, slow2, slow4, pause, fast2,\n"
+"                    fast4, stop, quit, fullscreen, eject.\n"
+
+#, c-format
+msgid ""
+"  -Z                           Don't automatically start playback (smart "
+"mode).\n"
+msgstr ""
+"  -Z                           Ne startigu aŭtomate la legadon (saĝa "
+"moduso).\n"
+
+#, c-format
+msgid ""
+"  -D, --deinterlace [post]...  Deinterlace video output. One or more post "
+"plugin\n"
+"                                 can be specified, with optional "
+"parameters.\n"
+"                                 Syntax is the same as --post option.\n"
+msgstr ""
+"  -D, --deinterlace [post]...  Malplektado de videa eligo. Unu aŭ pluraj "
+"postprocezadaj \n"
+"                                 kromaĵoj estas specifeblaj, kun akcesoraj "
+"parametroj.\n"
+"                                 Sintakso estas sama de la opcio --post.\n"
+
+#, c-format
+msgid ""
+"  -r, --aspect-ratio <mode>    Set aspect ratio of video output. Modes are:\n"
+"                                 'auto', 'square', '4:3', 'anamorphic', "
+"'dvb'.\n"
+msgstr ""
+"  -r, --aspect-ratio <mode>    Agordu proporciojn de videa eligo. Modusoj "
+"estas:\n"
+"                                 'auto', 'square', '4:3', 'anamorphic', "
+"'dvb'.\n"
+
+#, c-format
+msgid ""
+"      --broadcast-port <port>  Set port of xine broadcaster (master side)\n"
+"                               Slave is started with 'xine slave://address:"
+"port'\n"
+msgstr ""
+"      --broadcast-port <port>  Agordu pordon de xine-elsendilo (ĉefa "
+"flanko)\n"
+"                               Servantilo estas lanĉita per 'xine slave://"
+"adreso:pordo'\n"
+
+#, c-format
+msgid "      --no-logo                Don't display the logo.\n"
+msgstr "      --no-logo                Ne montru logogramon.\n"
+
+#, c-format
+msgid "  -E, --no-reload              Don't reload old playlist.\n"
+msgstr ""
+"  -E, --no-reload              Ne ŝargu denove malnovajn legolistojn.\n"
+
+#, c-format
+msgid ""
+"      --post <plugin>[:parameter=value][,...][;...]\n"
+"                               Load one or many post plugin(s).\n"
+"                               Parameters are comma separated.\n"
+"                               This option can be used more than one time.\n"
+msgstr ""
+"      --post <kromaĵo>[:parametro=valoro][,...][;...]\n"
+"                               Ŝargu unu aŭ pluraj postprocezada(j)n "
+"kromaĵo(j)n.\n"
+"                               Parametroj estas apartitaj per komo.\n"
+"                               Ĉi opcio estas uzebla plurfoje.\n"
+
+#, c-format
+msgid "      --disable-post           Don't enable post plugin(s).\n"
+msgstr ""
+"      --disable-post           Ne ebligu postprocezada(j)n kromaĵo(j)n.\n"
+
+#, c-format
+msgid "      --no-splash              Don't display the splash screen.\n"
+msgstr "      --no-splash              Ne montru startbildon.\n"
+
+#, c-format
+msgid ""
+"      --stdctl                 Control xine by the console, using lirc "
+"commands.\n"
+msgstr ""
+"      --stdctl                 Administru xine per konzolo, uzante lirc "
+"komandojn.\n"
+
+#, c-format
+msgid "  -T, --tvout <backend>        Turn on tvout support. Backend can be:\n"
+msgstr ""
+"  -T, --tvout <backend>        Ŝanĝu al tvout subteno. Interfaco povas "
+"esti:\n"
+
+#, c-format
+msgid ""
+"      --list-plugins [=type]   Display the list of all available plugins,\n"
+"                               Optional <type> can be:\n"
+"                    audio_out, video_out, demux, input, sub, post,\n"
+"                    audio_decoder, video_decoder.\n"
+msgstr ""
+"      --list-plugins [=speco]   Montru la liston de ĉiuj disponeblaj "
+"kromaĵoj,\n"
+"                               Akcesora <speco> povas esti:\n"
+"                    audio_out, video_out, demux, input, sub, post,\n"
+"                    audio_decoder, video_decoder.\n"
+
+#, c-format
+msgid ""
+"      --bug-report [=mrl]      Enable bug report mode:\n"
+"                                 Turn on verbosity, gather all output\n"
+"                                 messages and write them into a file named\n"
+"                                 BUG-REPORT.TXT.\n"
+"                                 If <mrl> is given, xine will play the mrl\n"
+"                                 then quit (like -pq).\n"
+msgstr ""
+"      --bug-report [=mrl]      Ebligu moduson de sencimigo:\n"
+"                                 Ĝi ebligas babilemecon, kunigas ĉiujn\n"
+"                                 eligaj mesaĝojn kaj skribas ilin en la "
+"dosiero\n"
+"                                 BUG-REPORT.TXT.\n"
+"                                 Se <mrl> estas donita, xine legos la MRL\n"
+"                                 poste ĝi eliros (same al -pq).\n"
+
+#, c-format
+msgid ""
+"examples for valid MRLs (media resource locator):\n"
+"  File:  'path/foo.vob'\n"
+"         '/path/foo.vob'\n"
+"         'file://path/foo.vob'\n"
+"         'fifo://[[mpeg1|mpeg2]:/]path/foo'\n"
+"         'stdin://[mpeg1|mpeg2]' or '-' (mpeg2 only)\n"
+"  DVD:   'dvd://VTS_01_2.VOB'\n"
+"  VCD:   'vcd://<track number>'\n"
+msgstr ""
+"ekzamploj de validaj MRL-j (Media Resource Locator):\n"
+"  File:  'path/foo.vob'\n"
+"         '/path/foo.vob'\n"
+"         'file://path/foo.vob'\n"
+"         'fifo://[[mpeg1|mpeg2]:/]path/foo'\n"
+"         'stdin://[mpeg1|mpeg2]' or '-' (nur mpeg2)\n"
+"  DVD:   'dvd://VTS_01_2.VOB'\n"
+"  VCD:   'vcd://<numero de trako>'\n"
+
+msgid "video driver to use"
+msgstr "uzenda videozorgilo"
+
+msgid "Choose video driver. NOTE: you may restart xine to use the new driver"
+msgstr "Elektu videozorgilon. NOTU: lanĉu denove xine por uzi novan zorgilon"
+
+#, c-format
+msgid "main: probing <%s> video output plugin\n"
+msgstr "ĉefo: ekzamenante kromaĵon de <%s> videa eligo\n"
+
+#, c-format
+msgid "main: all available video drivers failed.\n"
+msgstr "ĉefo: ĉiuj disponeblaj videozorgiloj malsukcesis.\n"
+
+#, c-format
+msgid "main: video driver <%s> failed\n"
+msgstr "ĉefo: videozorgilo <%s> malsukcesis\n"
+
+msgid "audio driver to use"
+msgstr "uzenda aŭdozorgilo"
+
+msgid "Choose audio driver. NOTE: you may restart xine to use the new driver"
+msgstr "lektu aŭdozorgilon. NOTU: lanĉu denove xine por uzi novan zorgilon"
+
+#, c-format
+msgid "main: not using any audio driver (as requested).\n"
+msgstr "ĉefo: ne uzante iun ajn aŭdozorgilon (kiel vi mendis).\n"
+
+#, c-format
+msgid "main: probing <%s> audio output plugin\n"
+msgstr "ĉefo: ekzamenante kromaĵon de <%s> aŭda eligo\n"
+
+#, c-format
+msgid "main: skipping <%s> audio output plugin from auto-probe\n"
+msgstr "ĉefo: transaltante mem-ekzamenadon de kromaĵo de <%s> aŭda eligo\n"
+
+#, c-format
+msgid "main: audio driver probing failed => no audio output\n"
+msgstr "ĉefo: ekzameno de aŭdozorgilo malsukcesis => neniu aŭda eligo\n"
+
+#, c-format
+msgid "main: audio driver <%s> failed\n"
+msgstr "ĉefo: aŭdozorgilo <%s> malsukcesis\n"
+
+msgid ""
+"*drum roll*, xine lib wants to take your attention to deliver an important "
+"message to you ;-):"
+msgstr ""
+"*tamburado*, xine-biblioteko altiras vian atenton por liveri al vi gravan "
+"mesaĝon  ;-):"
+
+msgid ""
+"The host you're trying to connect is unknown.\n"
+"Check the validity of the specified hostname."
+msgstr ""
+"La gastiga komputilo, kiu vi provis ekkontakti, estas nekonata.\n"
+"Kontrolu validecon de specifita nomo de gastigilo."
+
+msgid "The device name you specified seems invalid."
+msgstr "La aparatonomo, kiu vi specifis, ŝajnas nevalida"
+
+msgid ""
+"The network looks unreachable.\n"
+"Check your network setup and/or the server name."
+msgstr ""
+"La reto ŝajnas.\n"
+"Kontrolu viajn agordojn de reto kaj/aŭ nomon de servilo."
+
+msgid ""
+"The connection was refused.\n"
+"Check the host name."
+msgstr ""
+"TLa konekto estis refuzata.\n"
+"Kontrolu la nomon de servilo."
+
+msgid "The specified file or MRL could not be found. Please check it twice."
+msgstr "La specifita dosiero aŭ MRL ne estas trovita. Bonvolu kontroli denove."
+
+msgid ""
+"The source can't be read.\n"
+"Maybe you don't have enough rights for this, or source doesn't contain data "
+"(e.g: not disc in drive)."
+msgstr ""
+"Estas neeble legi fonton.\n"
+"Eble vi ne rajtas aŭ la fonto ne entenas datumojn (ekz.: neniu disko en "
+"drajvo)."
+
+msgid "A problem occurred while loading a library or a decoder"
+msgstr "Okazis problemo dum ŝargo de iu biblioteka dosiero aŭ iu malkodilo"
+
+msgid "The source seems encrypted, and can't be read."
+msgstr "La fonto ŝajnas ĉifrita kaj do estas neeble legi ĝin."
+
+msgid ""
+"\n"
+"Your DVD is probably crypted. According to your country laws, you can or "
+"can't install/use libdvdcss to be able to read this disc, which you bought."
+msgstr ""
+"\n"
+"Eble la DVD estas ĉifrita. Konforme al leĝoj de via lando, vi rajtas aŭ "
+"nerajtas instali/uzi libdvdcss por ebligi la legon de ĉi disko, kiun vi "
+"aĉetis."
+
+msgid ""
+"The audio device is unavailable. Please verify if another program already "
+"uses it."
+msgstr ""
+"La aŭdaparato estas nedisponebla. Bonvolu kontroli ke alia programo nune ne "
+"uzus ĝin."
+
+msgid "Sorry, not implemented (authentication)"
+msgstr ""
+
+msgid "The following stream has finished recording:"
+msgstr ""
+
+msgid "*sight*, unknown error."
+msgstr "*vido*, nekonata eraro."
+
+msgid "No information available."
+msgstr "Neniu informo disponebla."
+
+#, c-format
+msgid "Require xine library version 1.0.0, found %d.%d.%d.\n"
+msgstr "Estas necesa xine-biblioteko de versio 1.0.0, trovita %d.%d.%d.\n"
+
+#, c-format
+msgid "video driver id required for -V option\n"
+msgstr "ID de videozorgilo estas necesa por -V opcio\n"
+
+#, c-format
+msgid "audio driver id required for -A option\n"
+msgstr "ID de aŭdozorgilo estas necesa por -A opcio\n"
+
+#, c-format
+msgid "Bad aspect ratio mode '%s', see xine --help\n"
+msgstr "Malbona moduso de proporcio '%s', vidu xine --help\n"
+
+#, c-format
+msgid "Bad port number: %d\n"
+msgstr "Malbona numero de pordo: %d\n"
+
+#, c-format
+msgid "Bad loop mode '%s', see xine --help\n"
+msgstr "Malbona interacia moduso '%s', vidu xine --help\n"
+
+#, c-format
+msgid "*** NOTE ***\n"
+msgstr "*** NOTU ***\n"
+
+#, c-format
+msgid ""
+" Bug Report mode: All output messages will be added in BUG-REPORT.TXT file.\n"
+msgstr ""
+" Sencimiga moduso: Ĉiuj eligaj mesaĝoj estos aldonitaj en dosiero BUG-REPORT."
+"TXT.\n"
+
+#, c-format
+msgid "window id required for -W option\n"
+msgstr "Estas necesa ID de fenestro por -W opcio\n"
+
+#, c-format
+msgid "invalid argument %d => exit\n"
+msgstr "nevalida argumento %d => eliro\n"
+
+#, c-format
+msgid "You should specify at least one MRL to enqueue!\n"
+msgstr "Vi devas specifi unu MRL por atendovicigi, almenaŭ!\n"
+
+msgid "Automatically reload old playlist"
+msgstr "Aŭtomate reŝargu malnovan legoliston"
+
+msgid ""
+"If it's enabled and if you don't specify any MRL in command line, xine will "
+"automatically load previous playlist."
+msgstr ""
+"Se ĝi estas ebligita kaj se vi ne specifas iun MRL en komandlinio, xine "
+"ŝargos aŭtomate la antaŭan legoliston."
+
+msgid "Subtitle autoloading"
+msgstr "Memŝargado de surskribaĵoj"
+
+msgid "Automatically load subtitles if they exist."
+msgstr "Ĝi aŭtomate ŝargas surkribaĵojn se ili ejzistas. "
+
+msgid "Enable deinterlacing by default"
+msgstr "Ebligu defaŭlte malplektadon"
+
+msgid ""
+"Deinterlace plugin will be enabled on startup. Progressive streams are "
+"automatically detected with no performance penalty."
+msgstr ""
+"Kromaĵo por malplektado estos ebligita dum starto. Progresivaj datumstrioj "
+"estas aŭtomate rekonitaj sen negativa influo sur performanco."
+
+msgid "Logo MRL"
+msgstr "Logoo MRL"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "There is no MRL."
+msgstr "Neniu MRL estas."
+
+msgid "!!Invalid entry!!"
+msgstr "!!!Nevalida ero!!!"
+
+#, c-format
+msgid "Playlist file (%s) is invalid.\n"
+msgstr "La dosiero (%s) de Legolisto estas nevalida.\n"
+
+#, c-format
+msgid "Unable to save playlist (%s): %s.\n"
+msgstr "Estas neeble konservi legoliston (%s): %s.\n"
+
+msgid "Mediamark Editor"
+msgstr "Redaktilo de plurmediaj markoj"
+
+msgid "Identifier"
+msgstr "Identigilo"
+
+msgid "Mrl"
+msgstr "MRL"
+
+msgid "Start at"
+msgstr "Starto je"
+
+msgid "End at"
+msgstr "Fino je"
+
+msgid "A/V offset"
+msgstr "A/V deŝovo"
+
+msgid "SPU offset"
+msgstr "SPU deŝovo"
+
+msgid "Mediamark Identifier"
+msgstr "Identigilo de plurmedia marko"
+
+msgid "Mediamark Mrl"
+msgstr "MRL de de plurmedia marko"
+
+msgid "Subtitle File"
+msgstr "Dosiero de Surskribaĵoj"
+
+msgid "Sub File"
+msgstr "Surskr. Dos."
+
+msgid "Select a subtitle file to use together with the mrl."
+msgstr "Elektu dosieron de surskribaĵoj por uzi kune kun MRL."
+
+msgid "Mediamark start time (secs)."
+msgstr "Starta tempo de plurmedia marko (sek.)"
+
+msgid "Mediamark end time (secs)."
+msgstr "Fina tempo de plurmedia marko (sek.)."
+
+msgid "Offset of Audio and Video."
+msgstr "Deŝovo de Aŭdo kaj Video."
+
+msgid "Subpicture offset."
+msgstr "Deŝovo de subbildo"
+
+msgid "OK"
+msgstr "Bone"
+
+msgid "Apply the changes and close the window."
+msgstr "Apliku ŝanĝojn kaj fermu la fenestron."
+
+msgid "Apply the changes to the playlist."
+msgstr "Apliku ŝanĝojn al la legolisto."
+
+msgid "Discard changes and dismiss the window."
+msgstr "Nuligu ŝanĝojn kaj rezignu la fenestron."
+
+msgid "xine MRL Browser"
+msgstr "Foliumilo por MRL de xine"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Source:"
+msgstr "Fonto:"
+
+msgid "post animation"
+msgstr "postprocezada animacio"
+
+msgid "unknown"
+msgstr "nekonata"
+
+msgid "Audio: "
+msgstr "Aŭdo: "
+
+msgid "of"
+msgstr "de"
+
+msgid "Position in Stream"
+msgstr "Loko en Datumstrio"
+
+msgid "Subtitles: "
+msgstr "Surskribaĵoj: "
+
+msgid "Audio Channel: "
+msgstr "Aŭda Kanalo: "
+
+msgid "Play previous chapter or mrl"
+msgstr "Legu antaŭan ĉapitron aŭ MRL"
+
+msgid "Play next chapter or mrl"
+msgstr "Legu sekvan ĉapitron aŭ MRL"
+
+msgid "Play previous entry from playlist"
+msgstr "Legu antaŭan eron de legolisto"
+
+msgid "Play next entry from playlist"
+msgstr "Legu sekvan eron de legolisto"
+
+msgid "Total time: "
+msgstr "Suma tempo: "
+
+#, c-format
+msgid "Amp: %s"
+msgstr "Amp: %s"
+
+msgid "Muted"
+msgstr "Mutigita"
+
+msgid "Unmuted"
+msgstr "Malmutigita"
+
+#, c-format
+msgid "Audio: %s"
+msgstr "Aŭdo: %s"
+
+msgid "More sources..."
+msgstr "Pli..."
+
+msgid "gui panel visibility"
+msgstr "montru panelon de GUI"
+
+msgid "Volume control"
+msgstr "Laŭtecregilo"
+
+msgid "Mute toggle"
+msgstr "Ŝanĝu en mutigita"
+
+msgid "xine Panel"
+msgstr "Panelo de xine"
+
+msgid "panel: couldn't find image for background\n"
+msgstr "panelo: estas neeble trovi bildon por malfono\n"
+
+msgid "panel: couldn't create window\n"
+msgstr ""
+
+msgid "Previous audio channel"
+msgstr "Antaŭa aŭdokanalo"
+
+msgid "Previous SPU channel"
+msgstr "Antaŭa SPU kanalo"
+
+msgid "Slow motion"
+msgstr "Lantigite"
+
+msgid "Next audio channel"
+msgstr "Sekva aŭdokanalo"
+
+msgid "Next SPU channel"
+msgstr "Sekva SPU kanalo"
+
+msgid "Fast motion"
+msgstr "Rapidigite"
+
+msgid "Stop playback"
+msgstr "Haltu legon"
+
+msgid "Play selected entry"
+msgstr "Legu elektitan eron"
+
+msgid "Eject current medium"
+msgstr "Elĵetu nunan plurmediaĵon"
+
+msgid "Setup window"
+msgstr "Agordu fenestron"
+
+msgid "Navigator"
+msgstr "Foliumilo"
+
+msgid "Fullscreen/Window mode"
+msgstr "Tutekrane/Fenestre"
+
+msgid "Control"
+msgstr "Regiloj"
+
+msgid "Audio control"
+msgstr ""
+
+msgid "Open Location"
+msgstr "Malfermu Lokadon"
+
+msgid "Hide GUI"
+msgstr "Kaŝu GUI"
+
+msgid "Take a snapshot"
+msgstr "Ekfoto"
+
+msgid "Total time: --:--:--"
+msgstr "Suma tempo: --:--:--"
+
+msgid "Stream playback position slider"
+msgstr "Ŝovindikilo de la loko en datumstrio"
+
+msgid "Pause/Resume playback"
+msgstr "Paŭzu/Reaktivigu legon"
+
+msgid "gui tips visibility"
+msgstr "montru sugestojn en GUI"
+
+msgid "If disabled, no tooltips are shown."
+msgstr "Se ĝi estas malebligita, neniu sugesto estos montrita"
+
+msgid "Tips timeout (ms)"
+msgstr "Tempo de sugestoj (ms)"
+
+msgid "Persistence time of tooltips, in milliseconds."
+msgstr "Pludaŭro de sugestoj en milisekundoj."
+
+msgid "Load"
+msgstr "Ŝargu"
+
+msgid "Load a playlist"
+msgstr "Ŝargu legoliston"
+
+msgid "Save a playlist"
+msgstr "Konservu legoliston"
+
+msgid "xine Playlist Editor"
+msgstr "Redaktilo de legolistoj de xine"
+
+msgid "playlist: couldn't find image for background\n"
+msgstr "legolisto: estas neeble trovi bildon por malfono\n"
+
+msgid "Move up selected MRL"
+msgstr "Movu elektitan MRL supren"
+
+msgid "Move down selected MRL"
+msgstr "Movu elektitan MRL suben"
+
+msgid "Start playback of selected MRL"
+msgstr "Startigu legon de elektita MRL"
+
+msgid "Delete selected MRL from playlist"
+msgstr "Forigu elektitan MRL de legolisto"
+
+msgid "Delete all entries in playlist"
+msgstr "Forigu Ĉiuj erojn de legolisto"
+
+msgid "Add one or more entries in playlist"
+msgstr "Aldonu unu aŭ plurajn erojn al legolisto"
+
+msgid "Load saved playlist"
+msgstr "Ŝargu konservitan legoliston"
+
+msgid "Save playlist"
+msgstr "Konservu legoliston"
+
+msgid "Close playlist window"
+msgstr "Fermu fenestron de legolisto"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Scan for:"
+msgstr "Skanserco de:"
+
+msgid "Direct MRL entry"
+msgstr "Ero de rekta MRL"
+
+msgid "Audio visualization plugin"
+msgstr "Kromaĵo por videbligo de aŭdo"
+
+msgid "Post audio plugin to used when playing streams without video"
+msgstr "Uzenda kromaĵo de aŭda postprocezado dum lego de datumstrio sen video"
+
+#, c-format
+msgid "Entered value is out of bounds (%d>%d<%d)."
+msgstr "Enigita valoro superas la limon (%d>%d<%d)."
+
+#, c-format
+msgid "Entered value is out of bounds (%e>%e<%e)."
+msgstr "Enigita valoro superas la limon (%e>%e<%e)."
+
+msgid "parameter type POST_PARAM_TYPE_STRING not supported yet.\n"
+msgstr ""
+"parametro de speco POST_PARAM_TYPE_STRING ne estas ankoraŭ subtenita.\n"
+
+msgid "parameter type POST_PARAM_TYPE_STRINGLIST not supported yet.\n"
+msgstr ""
+"parametro de speco POST_PARAM_TYPE_STRINGLIST ne estas ankoraŭ subtenita.\n"
+
+msgid "No description available"
+msgstr "Neniu disponebla priskribo"
+
+msgid "No Filter"
+msgstr "Neniu filtrilo"
+
+msgid "Plugin Help"
+msgstr "Kromaĵo de Helpo"
+
+msgid "There is no parameter available for this plugin."
+msgstr "Neniu disponebla parametro estas por ĉi kromaĵo"
+
+msgid "Video Chain Reaction"
+msgstr "Ĉenreakcio de Video"
+
+msgid "Audio Chain Reaction"
+msgstr "Ĉenreakcio de Aŭdo"
+
+msgid "Enable"
+msgstr "Ebligu"
+
+msgid "Deinterlace plugin."
+msgstr "Kromaĵo por malplektado "
+
+msgid ""
+"Plugin (with optional parameters) to use when deinterlace is used (plugin "
+"separator is ';')."
+msgstr ""
+"Uzenda kromaĵo (kun akcesoraj parametroj) kiam malplektado estas uzata "
+"(disigilo de kromaĵo estas ';')."
+
+#, c-format
+msgid "Session %d isn't running.\n"
+msgstr "La sesio %d ne estas plenumanta.\n"
+
+msgid "Important Notice"
+msgstr "Grava Notico"
+
+msgid ""
+"You changed some configuration value which require to restart xine to take "
+"effect."
+msgstr ""
+"Vi ŝanĝis kelkajn agordovalorojn kiu necesas restarton de xine por efiki."
+
+msgid "No help available"
+msgstr "Neniu disponebla helpo"
+
+msgid ""
+"There is no configuration option available in this user experience level."
+msgstr "Neniu agordopcio estas disponebla en ĉi spertnivelo de uzanto."
+
+msgid "xine Setup"
+msgstr "Agordaĵo de xine"
+
+msgid "(*)  you need to restart xine for this setting to take effect"
+msgstr "(*)  vi necesas restarton de xine por igi agordojn efikaj"
+
+msgid "Skin theme"
+msgstr "temo por etoso de GUI"
+
+#, c-format
+msgid "Failed to load %s/%s. Load fallback skin %s\n"
+msgstr "Malsukcesis ŝargo de %s/%s. Ŝargo de anstataŭa etoso %s\n"
+
+#, c-format
+msgid "Failed to load %s/%s. Reload old skin '%s'.\n"
+msgstr "Malsukcesis ŝargo de %s/%s. Reŝargo de malnova etoso '%s'.\n"
+
+#, c-format
+msgid "Failed to load %s, wrong version. Load fallback skin '%s'.\n"
+msgstr ""
+"Malsukcesis ŝargo de %s, malĝusta versio. Ŝargo de anstataŭa etoso '%s'.\n"
+
+#, c-format
+msgid "No available skin found. Say goodbye.\n"
+msgstr "Neniu disponebla etoso estis trovita. Adiaŭ.\n"
+
+msgid "gui skin theme"
+msgstr "temo por etoso de GUI"
+
+msgid "Grapics quality"
+msgstr ""
+
+msgid "Trade speed for quality with some screen modes."
+msgstr ""
+
+#, c-format
+msgid "Ooch, gui.skin config entry isn't registered. Say goodbye.\n"
+msgstr "Huj, eron de agordo 'gui.skin' ne estas reĝistrita. Adiaŭ.\n"
+
+#, c-format
+msgid "Ooch, skin '%s' not found, use fallback '%s'.\n"
+msgstr "Huj, etoso '%s' ne estis trovita, do mi uzu anstataŭan etoson '%s'.\n"
+
+#, c-format
+msgid "Failed to load fallback skin. Check your installed skins. Exiting.\n"
+msgstr ""
+"Ŝargo de anstataŭa etoso malsukcesis. Kontrolu viajn instalitajn etosojn. "
+"Elirante\n"
+
+#, c-format
+msgid "Failed to load %s/%s. Exiting.\n"
+msgstr "Ŝargo de %s/%s malsukcesis. Elirante\n"
+
+#, c-format
+msgid "Failed to load %s skin, wrong version. Load fallback skin '%s'.\n"
+msgstr ""
+"Ŝargo de etoso %s malsukcesis, malĝusta versio. Ŝargo de anstataŭa etoso "
+"'%s'.\n"
+
+#, c-format
+msgid "Unable to retrieve skin list from %s: %s"
+msgstr "Estas neeble eltiri liston de etosoj el %s: %s"
+
+#, c-format
+msgid "Unable to download '%s': %s"
+msgstr "Estas neeble elŝuti '%s': %s"
+
+#, c-format
+msgid "Unable to create '%s' directory: %s."
+msgstr "Estas neeble krei '%s' dosierujon: %s."
+
+#, c-format
+msgid "Unable to create '%s'."
+msgstr "Estas neeble krei '%s'."
+
+#, c-format
+msgid "Skin %s correctly installed"
+msgstr "Etoso %s estis bone instalita"
+
+msgid "Be patient..."
+msgstr "Paciencu..."
+
+#, c-format
+msgid "Retrieving skin list from %s"
+msgstr "Eltiru liston de etosoj el %s"
+
+msgid "Choose a skin to download..."
+msgstr "Elektu elŝutendan etoson..."
+
+msgid "Error: "
+msgstr "Eraro: "
+
+msgid "PNG Parsing failed\n"
+msgstr "Sintaksa analizado de PNG malsukcesis\n"
+
+msgid "xine_grab_video_frame.grab () failed\n"
+msgstr "xine_grab_video_frame.grab () malsukcesis\n"
+
+msgid "xine_new_grab_video_frame () failed\n"
+msgstr "xine_new_grab_video_frame () malsukcesis\n"
+
+msgid "Wrong image size: "
+msgstr "Malĝusta bildgrando: "
+
+msgid ". Snapshot aborted."
+msgstr ". Ekfoto estis ĉesigita."
+
+msgid "File open failed"
+msgstr "Malfermado de dosiero malsukcesis"
+
+msgid "png_create_write_struct() failed\n"
+msgstr "png_create_write_struct() malsukcesis\n"
+
+msgid "png_create_info_struct() failed\n"
+msgstr "png_create_info_struct() malsukcesis\n"
+
+msgid "File written: "
+msgstr "Skribita dosiero: "
+
+msgid "xine_get_current_frame() failed\n"
+msgstr "xine_get_current_frame() malsukcesis\n"
+
+msgid "prvt_image_alloc failed\n"
+msgstr "prvt_image_alloc malsukcesis\n"
+
+msgid "Framegrabber failed\n"
+msgstr "Filmerekprenilo malsukcesis\n"
+
+msgid "Not supported for this video out driver\n"
+msgstr "Ĝi ne estas subtenita de ĉi tiu zorgilo por videoeligo\n"
+
+msgid "Error: yuy2_fudge failed\n"
+msgstr "Eraro: yuy2_fudge malsukcesis\n"
+
+msgid "rgb_alloc() failed\n"
+msgstr "rgb_alloc() malsukcesis\n"
+
+msgid "xine Splash"
+msgstr "Starbildo de xine"
+
+msgid "General"
+msgstr "Ĝeneralaĵoj"
+
+msgid "Misc"
+msgstr "Diversaĵoj"
+
+msgid "Title: "
+msgstr "Titolo: "
+
+msgid "Comment: "
+msgstr "Komento: "
+
+msgid "Artist: "
+msgstr "Artisto: "
+
+msgid "Genre: "
+msgstr "Ĝenro: "
+
+msgid "Year: "
+msgstr "Jaro: "
+
+msgid "Album: "
+msgstr "Album: "
+
+msgid "Input Plugin: "
+msgstr "Eniga Kromaĵo: "
+
+msgid "System Layer: "
+msgstr "Sistemtavolo: "
+
+msgid "Bitrate: "
+msgstr "Bitkvanto:"
+
+msgid "Frame Duration: "
+msgstr "Filmerdaŭro: "
+
+msgid "Is Seekable: "
+msgstr "Estas Serĉebla: "
+
+msgid "Has Chapters: "
+msgstr "Havas Ĉapitrojn: "
+
+msgid "Ignore Spu: "
+msgstr "Ignoru SPU: "
+
+msgid "Has Still: "
+msgstr "Havas ankoraŭ: "
+
+msgid "Has: "
+msgstr "Havas: "
+
+msgid "Handled: "
+msgstr "Administrita: "
+
+msgid "Ignore: "
+msgstr "Ignoru: "
+
+msgid "Codec: "
+msgstr "Kodaĵo:"
+
+msgid "FourCC: "
+msgstr "KvarCC: "
+
+msgid "Channel(s): "
+msgstr "Kanalo(j): "
+
+msgid "Resolution: "
+msgstr "Difino: "
+
+msgid "Ratio: "
+msgstr "Proporcio: "
+
+msgid "Stream(s): "
+msgstr "Datumstrio(j): "
+
+msgid "Bits: "
+msgstr "Bitoj: "
+
+msgid "Samplerate: "
+msgstr "Samplokvanto:"
+
+msgid "Stream Information"
+msgstr "Pri Datumstrio"
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Update"
+msgstr "Ĝisdatigu"
+
+msgid "nvtv TV output system"
+msgstr "nvtv sistemo de TV eligo"
+
+msgid "Select which TV output system supported by your TV."
+msgstr "Elektu la sistemon de TV eligo kiu estas subtenita de via TV."
+
+msgid "Enable XRandr extension"
+msgstr "Ebligu XRandr etendilon"
+
+msgid ""
+"Enable the use of xrandr to autofit the screen to match the TV-resolution"
+msgstr ""
+"Ĝi ebligas uzon de xrandr por mem-aranĝi ekranon por kongrui kun TV-difino"
+
+msgid "Command to turn off TV out"
+msgstr "Komando por malebligi eligon de TV"
+
+msgid "atitvout command line used to turn on TV output."
+msgstr "komandlinio atitvout uzita por ebligi eligon de TV"
+
+msgid "Command to turn on TV out"
+msgstr "Komando por ebligi eligon de TV"
+
+msgid "TV Analog Video Parameters"
+msgstr "Parametroj de TV Analoga Video"
+
+msgid "Input: "
+msgstr "Enigo: "
+
+msgid "Broadcast System: "
+msgstr "Elsenda sistemo: "
+
+msgid "Channel: "
+msgstr "Kanalo: "
+
+msgid "Standard"
+msgstr "Standarto: "
+
+msgid "Frame Rate: "
+msgstr "Filmerkvanto:"
+
+msgid "Analog Standard: "
+msgstr "Analoga Standarto: "
+
+msgid "Frame Size"
+msgstr "Filmergrando"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+#, c-format
+msgid "videowin: output driver cannot select a working visual\n"
+msgstr "videowin: eliga zorgilo ne eblas elekti plenumantan vidon\n"
+
+#, c-format
+msgid "videowin: output driver overrides selected visual to visual id 0x%lx\n"
+msgstr "videowin: eliga zorgilo anstataŭas elektan vidon per vido id 0x%lx\n"
+
+msgid ""
+"Screens to use in order to do a very fullscreen in xinerama mode. (example 0 "
+"2 3)"
+msgstr ""
+"Uzendaj ekranoj por akiri tutekranege vidon en xinerama moduso. (ekzemple 0 "
+"2 3)"
+
+msgid ""
+"Example, if you want the display to expand on screen 0, 2 and 3, enter 0 2 3"
+msgstr ""
+"Ekzemple, se vi volas vastigi ekranblokon sur ekrano 0, 2 kaj 3, enigu 0 2 3"
+
+msgid "x coordinate for xinerama fullscreen (-8192 = autodetect)"
+msgstr "x koordinato por xinerama tutekranspeco (-8192 = memrekono)"
+
+msgid "y coordinate for xinerama fullscreen (-8192 = autodetect)"
+msgstr "y koordinato por xinerama tutekranspeco (-8192 = memrekono)"
+
+msgid "width for xinerama fullscreen (-8192 = autodetect)"
+msgstr "larĝo por xinerama tutekranspeco (-8192 = memrekono)"
+
+msgid "height for xinerama fullscreen (-8192 = autodetect)"
+msgstr "alto por xinerama tutekranspeco (-8192 = memrekono)"
+
+msgid "Name of video display"
+msgstr "Nomo de videa ekranbloko"
+
+msgid ""
+"Use this setting to configure to which display xine will show videos. When "
+"left blank, the main display will be used. Setting this option to something "
+"like ':0.1' or ':1' makes possible to display video and control on different "
+"screens (very useful for TV presentations)."
+msgstr ""
+"Uzu ĉi tion por agordi ekranblokon en kiu xine montros filmojn. Se ĝi estas "
+"malplena, estos uzata la ĉefa ekranbloko. Agordante ĉi opcion per valoro "
+"kiel ':0.1' aŭ ':1', eblas vidi filmon kaj regilon en malsamaj  ekranoj (tre "
+"utila por TV prezentadoj)."
+
+#, c-format
+msgid "Cannot open display '%s' for video. Falling back to primary display.\n"
+msgstr ""
+"Estas neeble malfermi '%s' ekranblokon por filmo, refalante al ĉefan "
+"ekranblokon.\n"
+
+#, c-format
+msgid "Cannot open any X11 display for video.\n"
+msgstr ""
+
+#, c-format
+msgid "Bad geometry '%s'\n"
+msgstr "Malbona geometrio '%s'\n"
+
+msgid "xine Video Window"
+msgstr "Videofenestro de xine"
+
+msgid "xine Video Fullscreen Window"
+msgstr "Tutekrane Videofenestro de xine"
+
+msgid "xine Video Borderless Window"
+msgstr "Senranda Videofenestro de xine"
+
+msgid "New stream sizes resize output window"
+msgstr "Novaj grandoj de datumstrioj readaptas eligan fenestron"
+
+msgid "Double size for small streams (require stream_resize_window)"
+msgstr "Duobla grando por etaj datumstrioj (tio necesas stream_resize_window)"
+
+msgid "use XVidModeExtension when switching to fullscreen"
+msgstr "uzu XVidModeExtension kiam oni ŝangas al tutekrano"
+
+msgid "log info"
+msgstr "Pri protokoloj"
+
+#, c-format
+msgid "There is no log entry for logging section '%s'.\n"
+msgstr "Neniu ero de protokoloestas por protokola sesiono '%s'.\n"
+
+msgid "xine Log Viewer"
+msgstr "Vidigilo de protokolo de xine"
+
+msgid "Refresh"
+msgstr "Ĝisdatigu"
+
+#~ msgid "Open"
+#~ msgstr "Malfermu"
+
+#~ msgid "Stream"
+#~ msgstr "Datumstrio"
+
+#~ msgid "Video/Postprocess"
+#~ msgstr "Video/Postprocezado"
+
+#~ msgid "Audio/Volume"
+#~ msgstr "Aŭdo/Laŭteco"
+
+#~ msgid "Settings"
+#~ msgstr "Agordoj"
+
+#~ msgid "All files"
+#~ msgstr "Ĉiuj dosieroj"
+
+#, fuzzy
+#~ msgid "All media files"
+#~ msgstr "Ĉiuj konataj surkribaĵoj"
+
+#, fuzzy
+#~ msgid "All subtitles"
+#~ msgstr "Ĉiuj konataj surkribaĵoj"
+
+#, fuzzy
+#~ msgid "All playlists"
+#~ msgstr "Ĉiuj konataj legolistoj"
+
+#~ msgid "All extensions"
+#~ msgstr "Ĉiuj finaĵoj"
+
+#~ msgid "Do you really want to delete the file '%s%s%s' ?"
+#~ msgstr "Ĉu vi volas ja forigi la dosieron: '%s%s%s'"
+
+#~ msgid "XF86VidMode Extension (%d.%d) detected, trying to use it.\n"
+#~ msgstr "XF86VidMode Etendilo (%d.%d) estis rekonita, provu uzi ĝin.\n"
+
+#~ msgid "XF86VidMode Extension: %d modelines found.\n"
+#~ msgstr "XF86VidMode Etendilo: %d reĝimlinioj estis trovitaj.\n"
+
+#~ msgid "XF86VidModeModeLine %dx%d isn't valid: discarded.\n"
+#~ msgstr "XF86VidModeModeLine %dx%d estas nevalida: ago rezignita.\n"
+
+#~ msgid ""
+#~ "XF86VidMode Extension: could not get list of available modelines. "
+#~ "Failed.\n"
+#~ msgstr ""
+#~ "XF86VidMode Etendilo: estas neeble havi liston de disponeblaj "
+#~ "reĝimlinioj. Ago malsukcesinta\n"
+
+#~ msgid "XF86VidMode Extension: initialization failed, not using it.\n"
+#~ msgstr "XF86VidMode Etendilo: preparado malsukcesis; ne uzu ĝin.\n"
+
+#~ msgid "XF86VidMode Extension: modeline switching failed.\n"
+#~ msgstr "XF86VidMode Etendilo: ŝanĝo de reĝimlinio malsukcesis.\n"
+
+#~ msgid "Error"
+#~ msgstr "Eraro"
+
+#~ msgid "You can only delete alias entries."
+#~ msgstr "Vi povas nur forigi enigojn de kromnomoj"
+
+#~ msgid "XAllocWMHints() failed\n"
+#~ msgstr "XAllocWMHints() malsukcesis\n"
+
+#~ msgid "Event Receiver Window:  Press keyboard keys to bind..."
+#~ msgstr "Fenestro por Ricevo de Eventoj:  Premu Klavoj de Klavaro..."
+
+#~ msgid "XSendEvent(display, 0x%x ...) failed.\n"
+#~ msgstr "XSendEvent(ekranbloko, 0x%x ...) malsukcesis.\n"
+
+#~ msgid "Warning"
+#~ msgstr "Averto"
+
+#~ msgid ""
+#~ "gui_main: selected visual %#lx does not exist, trying default visual\n"
+#~ msgstr ""
+#~ "gui_ĉefo: elektita vido %#lx ne ekzistas, do mi provas defaŭltan vidon\n"
+
+#~ msgid "gui_main: couldn't find true color visual.\n"
+#~ msgstr "gui_ĉefo: estas neeble trovi verkoloran vidon.\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "XInitThreads failed - looks like you don't have a thread-safe xlib.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "XInitThreads malsukcesis - ŝajnas ke vi ne havas fadensekuran en xlib.\n"
+
+#~ msgid "Warning! Synchronized X activated - this is very slow...\n"
+#~ msgstr "Atentu! Sinkronigita X estas aktiva - ĝi estas tre malrapida...\n"
+
+#~ msgid "Unable to initialize Imlib\n"
+#~ msgstr "Estas neeble pravalorizi Imlib\n"
+
+#~ msgid "Accept?"
+#~ msgstr "Ĉu vi konsentas?"
+
+#~ msgid "Bad visual '%s'\n"
+#~ msgstr "Malbona vido '%s'\n"
+
+#~ msgid "Bad geometry '%s', see xine --help\n"
+#~ msgstr "Malbona geometrio '%s', vidu xine --help\n"
+
+#~ msgid "Ooch, skin not found, use fallback '%s'.\n"
+#~ msgstr "Huj, la etoso ne estis trovita, do uzu anstataŭan '%s'.\n"
+
+#~ msgid "..."
+#~ msgstr "Pli..."
+
+#~ msgid "New Filter"
+#~ msgstr "Nova Filtrilo"
+
+#~ msgid "Event receiver window"
+#~ msgstr "Fenestro por ricevo de eventoj"
+
+#~ msgid "No Informations available."
+#~ msgstr "Neniu informo disponebla."
+
+#~ msgid "Ok"
+#~ msgstr "Bone"
+
+#~ msgid "Use wm layer property to place window on top."
+#~ msgstr ""
+#~ "Ĝi uzas ecojn de tavolo de fenestradministrilo por lokigi la fenestro sur "
+#~ "la pinto."

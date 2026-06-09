@@ -1,0 +1,166 @@
+.TH AAXINE 1 "Sierpieñ 29, 2001" "Projekt xine"
+
+.SH NAZWA
+aaxine \- odtwarzacz wideo ASCII art
+
+.SH SK£ADNIA
+.B aaxine 
+.RI [ opcje-aalib ] 
+.RI [ -A <sterownik-d¼wiêku>] 
+.RI [ -a <kana³-d¼wiêku>] 
+.RI [ -R <detekcja-wg>] 
+.RI [ MRL ...]
+.br
+
+.SH OPIS
+Ta strona manuala opisuje program
+.B aaxine.
+Aaxine to, bazowany na bibliotece aalib, frontend do libxine,
+odtwarzacza DVD/multimediów. 
+.PP
+\fBaaxine\fP jest dla tych którzy nie maj± karty wideo wysokiej jako¶ci,
+ale chc± obejrzeæ DVD na ich starym, dobrym terminalu VT100 ;-)
+
+Tak jak xine, \fBaaxine\fP odtwarza sekwencje MPEG (audio and video),
+elementarne sekwencje MPEG (np. pliki .mp3 lub .mpv), pliki avi
+(u¿ywaj±c kodeków win32) , (S)VCD i DVD. Krótko - wszystko to
+co wspiera xinelib.
+
+.SH OPCJE
+Program na¶laduje sk³adniê wiersza poleceñ w stylu GNU, z d³ugimi nazwami
+opcji zaczynaj±cymi siê od podwójnego my¶lnika (`-').
+Lista opcji jest zebrana poni¿ej.
+Pe³nego opisu szukaj w dokumentach \fIREADME_pl\fP i \fIFAQ_pl\fP w katalogu
+\fI/usr/local/share/doc/xine-ui\fP lub na stronie g³ównej xine.
+.B
+.IP \-h,\ \-\-help
+Pokazuje listê opcji i dostêpnych sterowników wyj¶cia (wtyczek).
+Wielki bukiet opcji i dostêpnych sterowników wyj¶cia (wtyczek)
+jest udostêpniany przez aalib. Proszê siê odnie¶æ do dokumentacji aalib.
+.PP
+Pozosta³e opcje, nazwane
+.B opcjami AAXINE:
+gdy s± wylistowane przez "aaxine \-\-help", s± wyt³umacznoe poni¿ej.
+.B
+.IP \-A,\ \-\-audio-driver\ <id>
+U¿yj podanego sterownika audio. Dostêpne sterowniki mog± byæ wy¶wietlone przez
+"aaxine \-\-help"
+.B
+.IP \-a,\ \-\-audio-channel\ #
+U¿yj podanego kana³u d¼wiêkowego. Kana³y s± sekwencyjnie ponumerowane
+od 0 dla pierwszego kana³u audio.
+.B
+.IP \-R,\ \-\-recognize-by\ [option]
+Okre¶la sposób w jaki xine próbuje rozpoznaæ typ sekwencji. Mo¿liwe opcje to:
+.br
+default: najpierw po zawarto¶ci, potem po rozszerzeniu,
+.br
+revert: najpierw po rozszerzeniu, potem po zawarto¶ci
+.br
+content: tylko po zawarto¶ci,
+.br
+extension: tylko po rozszerzeniu.
+.br
+Je¿eli \-R jest podany bez dodatkowej opcji, wybierany jest 'revert'.
+
+.SH MRL
+MRL jest podobny do URL w Twojej przegl±darce internetowej. One opisuj±
+medium z którego nale¿y czytaæ. Poprawnym MRL mo¿e byæ nazwa pliku, lub jeden z:
+.br
+.BI file:/ <¶cie¿ka>
+.br
+.BI fifo:/ <¶cie¿ka>
+.br
+.BI stdin:/
+.br
+.BI dvd:/ <tytu³> . <czê¶æ>
+.br
+.BI vcd:/ <numer ¶cie¿ki>
+.br
+.BI tcp:// <host> : <port>
+.br
+.BI rtp:// <host> : <port>
+.br
+.BI udp:// <host> : <port>
+.br
+.BI mms:// <host>...
+.br
+.BI http:// <host>
+.LP
+Mo¿na zdefiniowaæ kilka MRL, aby odtwarzaæ jak±¶ ilo¶æ nastêpuj±cych
+po sobie sekwencji. Dodatkowo podane MRL pozwalaj± na okre¶lenie dodatowych
+typów no¶ników. Te wymienione powy¿ej s± dostêpne wraz z libxine.
+.br
+Po separatorze
+.B #
+mo¿esz dodaæ kilka parametrów strumienia:
+.TP
+.B novideo
+Obraz bêdzie ignorowany
+.TP
+.B noaudio
+D¼wiêk bêdzie ignorowany
+.TP
+.B nospu
+Subobrazy bêd± ignorowane
+.TP
+.BI demux: <demux\ nazwa>
+Podaj nazwê demultipleksera która ma byæ u¿yta
+.TP
+.BI volume: <level>
+Ustaw g³o¶no¶æ d¼wiêku
+.TP
+.BI compression: <level>
+Ustaw dynamiczny zakres kompresji d¼wiêku
+.TP
+.IB <config\ entry> : <config\ value>
+Przypisz now± warto¶æ do jakiegokolwiek wpisu konfiguracji
+
+.SH KLAWISZE KONTROLNE
+Wiele funkcji mo¿e byæ kontrolowanych przez naci¶niêcie odpowiednich klawiszy.
+Skróty klawiszowe to:
+.IP "\fB<RETURN>\fP / \fBR\fP"
+Odtwarzanie
+.IP "\fB<SPACE>\fP / \fBP\fP"
+Pauza
+.IP "\fB0\fP"
+Przeskocz do pocz±tku bierz±cego strumienia
+.IP "\fB1\fP .. \fB9\fP"
+Przeskocz do 10%..90% bierz±cego strumienia
+.IP "\fB<PgUp>\fP"
+Przeskocz do poprzedniego strumienia na li¶cie odtwarzania
+.IP "\fB<PgDown>\fP"
+Przeskocz do nastêpnego strumienia na li¶cie odtwarzania
+.IP "\fB+\fP"
+Wybierz nastêpny kana³ d¼wiêku (mo¿e potrwaæ do kilku sekund)
+.IP "\fB\-\fP"
+Wybierz poprzedni kana³ d¼wiêku
+.IP "\fBQ\fP"
+Zakoñcz
+
+.SH B£ÊDY
+oczywi¶cie, ¿adnych ;-)
+No dobrze, jakie¶ na pewno s±. Mo¿esz prawdopodobnie poprosiæ o pomoc,
+(i zg³osiæ b³êdy) na naszej li¶cie dyskusyjnej
+pod adresem <xine-user@lists.sf.net>.
+
+.SH ZOBACZ RÓWNIE¯
+.BR xine (1),
+.UR http://xine.sourceforge.net/
+.BR http://xine.sf.net,
+.UE
+.UR http://aa-project.sourceforge.net/aalib/
+.BR http://aa-project.sf.net/aalib,
+.UE
+.BR xine-lib (3)
+
+.SH AUTOR
+Siggi Langauf for the xine project.
+.br
+
+.SH COPYRIGHT
+Copyright \(co 2001 The xine project
+
+.SH T£UMACZENIE
+Bart³omiej Muryn <_4ever_@irc.pl>
+

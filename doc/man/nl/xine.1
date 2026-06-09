@@ -1,0 +1,740 @@
+.\" -*-Nroff-*-
+.\""
+.de Vb \" Begin verbatim text
+.ft CW
+.nf
+.ne \\$1
+..
+.de Ve \" End verbatim text
+.ft R
+
+.fi
+..
+.TH XINE 1 2002-04-16 "Het xine project"
+.\" NAME should be all caps, SECTION should be 1-8, maybe w/ subsection
+.\" other parms are allowed: see man(7), man(1)
+.\""
+.SH "NAME"
+xine \- een vrije (free) videospeler
+.SH SAMENVATTING
+.B xine
+.I "[options] [MRL] ..."
+.SH "OMSCHRIJVING"
+Deze pagina in de handleiding beschrijft kort
+.BR XINE 
+Een audio/video speler.
+.PP
+.B XINE
+Speelt MPEG systeem (audio en video) streams, mpeg elementaire streams
+(b.v. .mp3 of .mpv bestanden), mpeg transport streams, ogg bestanden,
+avi-bestanden, asf-bestanden, quicktime-bestanden, (S)VCDs en DVDs en nog veel meer.
+
+.SH OPTIES
+Het programma volgt de normale GNU command line syntax, met lange
+opties beginnend met twee dashes (\`\-\').
+Een korte opsomming van de opties vindt u hieronder.
+Voor een complete beschrijving, zie \fIREADME\fP en \fIFAQ\fP in \fI/usr/local/share/doc/xine-ui\fP
+of op de homepagina van XINE.
+.TP
+.B \-h, \-\-help
+Toont een korte opsomming van de opties en beschikbare output drivers (plugins).
+.TP
+.BI \-\-verbose [=level]
+Stelt in hoe uitgebreid de meldingen zijn.
+.TP
+.BI \-c,\ \-\-config\  <file>
+Gebruik \fI<Bestand>\fP in plaats van de standaard \fBconfig\fP.
+.TP
+.BI \-a,\ \-\-audio\-channel\  <num>
+Selecteert de opgegeven audio kanaal. \fI<num>\fP is het audio kanaalnummer, standaard 
+is dit \fB0\fP.
+.br
+XINE 0.5 en nieuwer probeert zoveel mogelijk om alle geldige audio kanalen
+(ac3, mpeg audio, avi audio, ...) te verzamelen in de stream om ze dan
+aan "virtuele kanalen" met kanaalnummers te koppelen die starten met \fB0\fP.
+.TP
+.BI \-V,\ \-\-video\-driver\  <drv>
+Selecteert de video driver. 
+Gebruik \fIxine\ \-\-help\fP voor een lijst met op uw systeem beschikbare
+video uitvoer plugins.
+Deze selectie wordt automatisch opgeslagen in uw \fI~/.xine/config\fP zodat
+u maar een keer de video driver hoeft op te geven.
+.TP
+.BI \-A,\ \-\-audio\-driver\  <drv>
+Selecteert de audio driver.
+Gebruik \fIxine \-\-help\fP voor een lijst met op uw systeem beschikbare
+audio uitvoer plugins.
+Deze selectie wordt automatisch opgeslagen in uw \fI~/.xine/config\fP zodat
+u maar een keer de audio driver hoeft op te geven.
+.TP
+.BI \-u,\ \-\-spu\-channel\  <num>
+Selecteert het subpicture (ondertitel) kanaal.
+\fI<num>\fP is het subpicture kanaalnummer, standaard is geen (\fB\-1\fP).
+.TP
+.BI \-p,\ \-\-auto\-play= [f][F][h][w][q][d][v]
+Start onmiddellijk na het starten met afspelen. Kan gevolgd worden door:
+.br
+`\fIf\fP' voor gebruik van volledig scherm,
+.br
+`\fIF\fP' voor gebruik van xinerama volledig scherm,
+.br
+`\fIh\fP' verbergt GUI (hoofd paneel, enz...),
+.br
+`\fIw\fP' verbergt videovenster,
+.br
+`\fIq\fP' voor afsluiten na het afspelen,
+.br
+Het is mogelijk om de afspeellijst van de DVD `\fId\fP', of VCD `\fIv\fP' op te vragen. 
+Er nu een meer algemenere oplossing, \fI\-\-auto\-scan\fP, daarvoor (zie hieronder).
+.TP
+.BI \-s,\ \-\-auto\-scan\  <plugin>
+Auto-scan afspeellijsten van genoemde invoer.
+Veel plugins kunnen een standaard afspeellijst inlezen,
+zodat ze \fBalles\fP kunnen afspelen.
+Dit werkt goed bij DVD´s of VCD´s, bijvoorbeeld.
+Deze optie opgeven heeft hetzelfde effect als het indrukken
+van de bijbehorende knop op het hoofdpaneel van XINE.
+
+Deze optie is met name handig in combinatie met automatisch afspelen.
+U kan XINE starten met \fIxine\~\-\-auto\-play\~\-\-auto\-scan\~dvd\fP om een hele DVD af te spelen 
+zonder dat u extra knoppen hoeft in te drukken.
+Dit werkt ook met plugins die niet met XINE zijn meegeleverd,
+geef gewoon de naam van de knop op die de gewenste 
+plugin aan het XINE paneel heeft toegevoegd!
+.TP
+.B \-f,\ \-\-fullscreen
+Schakelt XINE bij het starten om naar volledig scherm (alsof `\fBf\fP' wordt ingedrukt).
+.TP
+.B \-F,\ \-\-xineramafull
+Schakelt XINE bij het starten om naar xinerama fullscreen mode (alsof `\fBF\fP' wordt ingedrukt).
+Dat wil zeggen, dat het probeert om over meerdere schermen uit te breiden.
+De schermen die gebruikt kunnen worden moeten gedefinieerd worden in het config-bestand.
+.TP
+.B \-g, \-\-hide\-gui
+Verbergt alle GUI vensters (behalve het video-venster) bij de start.
+Dit is hetzelfde alsof `\fBG\fP' in XINE wordt ingedrukt.
+.TP
+.B \-H, \-\-hide\-video
+Verbergt het videovenster.
+.TP
+.B \-L, \-\-no\-lirc
+Schakelt het gebruik van LIRC uit.
+Deze instelling is \fIalleen\~beschikbaar\fP als XINE is gecompileerd 
+met ondersteuning voor LIRC.
+.TP
+.BI \-\-visual\  <visual\-class\-or\-id>
+Probeert een specifieke X11 server te gebruiken voor XINE-vensters.
+De \fI<visual\-class\-of\-id>\fP parameter is ofwel de naam van een X11 visual
+class (\fBStaticGray\fP, \fBGrayScale\fP, \fBStaticColor\fP, \fBPseudoColor\fP, \fBTrueColor\fP of
+\fBDirectColor\fP) of de \fBhexadecimale\fP waarde van een specifieke X11 visual.
+
+Als het wordt gebruikt met een visual class naam, dan probeert XINE een dergelijke visual te vinden
+met een diepte van \fB15\fP of van \fB16\fP, \fB24\fP, \fB32\fP of van \fB8\fP (in die volgorde).
+De standaard visual class die door XINE wordt gebruikt in afwezigheid van een \fI\-\-visual\fP optie is \fBTrueColor\fP.
+
+Als geen bruikbare visual wordt gevonden, dan valt XINE terug op de standaard visual die 
+wordt gebruikt in het basisvenster van de X11 server.
+.TP
+.B \-\-install
+Bij het gebruik van een X11 visual met veranderbare kleuren (colormaps), installeert u
+een eigen kleurenmap in XINE. 
+Met een eigen kleurenmap, kan XINE meer kleuren toewijzen zodat de video uitvoer er beter uit kan zien.
+.TP
+.BI \-\-keymap\  [=option]
+Toont de lijst met sneltoetsen. Opties zijn:
+.br
+`\fBdefault\fP' toont de standaard tabel met sneltoetsen,
+.br
+`\fBlirc\fP' toont concept van een \fI~/.lircrc\fP config-bestand,
+.br
+`\fBremapped\fP' door de gebruiker gewijzigde tabel met sneltoetsen,
+.br
+`\fBfile:<file>\fP' gebruikt \fBbestand\fP als tabel met sneltoetsen,
+.br
+Als geen optie wordt opgegeven, dan wordt `\fBdefault\fP' gebruikt.
+.TP
+.B \-n, \-\-network
+schakelt netwerk remote control server in.
+Om de netwerk remote control server te gebruiken, is een bestand met wachtwoord nodig. 
+Als XINE deze niet kan vinden, dan wordt de server gestopt. 
+De syntax van het wachtwoord-bestand volgt het (bekende) schema
+<\fIidentification\fP>:<\fIwachtwoord\fP>. Omdat cryptography in bepaalde landen
+onderworpen is aan bepaalde wetten, is het wachtwoord niet versleutelt en wordt het ook
+niet versleutelt verstuurd, wees daarom voorzichtig met verbindingen op afstand.
+De volgende twee (optionele) algemene regels zijn ook beschikbaar (een tegelijk te gebruiken)
+.nf
+\fBALL:ALLOW\fP of \fBALL:DENY\fP
+.fi
+In het eerste geval is het alle cliënten toegestaan om alle beschikbare commando's uit te voeren, 
+zonder enige beperking. 
+In het tweede geval, is niemand toegestaan om enige commando's 
+uit te voeren, behalve de opgegeven gebruikers (die het commando 'identify' gebruiken).
+
+Als een wachtwoord begint met een sterretje (asterisk) `\fB*\fP', dan is de gebruiker geblokkeerd.
+Als een wachtwoord item leeg is, dan wordt het complete item genegeerd.
+Hier is een voorbeeld van een klein \fI~/.xine/passwd\fP bestand:
+.nf
+
+ALL:DENY
+daniel:mypasswd
+foo:*
+
+.fi
+Dit zal alleen 'daniel' toestaan om commando's uit te voeren, 
+na een succesvolle identificatie-fase.
+
+De standaard poort van de server is \fB6789\fP, dit nummer is compleet willekeurig.
+U kunt met de server een verbinding maken met een gewoon \fItelnet\fP commando:
+.nf
+\fBtelnet\~localhost\~6789\fP
+.fi
+Om de standaard poort te wijzigen, kan u (als root) uw \fI/etc/services\fP bewerken, en een regel zoals deze toevoegen:
+.nf
+
+xinectl    7890/tcp        # xine control
+
+.fi
+Dit zal de standaard poort wijzigen van 6789 naar 7890, en een "menselijke" service 
+creëren genaamd \fIxinectl\fP.
+
+De server zelf heeft commando help/syntax:
+.br
+.BI help\  [commando]
+.br
+Als geen \fIcommando\fP wordt opgegeven, dan worden alle beschikbare commando's getoond. 
+Als wel een commando wordt opgegeven, dan krijgt u een korte tekst over de functionaliteit van het commando te zien.
+.br
+.BI syntax\  <command>
+.br
+Toont de syntax voor het \fIcommando\fP.
+.TP
+.B \-R, \-\-root
+Gebruikt het basisvenster als videovenster.
+.TP
+.BI \-G,\ \-\-geometry\  <WxH[+X+Y]>
+U kunt de afmetingen en de positie van het videovenster instellen door de X-geometrie op te geven (zie \fBX\fR(7)).
+\fBX\fP en \fBY\fP verschuiving zijn optioneel.
+.TP
+.B \-B, \-\-borderless
+Verwijdert in venster-modus de randen van het videovenster.
+.TP
+.BI \-N,\ \-\-animation\  <mrl>
+Specificeert een of meer MRL met een animatie om te tonen bij streams met alleen geluid.
+.TP
+.BI \-P,\ \-\-playlist\  <filename>
+Gebruik bestand als afspeellijst. Bekende formaten zijn: asx, toxine, m3u, pls, sfv en gewone tekstbestanden.
+.TP
+.BI \-l,\ \-\-loop\  [=mode]
+Stelt de mode in waarmee de afspeellijst wordt herhaalt. Als geen mode wordt opgegeven, dan wordt de methode \fBloop\fP gebruikt.
+Mogelijke modes zijn:
+.br
+\fBloop\fP: Herhaalt hele afspeellijst.
+.br
+\fBrepeat\fP: herhaalt huidige item uit afspeellijst.
+.br
+\fBshuffle\fP: selecteert willekeurig uit de afspeellijst een item die nog niet is afgespeeld.
+.br
+\fBshuffle\+\fP: hetzelfde als shuffle, maar herhaalt oneindig de afspeellijst.
+.TP
+.BI \-\-skin\-server\-url\  <url>
+Definieert de url van de skin server.
+.TP
+.BI \-\-enqueue\  <mrl> ...
+.br
+Plaatst een of meer MRL in een lopende sessie (sessie 0). 
+.br
+Als u een andere sessie wilt specificeren, gebruik dan de optie \fB\-S session=\fP\fIx\fP. 
+.TP
+.BI \-S,\ \-\-session\  <option1,option2,...>
+.br
+Sessie management.
+Alle opties kunnen meer dan een keer worden gebruikt, behalve \fBsession\fP.
+.br
+De opties zijn:
+.br
+\fBsession=\fP\fIn\fP specificeert het sessie \<\fIn\fP\> nummer,
+.br
+\fBmrl=\fP\fIm\fP     voegt MRL \<\fIm\fP\> toe aan de afspeellijst,
+.br
+\fBaudio=\fP\fIc\fP   selecteert het audiokanaal (\<\fIc\fP\>: \fBnext\fP of \fBprev\fP),
+.br
+\fBspu=\fP\fIc\fP     selecteert het spu-kanaal (\<\fIc\fP\>: \fBnext\fP of \fBprev\fP),
+.br
+\fBvolume=\fP\fIv\fP  stelt het audio volume in (\<\fIv\fP\>: 0 tot 100),
+.br
+\fBamp=\fP\fIv\fP     stelt de audio versterking van de instance in (\<\fIv\fP\>: 0 tot 200),
+.br
+\fBloop=\fP\fIm\fP    Stelt de herhaal-mode in (\<\fIm\fP\>: \fBnone\fP \fBloop\fP \fBrepeat\fP \fBshuffle\fP of \fBshuffle+\fP),
+.br
+\fBget_speed\fP       geeft de huidige status voor de snelheid . De waarde die terug worden gegeven kan zijn:
+    - 1: error
+    - 2: stop
+    - 3: play
+    - 4: pause
+    - 5: slow4
+    - 6: slow2
+    - 7: fast2
+    - 8: fast4
+.br
+\fBget_time[=p|pos]\fP geeft de huidige afspeel-positie weer in seconden, of in de positie van de stream (0..65535).
+.br
+(\fBplaylist\fP|\fBpl\fP)\fB=\fP\fIp\fP
+.br
+  \<\fIp\fP\> kan zijn:
+.br
+    \fBclear\fP:     maakt de afspeellijst leeg,
+    \fBfirst\fP:     speelt het eerste item in de afspeellijst,
+    \fBprev\fP:      speelt het vorige item in de afspeellijst,
+    \fBnext\fP:      speelt het volgende item in de afspeellijst,
+    \fBlast\fP:      speelt het laatste item in de afspeellijst,
+    \fBload:\fP\fIs\fP:    laad het bestand met de afspeellijst <\fIs\fP>,
+    \fBstop\fP:      stopt met afspelen aan het eind van het huidige item in de afspeellijst,
+    \fBcont\fP:      gaat verder met afspelen aan het eind van het huidige item in de afspeellijst.
+.br
+Er zijn ook enige opties die voor zich spreken.
+    \fBplay\fP, \fBslow2\fP, \fBslow4\fP, \fBpause\fP, \fBfast2\fP, \fBfast4\fP, \fBstop\fP, \fBquit\fP, \fBfullscreen\fP, \fBeject\fP.
+.TP
+.B \-Z
+Niet automatisch afspelen starten bij het opstarten, beïnvloedt alleen auto-start als de smart mode wordt gebruikt.
+.TP
+.BI \-D,\ \-\-deinterlace\  [post[:..][;]]
+Deinterlace video uitvoer. U kunt de configuratie-instellingen overschrijven om de resulterende afbeelding te deinterlacen.
+Zie \fI\-\-post\fP voor de syntax.
+.TP
+.BI \-r,\ \-\-aspect\-ratio\  <mode>
+stelt de beeldverhouding in van de video-uitvoer. De \<\fImode\fP\> kan zijn:
+\fBauto\fP, \fBsquare\fP, \fB4:3\fP, \fBanamorphic\fP, \fBdvb\fP. 
+.TP
+.BI \-\-broadcast\-port\  <port>
+Stelt de poort in van XINE broadcaster (master side), de slave wordt gestart met 'xine slave://address:poort'
+.TP
+.BI \-\-no\-logo
+Toont het logo niet.
+.TP
+.BI \-E,\ \-\-no\-reload
+Laadt de oude afspeellijst niet opnieuw. 
+De afspeellijst wordt opgeslagen als u XINE afsluit, vervolgens wordt het weer geladen bij de volgende keer dat u XINE start.
+Deze functionaliteit kan u in het instellingenvenster uitschakelen.
+.TP
+.BI \-\-post\  <plugin>[:parameter=value][,...][;...]
+Laad een of meer plugin(s) voor nabewerking. Parameters worden door komma's gescheiden.
+U kunt deze optie meer dan een keer gebruiken om twee of meer video nabewerking-plugins aan elkaar te koppelen.
+U kunt twee of meer plugins opgeven, die van elkaar worden gescheiden door een puntkomma ';'.
+.TP
+.BI \-\-disable\-post
+Schakelt de nabewerking-plugin(s) niet in. 
+Op deze manier, kunt u nog een plugin opgeven voor gebruik, door de optie \-\-post commandoregel op te geven, 
+terwijl u deze effecten niet inschakelt.
+.TP
+.BI \-\-no\-splash
+Toont het opstartscherm niet.
+.TP
+.B \-\-stdctl
+Schakelt het besturen van XINE via STDIN in.
+.TP
+.BI \-T,\ \-\-tvout <backend>
+Schakelt het gebruik van TVout in. \<\fIbackend\fP\> kan zijn: nvtv, ati.
+.TP
+.BI \-\-list\-plugins [=type]
+Toont een lijst met beschikbare plugins. 
+Optioneel kan \<\fItype\fP\> zijn: 
+audio_out, video_out, demux, input, sub, post, audio_decoder, video_decoder
+.TP
+.BI \-\-bug\-report [=mrl]
+Schakelt de bug report mode in. 
+Dit zal veel meldingen geven, het zal alle meldingen verzamelen en deze naar een bestand schrijven genaamd BUG\-REPORT.TXT.
+Als een \<\fIMRL\fP\> wordt opgegeven, dan zal XINE die MRL afspelen en vervolgens afsluiten (zoals \-pq dat doet).
+.br
+.LP
+Als u geen enkele MRL opgeeft, dan zal u een bestand moeten selecteren door bestanden te verslepen.
+Van het verslepen van bestanden uit \fBGNOME\~Midnight\~Commander\fP (gmc), \fBNautilus\fP of \fBKonqueror\fP
+is bekend dat het werkt.
+.br
+.SH MRL (media resource locator)
+MRLs zijn vergelijkbaar met URL's in uw web browser. 
+Ze beschrijven de media die uitgelezen moeten worden.
+\fBxine\fP(5) beschrijft ze meer gedetailleerd. XINE gebruikt de syntax als volgt:
+.TP 
+.BI <mrl>::<subtitlefile>
+Dit is de manier waarop xine-ui specifiek definieert welk ondertitel-bestand moet worden gebruikt.
+Het bestandsnaam wordt door het frontend gebruikt,
+die het recht heeft om deze te wijzigen, op te slaan in een afspeellijst, enz...
+.br
+.SH STREAM OPTIES
+.br
+Na een \fB#\fP kunt u meerdere stream parameters opgeven:
+.TP
+.B novideo
+Video zal worden genegeerd.
+.TP
+.B noaudio
+Audio zal worden genegeerd.
+.TP
+.B nospu
+Ondertitels zullen worden genegeerd.
+.TP
+.BI demux: <demux\ name>
+Specificeert welke demux plugin moet worden gebruikt.
+.TP
+.BI volume: <level>
+Stelt het audio volume in.
+.TP
+.BI compression: <level>
+Stelt de audio dynamic range compression in.
+.TP
+.BI <config\ entry> : <config\ value>
+Wijst een nieuwe waarde toe aan een configuratie-item.
+.TP
+.B wijzigt een configuratie-instelling 'onmiddellijk':
+.br
+U kunt een configuratie-instelling op elk moment wijzigen, daarvoor gebruikt u de:/ MRL stijl.
+De syntax is:
+.br	
+	cfg:/<config\ entry> : <config\ value>
+.br
+In tegenstelling tot de stream config optie, kunt u alles wijzigen \fIvoordat\fP de stream wordt afgespeeld.
+
+.SH CONTROL TOETSEN
+Veel functionaliteit kunt u controleren via sneltoetsen. `\fBM\-\fP' is 
+de Meta-key (`\fBAlt\fP' toets op het PC toetsenbord), `\fBC\-\fP' is de Control `\fBCTRL\fP' 
+toets, andere speciale toetsen worden omgeven door de `\fB<\fP' en de `\fB>\fP' karakters, 
+b.v. de `\fBHOME\fP' toets wordt getoond als \fB<home>\fP.
+
+De standaard sneltoetsen zijn:
+.IP "\fB\<Return\>\fP"
+Start afspelen.
+.IP "\fB\<space\>\fP"
+Pause tijdens het afspelen.
+.IP "\fBS\fP"
+Stop afspelen.
+.IP "\fBt\fP"
+Een screenshot van het beeldscherm maken.
+.IP "\fBe\fP"
+Het huidige medium uitwerpen.
+.IP "\fB\<Next\>\fP"
+Volgende MRL selecteren en afspelen.
+.IP "\fB\<Prior\>\fP"
+Vorige MRL selecteren en afspelen.
+.IP "\fBl\fP"
+Herhalen aan/uit.
+.IP "\fBC\fP\-\fBs\fP"
+Afspeellijst scannen voor info over stream.
+.IP "\fBC\fP\-\fBa\fP"
+Lopende weergave aan lijst toevoegen.
+.IP "\fBC\fP\-\fBe\fP"
+Mediamark bewerken.
+.IP "\fB\<Left\>\fP"
+Ga 60 seconde naar achteren in huidige stream.
+.IP "\fB\<Right\>\fP"
+Ga 60 seconde naar voren in huidige stream.
+.IP "\fBM\fP\-\fB\<Left\>\fP"
+Ga 30 seconde naar achteren in huidige stream.
+.IP "\fBM\fP\-\fB\<Right\>\fP"
+Ga 30 seconde naar voren in huidige stream.
+.IP "\fBC\fP\-\fB\<Left\>\fP"
+Ga 15 seconde naar achteren in huidige stream.
+.IP "\fBC\fP\-\fB\<Right\>\fP"
+Ga 15 seconde naar voren in huidige stream.
+.IP "\fBM3\fP\-\fB\<Left\>\fP"
+Ga 7 seconde naar achteren in huidige stream.
+.IP "\fBM3\fP\-\fB\<Right\>\fP"
+Ga 7 seconde naar voren in huidige stream.
+.IP "\fBC\fP\-\fB0\fP"
+Ga naar het begin van huidige stream
+.IP "\fBC\fP\-\fB1\fP"
+Ga naar 1/10 van huidige stream.
+.IP "\fBC\fP\-\fB2\fP"
+Ga naar 2/10 van huidige stream.
+.IP "\fBC\fP\-\fB3\fP"
+Ga naar 3/10 van huidige stream.
+.IP "\fBC\fP\-\fB4\fP"
+Ga naar 4/10 van huidige stream.
+.IP "\fBC\fP\-\fB5\fP"
+Ga naar 5/10 van huidige stream.
+.IP "\fBC\fP\-\fB6\fP"
+Ga naar 6/10 van huidige stream.
+.IP "\fBC\fP\-\fB7\fP"
+Ga naar 7/10 van huidige stream.
+.IP "\fBC\fP\-\fB8\fP"
+Ga naar 8/10 van huidige stream.
+.IP "\fBC\fP\-\fB9\fP"
+Ga naar 9/10 van huidige stream.
+.IP "\fB\<Up\>\fP"
+Speelt sneller af.
+.IP "\fB\<Down\>\fP"
+Speelt langzamer af.
+.IP "\fBM\fP\-\fB\<Down\>\fP"
+Terug naar normale snelheid.
+.IP "\fBV\fP"
+Verhoogt audio volume.
+.IP "\fBv\fP"
+Verlaagt audio volume.
+.IP "\fBC\fP\-\fBV\fP"
+Verhoogt versterkingsniveau.
+.IP "\fBC\fP\-\fBv\fP"
+Verlaagt versterkingsniveau.
+.IP "\fBC\fP\-\fBA\fP"
+Zet versterking terug naar normaal niveau.
+.IP "\fBC\fP\-\fBm\fP"
+Schakelt de audio aan en uit.
+.IP "\fB\<plus\>\fP"
+Selecteert het volgende audio kanaal.
+.IP "\fB\<minus\>\fP"
+Selecteert het vorige audio kanaal.
+.IP "\fB\<period\>\fP"
+Selecteert het volgende ondertitel kanaal.
+.IP "\fB\<comma\>\fP"
+Selecteert het vorige ondertitel kanaal.
+.IP "\fBi\fP"
+Schakelt interlaced aan en uit.
+.IP "\fBa\fP"
+Wijzigt de beeldverhouding.
+.IP "\fB\<less\>\fP"
+Verkleint de beeldgrootte met een factor 1.2
+.IP "\fB\<greater\>\fP"
+Vergroot de beeldgrootte met een factor 1.2
+.IP "\fBM\fP\-\fB1\fP"
+Stelt de beeldgrootte in op 50%
+.IP "\fBM\fP\-\fB2\fP"
+Stelt de beeldgrootte in op 100%
+.IP "\fBM\fP\-\fB3\fP"
+Stelt de beeldgrootte in op 200%
+.IP "\fBz\fP"
+Inzoomen.
+.IP "\fBZ\fP"
+Uitzoomen.
+.IP "\fBC\fP\-\fBz\fP"
+Horizontaal inzoomen.
+.IP "\fBC\fP\-\fBZ\fP"
+Horizontaal uitzoomen.
+.IP "\fBM\fP\-\fBz\fP"
+Verticaal inzoomen.
+.IP "\fBM\fP\-\fBZ\fP"
+Verticaal uitzoomen.
+.IP "\fBC\fP\-\fBM\fP\-\fBz\fP"
+Volledig beeld.
+.IP "\fBs\fP"
+Venster aan beeldgrootte aanpassen.
+.IP "\fBf\fP"
+Volledig scherm aan/uit.
+.IP "\fBF\fP"
+Volledig scherm over meerdere beeldschermen aan/uit.
+.IP "\fBb\fP"
+Instellen van vensterrand.
+.IP "\fB\<Escape\>\fP"
+Ga naar Media Menu.
+.IP "\fB\<F1\>\fP"
+Ga naar Titel Menu.
+.IP "\fB\<F2\>\fP"
+Ga naar Start Menu.
+.IP "\fB\<F3\>\fP"
+Ga naar Ondertitel Menu.
+.IP "\fB\<F4\>\fP"
+Ga naar Audio Menu.
+.IP "\fB\<F5\>\fP"
+Ga naar Hoek Menu.
+.IP "\fB\<F6\>\fP"
+Ga naar hoofdstuk-keuze.
+.IP "\fB\<Keypad Up\>\fP"
+Navigeer omhoog.
+.IP "\fB\<Keypad Down\>\fP"
+Navigeer omlaag.
+.IP "\fB\<Keypad Left\>\fP"
+Navigeer naar links.
+.IP "\fB\<Keypad Right\>\fP"
+Navigeer naar rechts.
+.IP "\fB\<Keypad Enter\>\fP"
+Keuze bevestigen.
+.IP "\fB\<Keypad Next\>\fP"
+Naar volgende hoofdstuk.
+.IP "\fB\<Keypad Prior\>\fP"
+Naar vorige hoofdstuk.
+.IP "\fB\<Keypad Home\>\fP"
+Naar volgende hoek.
+.IP "\fB\<Keypad End\>\fP"
+Naar vorige hoek.
+.IP "\fBM\fP\-\fBh\fP"
+Zichtbaarheid van helpvenster instellen.
+.IP "\fBM\fP\-\fBP\fP"
+Zichtbaarheid van video-nabewerking-venster instellen.
+.IP "\fBC\fP\-\fBM\fP\-\fBP\fP"
+Gebruik van nabewerking Instellen.
+.IP "\fBh\fP"
+Zichtbaarheid van videovenster.
+.IP "\fBg\fP"
+Zichtbaarheid van bedienpaneel
+.IP "\fBM\fP\-\fBc\fP"
+Zichtbaarheid van instellingsvenster.
+.IP "\fBM\fP\-\fBm\fP"
+Zichtbaarheid van mediabrowser.
+.IP "\fBM\fP\-\fBp\fP"
+Zichtbaarheid van afspeellijsten.
+.IP "\fBM\fP\-\fBs\fP"
+Zichtbaarheid van venster-instellingen.
+.IP "\fBM\fP\-\fBe\fP"
+Zichtbaarheid van navigatievenster.
+.IP "\fBM\fP\-\fBt\fP"
+Zichtbaarheid van analoge-TV-instellingen.
+.IP "\fBM\fP\-\fBl\fP"
+Zichtbaarheid van log-venster.
+.IP "\fBM\fP\-\fBi\fP"
+Zichtbaarheid van venster voor informatie over stream.
+.IP "\fBC\fP\-\fBi\fP"
+Toont informatie over de stream met gebruik van OSD.
+.IP "\fBM\fP\-\fBk\fP"
+Opent venster voor bewerken van sneltoetsen.
+.IP "\fBC\fP\-\fBo\fP"
+Open bestandsbeheerder.
+.IP "\fBC\fP\-\fBS\fP"
+Selecteert een ondertitel-bestand.
+.IP "\fBC\fP\-\fBd\fP"
+Download een skin van de skin server.
+.IP "\fBC\fP\-\fBt\fP"
+Toont Media-adres/naam tonen.
+.IP "\fB\<Insert\>\fP"
+Muisweergave aan/uit.
+.IP "\fB0\fP"
+Het cijfer 0
+.IP "\fB1\fP"
+Het cijfer 1
+.IP "\fB2\fP"
+Het cijfer 2
+.IP "\fB3\fP"
+Het cijfer 3
+.IP "\fB4\fP"
+Het cijfer 4
+.IP "\fB5\fP"
+Het cijfer 5
+.IP "\fB6\fP"
+Het cijfer 6
+.IP "\fB7\fP"
+Het cijfer 7
+.IP "\fB8\fP"
+Het cijfer 8
+.IP "\fB9\fP"
+Het cijfer 9
+.IP "\fBM3\fP\-\fB\<plus\>\fP"
+Voegt 10 toe aan het ingevoerde getal.
+.IP "\fB\<slash\>\fP"
+Ga naar een percentage van de huidige stream
+Zie de sectie over "Numerieke Invoer" hieronder.
+.IP "\fBM\fP\-\fB\<Up\>\fP"
+Ga een percentage naar voren in de huidige stream.
+.IP "\fBM3\fP\-\fB\<Up\>\fP"
+Ga een percentage naar achteren in de huidige stream.
+.IP "\fBm\fP"
+Wijzig de synchronisatie tussen de audio en de video (vertraag de video).
+.IP "\fBn\fP"
+Wijzig de synchronisatie tussen de audio en de video (vertraag de audio).
+.IP "\fB\<Home\>\fP"
+Zet de synchronisatie tussen audio en video terug.
+.IP "\fBM\fP"
+Wijzig de synchronisatie tussen de video en de ondertitels (vertraag de video).
+.IP "\fBN\fP"
+Wijzig de synchronisatie tussen de video en de ondertitels (vertraag de ondertitels).
+.IP "\fBC\fP\-\fBM\fP\-\fBo\fP"
+Schakel tussen de TV modes (op DXR3).
+.IP "\fBd\fP"
+Schakel de monitor naar DPMS standby mode.
+.IP "\fBC\fP\-\fBl\fP"
+Stop afspelen na de spelende stream.
+.IP "\fBq\fP"
+Sluit het programma.
+.br
+.SS Third party plugins
+De volgende sneltoetsen worden gebruikt door third party plugins, meestal voor navigatie op de DVD:
+.IP "\fB<KeyPad\ Up>\fP"
+Omhoog.
+.IP "\fB<KeyPad\ Down>\fP"
+Omlaag.
+.IP "\fB<KeyPad\ Left>\fP"
+Naar links.
+.IP "\fB<KeyPad\ Right>\fP"
+Naar rechts.
+.IP "\fB<KeyPad\ Prior>\fP"
+Vorige.
+.IP "\fB<KeyPad\ Next>\fP"
+Volgende.
+.IP "\fB<KeyPad\ End>\fP"
+Vorige hoek.
+.IP "\fB<KeyPad\ Home>\fP"
+Volgende hoek.
+.IP "\fB<KeyPad\ Enter>\fP"
+Selecteren.
+
+.SS nauwkeurigheid van synchronisatie verbeteren
+Bij sommige streams zijn de tijden niet nauwkeurig vermeld, zodat de synchronisatie mislukt.
+Dit kan u proberen te verbeteren met de volgende twee toetsen:
+.IP "n"
+Druk dit in als de video achter loopt op de audio.
+.IP "m"
+Druk dit in als de video voor loopt op de audio.
+.IP "\fB<home>\fP"
+Druk dit in om de offset tussen de video en de audio op \fB0\fP te zetten, zodat de tijdstippen in de stream ongewijzigd zijn.
+
+.SS synchronisatie van ondertitels
+U kan de synchronisatie van de ondertitels aanpassen met de volgende toetsen:
+.IP "M / N"
+
+.SS Numerieke Invoer
+U kan een numeriek getal als parameter opgeven dat aan een commando wordt toegevoegd
+door een getal in te typen met vervolgens een functie-toets.
+Als u bijvoorbeeld "99/" invoert, dat is twee keer de 9 toets met vervolgens
+de slash toets "/", dan zou u naar de positie van 99% van de geselecteerde stream moeten gaan. 
+.PP
+Bij de nieuwe VCD/SVCD plugin kunt u ook numerieke invoer geven.
+Door een getal in te voeren gevolgd door de "Select event" (standaard de enter-toets),
+kan u naar een specifiek "hoofdstuk" (track of entry) of selectie nummer gaan.
+Omdat dit een relatief nieuwe functionaliteit is, zal misschien over enige tijd
+meer plugins gebruik gaan maken van numerieke invoer.
+.PP
+Andere commando's die numerieke invoer als invoer accepteren zijn
+volgende/vorige MRL (\fBMRL_NEXT\fP, \fBMRL_PRIOR\fP), volgende/vorige ondertitel
+(\fBSPU_NEXT\fP, \fBSPU_PRIOR\fP), en volgende/vorig audio kanaal
+(\fBAUDIOCHAN_NEXT\fP, \fBAUDIOCHAN_PRIOR\fP).
+Met een numeriek voorvoegsel, lijkt het alsof u dat commando dat aantal keren heeft ingevoerd.
+Hier is dat argument 0, omdat het anders betekeningsloos zou zijn,
+word het in plaats daarvan geïnterpreteerd als 1. 
+.PP 
+We moeten toegeven dat het gebruik hier van numerieke invoer beperkt zinvol is.
+Misschien dat in de loop van de tijd zinvollere commando's zoals een specifieke
+of absolute MRL, ondertitel of audio kanaal nummer worden geïmplementeerd.
+
+.SH BESTANDEN
+.TP \w'~/.xine/passwdXX'u
+~/.xine/config
+Hoofd config-bestand.
+.TP
+~/.xine/keymap
+Bestand met sneltoetsen voor xine-ui.
+.TP
+~/.xine/passwd
+Bestand met wachtwoorden voor xine-ui.
+.TP
+~/.xine/xinerc
+Extra argumenten voor de commandoregel.
+.br
+Elke regel specificeert een extra argument voor de commandoregel (een argument per regel):
+.nf
+\-\-geometry 720x576+0+0
+\-\-network
+\-s DVD
+\-p
+.fi
+.SH "ZIE OOK"
+\fBxine-remote\fP(1)
+.br
+\fBxine\fP(5) voor details over de MRL syntax.
+.PP
+U kan de volledige documentatie van de programma's vinden op de homepagina van XINE:
+.UR http://www.xine-project.org/
+.IR "http://www.xine-project.org/"
+.UE
+.SH AUTEUR
+Deze handleiding is door Ronald Stroethoff <stroet43@zonnet.nl> voor het XINE-project vertaald.
+Het Engelse origineel is door Siggi Langauf <siggi@debian.org> voor het XINE-project geschreven.
+Veel toevoegingen komen van
+Guenter Bartsch <guenter@users.sourceforge.net>,
+Daniel Caujolle-Bert <f1rmb@users.sourceforge.net>,
+Rocky Bernstein <rocky@panix.com>, and
+Philipp Hahn <pmhahn@users.sourceforge.net>.

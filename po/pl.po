@@ -1,0 +1,3269 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: pl\n"
+"Report-Msgid-Bugs-To: xine-devel@lists.sourceforge.net\n"
+"POT-Creation-Date: 2023-01-07 21:29+0200\n"
+"PO-Revision-Date: 2007-04-25 00:55+0200\n"
+"Last-Translator: Bartłomiej Muryn <bmuryn@gmail.com>\n"
+"Language-Team:  <pl@li.org>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: vi\n"
+
+msgid "Audio Volume"
+msgstr "Natężenie dźwięku"
+
+msgid "Playlist: no loop."
+msgstr "Lista odtwarzania: bez powtarzania."
+
+msgid "Playlist: loop."
+msgstr "Lista odtwarzania: powtarzanie."
+
+msgid "Playlist: entry repeat."
+msgstr "Lista odtwarzania: Powtarzanie wpisu z listy."
+
+msgid "Playlist: shuffle."
+msgstr "Lista odtwarzania: losuj"
+
+msgid "Playlist: shuffle forever."
+msgstr "Lista odtwarzania: losuj bez końca."
+
+#. TRANSLATORS: the next snippets define a menu tree.
+#. * Wherever you got something like "foo", "foo/bar" and "foo/bar/buff",
+#. * make sure to translate all "foo"s the same way,
+#. * and all "bar"s aother same way.
+#. * Also, just leave "SEP" as is.
+#. * Different translations for the same word sometimes are good style.
+#. * However, here they will create unintended extra branches.
+msgid "Show controls"
+msgstr "Pokaż kontrolki"
+
+msgid "Show video window"
+msgstr "Pokaż okno obrazu"
+
+msgid "Fullscreen"
+msgstr "Pełny ekran"
+
+msgid "Window frame"
+msgstr ""
+
+msgid "Open/File..."
+msgstr "Otwieranie/Plik..."
+
+msgid "Open/Playlist..."
+msgstr "Otwieranie/Lista odtwarzania..."
+
+msgid "Open/Location..."
+msgstr "Otwieranie/Lokalizacja..."
+
+msgid "Playback/Play"
+msgstr "Odtwarzanie/Start"
+
+msgid "Playback/Stop"
+msgstr "Odtwarzanie/Stop"
+
+msgid "Playback/Pause"
+msgstr "Odtwarzanie/Pauza"
+
+msgid "Playback/SEP"
+msgstr "Odtwarzanie/SEP"
+
+msgid "Playback/Next MRL"
+msgstr "Odtwarzanie/Następny MRL"
+
+msgid "Playback/Previous MRL"
+msgstr "Odtwarzanie/Poprzedni MRL"
+
+msgid "Playback/Increase Speed"
+msgstr "Odtwarzanie/Przyśpiesz"
+
+msgid "Playback/Decrease Speed"
+msgstr "Odtwarzanie/Spowolnij"
+
+msgid "Playlist/Get from"
+msgstr "Lista odtwarzania/Pobierz z"
+
+msgid "Playlist/Load..."
+msgstr "Lista odtwarzania/Ładuj..."
+
+msgid "Playlist/Editor..."
+msgstr "Lista odtwarzania/Edytor..."
+
+msgid "Playlist/SEP"
+msgstr "Lista odtwarzania/SEP"
+
+msgid "Playlist/Loop modes"
+msgstr "Lista odtwarzania/Tryby powtarzania"
+
+msgid "Playlist/Loop modes/Disabled"
+msgstr "Lista odtwarzania/Tryby odtwarzania/Wyłączone"
+
+msgid "Playlist/Loop modes/Loop"
+msgstr "Lista odtwarzania/Tryby odtwarzania/Loop"
+
+msgid "Playlist/Loop modes/Repeat Selection"
+msgstr "Lista odtwarzania/Tryby odtwarzania/Powtórz wybrane"
+
+msgid "Playlist/Loop modes/Shuffle"
+msgstr "Lista odtwarzania/Tryby odtwarzania/Losuj"
+
+msgid "Playlist/Loop modes/Non-stop Shuffle"
+msgstr "Lista odtwarzania/Tryby odtwarzania/Losuj bez końca"
+
+msgid "Playlist/Continue Playback"
+msgstr "Lista/Kontynuuj odtwarzanie"
+
+msgid "Menus/Navigation..."
+msgstr "Menu/Nawigacja..."
+
+msgid "Menus/SEP"
+msgstr "Menu/SEP"
+
+msgid "Stream/Information..."
+msgstr "Strumień/Informacja..."
+
+msgid "Stream/Information (OSD)"
+msgstr "Strumień/Informacja (OSD)"
+
+msgid "Video/Deinterlace"
+msgstr "Obraz/Usuwanie przeplotu"
+
+msgid "Video/SEP"
+msgstr "Obraz/SEP"
+
+msgid "Video/Aspect ratio"
+msgstr "Obraz/Proporcje ekranu"
+
+msgid "Video/Aspect ratio/Automatic"
+msgstr "Obraz/Proporcje ekranu/Automatycznie"
+
+msgid "Video/Aspect ratio/Square"
+msgstr "Obraz/Proporcje ekranu/Kwadrat"
+
+msgid "Video/Aspect ratio/4:3"
+msgstr "Obraz/Proporcje ekranu/4:3"
+
+msgid "Video/Aspect ratio/Anamorphic"
+msgstr "Obraz/Proporcje ekranu/Anamorficzny"
+
+msgid "Video/Aspect ratio/DVB"
+msgstr "Obraz/Proporcje ekranu/DVB"
+
+msgid "Video/200%"
+msgstr "Obraz/200%"
+
+msgid "Video/100%"
+msgstr "Obraz/100%"
+
+msgid "Video/50%"
+msgstr "Obraz/50%"
+
+msgid "Video/mirrored"
+msgstr ""
+
+msgid "Video/upside down"
+msgstr ""
+
+msgid "Video/Postprocess/Chain Reaction..."
+msgstr "Obraz/Post-przetwarzanie/Reakcja łańcuchowa..."
+
+msgid "Video/Postprocess/Enable Postprocessing"
+msgstr "Obraz/Post-przetwarzanie/Włącz post-przetwarzanie"
+
+msgid "Audio/Volume/Mute"
+msgstr "Dźwięk/Natężenie dźwięku/Wyciszenie"
+
+msgid "Audio/Volume/Increase 10%"
+msgstr "Dźwięk/Natężenie dźwięku/Zwiększ o 10%"
+
+msgid "Audio/Volume/Decrease 10%"
+msgstr "Dźwięk/Natężenie dźwięku/Zmniejsz o 10%"
+
+msgid "Audio/Channel"
+msgstr "Dźwięk/Ścieżka"
+
+msgid "Audio/Visualization"
+msgstr "Dźwięk/Wizualizacje"
+
+msgid "Audio/SEP"
+msgstr "Dźwięk/SEP"
+
+msgid "Audio/Postprocess"
+msgstr ""
+
+msgid "Audio/Postprocess/Chain Reaction..."
+msgstr ""
+
+msgid "Audio/Postprocess/Enable Postprocessing"
+msgstr ""
+
+msgid "Subtitle/Channel"
+msgstr "Napisy/Ścieżka"
+
+msgid "Settings/Setup..."
+msgstr "Ustawienia/Konfiguracja..."
+
+msgid "Settings/Skin Downloader..."
+msgstr "Ustawienia/Pobieranie skór..."
+
+msgid "Settings/Keymap Editor..."
+msgstr "Ustawienia"
+
+msgid "Settings/Video..."
+msgstr "Ustawienia/Obraz..."
+
+msgid "Settings/Audio..."
+msgstr ""
+
+msgid "Settings/TV Analog..."
+msgstr "Ustawienia/TV analogowa..."
+
+msgid "Help..."
+msgstr "Pomoc..."
+
+msgid "Logs..."
+msgstr "Logi..."
+
+msgid "Quit"
+msgstr "Koniec"
+
+#, c-format
+msgid "xine %s"
+msgstr "xine %s"
+
+msgid "Open/Subtitle..."
+msgstr "Otwórz/Napisy..."
+
+msgid "Playlist/Save..."
+msgstr "Lista odtwarzania/Zapisz..."
+
+msgid "Audio/Visualization/None"
+msgstr "Dźwięk/Wizualizacja/Brak"
+
+msgid "Audio/Channel/Off"
+msgstr "Dźwięk/Ścieżka/Wyłączone"
+
+msgid "Audio/Channel/Auto"
+msgstr "Dźwięk/Ścieżka/Auto"
+
+msgid "Subtitle/Channel/Off"
+msgstr "Napisy/Ścieżka/Wyłączone"
+
+msgid "Subtitle/Channel/Auto"
+msgstr "Napisy/Ścieżka/Auto"
+
+msgid "Menu 1"
+msgstr "Menu 1"
+
+msgid "Menu 2"
+msgstr "Menu 2"
+
+msgid "Menu 3"
+msgstr "Menu 3"
+
+msgid "Menu 4"
+msgstr "Menu 4"
+
+msgid "Menu 5"
+msgstr "Menu 5"
+
+msgid "Menu 6"
+msgstr "Menu 6"
+
+msgid "Menu 7"
+msgstr "Menu 7"
+
+msgid "Menu toggle"
+msgstr "Przełączanie menu"
+
+msgid "Title"
+msgstr "Tytuł"
+
+msgid "Root"
+msgstr "Root"
+
+msgid "Subpicture"
+msgstr "Napisy"
+
+msgid "Audio"
+msgstr "Dźwięk: "
+
+msgid "Angle"
+msgstr "Kąt"
+
+msgid "Part"
+msgstr "Część"
+
+msgid "Top Menu"
+msgstr ""
+
+msgid "Popup Menu"
+msgstr ""
+
+msgid "Menus"
+msgstr "Menu"
+
+msgid "Playback"
+msgstr "Odtwarzanie"
+
+msgid "Add Mediamark"
+msgstr "Dodaj Mediamark"
+
+msgid "Off"
+msgstr "Wyłączone"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Subtitle"
+msgstr "Napisy"
+
+msgid "Scan"
+msgstr "Skanuj"
+
+msgid "Add"
+msgstr "Dodanie"
+
+msgid "Play"
+msgstr "Odtwarzaj"
+
+msgid "Edit"
+msgstr "Edycja"
+
+msgid "Delete"
+msgstr "Usuwanie"
+
+msgid "Delete All"
+msgstr "Usuwanie wszystkiego"
+
+msgid "Move Up"
+msgstr "Przesuń w górę"
+
+msgid "Move Down"
+msgstr "Przesuń w dół"
+
+msgid "Playlist"
+msgstr "Lista odtwarzania"
+
+msgid "Reset video settings"
+msgstr ""
+
+#. TRANSLATORS: last of menu tree snippets.
+msgid "Video Control"
+msgstr ""
+
+#, c-format
+msgid ""
+"You tried to change the configuration with a cfg: MRL.\n"
+"This is not allowed unless you enable the 'misc.implicit_config' setting "
+"after reading and understanding its help text."
+msgstr ""
+"Próbowałeś zmienić konfigurację za pomocą: MRL.\n"
+"Jest to dozwolone tylko po uprzednim włączeniu opcji 'misc.implicit_config' "
+"po przeczytaniu i zrozumieniu jej tekstu pomocy."
+
+#, c-format
+msgid ""
+"For security reason, you're not allowed to change the configuration entry "
+"named '%s'."
+msgstr ""
+"Ze względów bezpieczeństwa nie wolno ci zmieniać wpisu konfiguracji o nazwie "
+"'%s'."
+
+#, c-format
+msgid "%s: option `%s' is ambiguous\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `--%s' doesn't allow an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `%c%s' doesn't allow an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `%s' requires an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: unrecognized option `--%s'\n"
+msgstr ""
+
+#, c-format
+msgid "%s: unrecognized option `%c%s'\n"
+msgstr ""
+
+#, c-format
+msgid "%s: illegal option -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: invalid option -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option requires an argument -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `-W %s' is ambiguous\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `-W %s' doesn't allow an argument\n"
+msgstr ""
+
+msgid "xine audio control Window"
+msgstr ""
+
+msgid "Audio amplification"
+msgstr ""
+
+msgid "Neutral sound"
+msgstr ""
+
+msgid "Dismiss"
+msgstr "Anuluj"
+
+msgid "Close control window"
+msgstr "Zamknięcie panela kontrolnego"
+
+#, c-format
+msgid ""
+"The stream '%s' isn't supported by xine:\n"
+"\n"
+msgstr ""
+"xine nie obsługuje strumienia '%s':\n"
+"\n"
+
+#, c-format
+msgid ""
+"The stream '%s' uses an unsupported codec:\n"
+"\n"
+msgstr ""
+"Strumień '%s' używa nieobsługiwanego kodeka:\n"
+"\n"
+
+#, c-format
+msgid "Video Codec: %s (%s)\n"
+msgstr ""
+
+msgid "Unavailable"
+msgstr "Niedostępne"
+
+#, c-format
+msgid "Audio Codec: %s (%s)\n"
+msgstr ""
+
+msgid "Start Playback ?"
+msgstr "Odtwarzać?"
+
+msgid ""
+"\n"
+"Start playback anyway ?\n"
+msgstr ""
+
+msgid "No MRL (input stream) specified"
+msgstr "Brak podanego MRL (strumienia wejścia)"
+
+#, c-format
+msgid "Aspect ratio: %s"
+msgstr "Proporcje ekranu: %s"
+
+#, c-format
+msgid "Deinterlace: %s"
+msgstr "Usuwanie przeplotu: %s"
+
+msgid "enabled"
+msgstr "włączone"
+
+msgid "disabled"
+msgstr "wyłączone"
+
+#, c-format
+msgid "%s(): can't create new thread (%s)\n"
+msgstr "%s(): nie mogę utworzyć nowego wątku (%s)\n"
+
+#, c-format
+msgid "Video post plugins: %s."
+msgstr "Post-przetwarzanie obrazu: %s."
+
+msgid "Amplification Level"
+msgstr "Poziom wzmocnienia"
+
+#, c-format
+msgid "Audio post plugins: %s."
+msgstr "Post-przetwarzanie dźwięku: %s."
+
+#, c-format
+msgid "TV Mode: %d"
+msgstr "Tryb TV: %d"
+
+msgid "Select"
+msgstr "Wybór"
+
+msgid "Select all"
+msgstr "Wybór wszystkiego"
+
+msgid "Stream(s) Loading"
+msgstr "Ładowanie strumienia(i)"
+
+msgid "Pick a subtitle file"
+msgstr "Wybór pliku napisów"
+
+msgid "Hue"
+msgstr "Odc"
+
+msgid "Saturation"
+msgstr "Nasycenie"
+
+msgid "Brightness"
+msgstr "Jasność"
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Gamma"
+msgstr ""
+
+msgid "Sharpness"
+msgstr ""
+
+msgid "Noise"
+msgstr ""
+
+msgid "Control HUE value"
+msgstr "Ustawianie ODCIENIA"
+
+msgid "Control SATURATION value"
+msgstr "Ustawianie NASYCENIA"
+
+msgid "Control BRIGHTNESS value"
+msgstr "Ustawianie JASNOŚCI"
+
+msgid "Control CONTRAST value"
+msgstr "Ustawianie KONTRASTU"
+
+msgid "Control GAMMA value"
+msgstr ""
+
+msgid "Control SHARPNESS value"
+msgstr ""
+
+msgid "Control NOISE REDUCTION value"
+msgstr ""
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Hue"
+msgstr "Odc"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Sat"
+msgstr "Nas"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Brt"
+msgstr "Jas"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Ctr"
+msgstr "Kon"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Gam"
+msgstr ""
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Sha"
+msgstr ""
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Noi"
+msgstr ""
+
+msgid "hue value"
+msgstr "wartość barwy"
+
+msgid "saturation value"
+msgstr "wartość nasycenia"
+
+msgid "brightness value"
+msgstr "wartość jasności"
+
+msgid "contrast value"
+msgstr "wartość kontrastu"
+
+msgid "gamma value"
+msgstr ""
+
+msgid "sharpness value"
+msgstr ""
+
+msgid "noise reduction value"
+msgstr ""
+
+msgid "Hue value."
+msgstr "Wartość barwy."
+
+msgid "Saturation value."
+msgstr "Wartość nasycenia."
+
+msgid "Brightness value."
+msgstr "Wartość jasności."
+
+msgid "Contrast value."
+msgstr "Wartość odcienia."
+
+msgid "Gamma value."
+msgstr ""
+
+msgid "Sharpness value."
+msgstr ""
+
+msgid "Noise reduction value."
+msgstr ""
+
+msgid "control: couldn't find image for background\n"
+msgstr "control: nie mogę znaleźć obrazu tła\n"
+
+msgid "xine Control Window"
+msgstr "Okno kontrolne xine"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Choose a Skin"
+msgstr "Wybor Skory"
+
+#, c-format
+msgid "%s(): couldn't find image for background\n"
+msgstr "%s(): nie mogę znaleźć obrazu tła\n"
+
+msgid "Download in progress"
+msgstr "Pobieranie w toku"
+
+#. TRANSLATORS: only ASCII characters (skin)
+#, c-format
+msgctxt "skin"
+msgid "Download progress: %d%%."
+msgstr "Postep pobierania: %d%%."
+
+msgid "Done"
+msgstr "Zrobione"
+
+msgid "More..."
+msgstr "Więcej..."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"There is no input plugin available to handle '%s'.\n"
+"Maybe MRL syntax is wrong or file/stream source doesn't exist."
+msgstr ""
+"- błąd silnika xine -\n"
+"\n"
+"Brak odpowiedniej wtyczki wejścia do obsługi '%s'.\n"
+"Możliwe że składnia MRL jest błędna albo źródło pliku/strumienia nie "
+"istnieje."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"There is no demuxer plugin available to handle '%s'.\n"
+"Usually this means that the file format was not recognized."
+msgstr ""
+"- błąd silnika xine -\n"
+"\n"
+"Brak odpowiedniej wtyczki wejścia do obsługi '%s'.\n"
+"Zazwyczaj oznacza to że format pliku nie został rozpoznany."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Demuxer failed. Maybe '%s' is a broken file?\n"
+msgstr ""
+"- błąd silnika xine -\n"
+"\n"
+"demultiplekser zawiódł. Może '%s' to uszkodzony plik?\n"
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Malformed mrl. Mrl '%s' seems malformed/invalid.\n"
+msgstr ""
+"- błąd silnika xine -\n"
+"\n"
+"Żle wpisane MRL. MRL '%s' wydaje się być błędne.\n"
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Input plugin failed to open mrl '%s'\n"
+msgstr ""
+"- Błąd silnika xine -\n"
+"\n"
+"Wtyczka wejścia nie mogła otworzyć mrl '%s'\n"
+
+msgid ""
+"- xine engine error -\n"
+"\n"
+"!! Unhandled error !!\n"
+msgstr ""
+"- Błąd silnika xine -\n"
+"\n"
+"!! Nieobsługiwany błąd !!\n"
+
+msgid "Opening mozilla web browser, this might take a while..."
+msgstr ""
+
+msgid ""
+"The amount of dropped frame is too high, your system might be slow, not "
+"properly optimized or just too loaded.\n"
+"\n"
+"http://www.xine-project.org/faq#SPEEDUP"
+msgstr ""
+
+msgid "Warn user when too much frames are dropped."
+msgstr ""
+
+msgid "Learn More..."
+msgstr "Dowiedz się więcej..."
+
+msgid "Disable this warning."
+msgstr ""
+
+msgid "Zoom: 1:1"
+msgstr "Zoom: 1:1"
+
+#, c-format
+msgid "Zoom: 200%%"
+msgstr "Zoom: 200%%"
+
+#, c-format
+msgid "Zoom: 50%%"
+msgstr "Zoom: 50%%"
+
+#, c-format
+msgid "A/V offset: %s"
+msgstr "Wyrównanie A/V: %s"
+
+msgid "A/V Offset: reset."
+msgstr "Wyrównanie A/V: reset."
+
+#, c-format
+msgid "SPU Offset: %s"
+msgstr "Wyrównanie SPU: %s"
+
+msgid "SPU Offset: reset."
+msgstr "Zresetowanie wyrównania A/V."
+
+msgid "No text to display!"
+msgstr "Brak tekstu!"
+
+#, c-format
+msgid "Playlist: %s"
+msgstr "Lista odtwarzania: %s"
+
+msgid "Stop (persistent)"
+msgstr ""
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Continue"
+msgstr "Kontynuacja"
+
+msgid "Video upright"
+msgstr ""
+
+msgid "Video mirrored"
+msgstr ""
+
+msgid "Video upside down"
+msgstr ""
+
+msgid "Video upside down and mirrored"
+msgstr ""
+
+msgid "Enable extra XLib thread safety."
+msgstr ""
+
+msgid ""
+"This is needed for some very old XLib/XCB versions.\n"
+"Otherwise, it may boost or brake performance - just try out."
+msgstr ""
+
+msgid "Synchronized X protocol (debug)"
+msgstr "Synchronizowany protokół X (odpluskwianie)"
+
+msgid ""
+"Do X transactions in synchronous mode. Very slow, use only for debugging!"
+msgstr ""
+
+msgid "Windows stacking"
+msgstr "Układanie okien"
+
+msgid ""
+"Use WM layer property to place windows on top\n"
+"except for the video window in non-fullscreen mode."
+msgstr ""
+
+msgid "Windows stacking (more)"
+msgstr "Układanie okien (więcej)"
+
+msgid ""
+"Use WM layer property to place windows on top\n"
+"for all windows (surpasses the 'layer_above' setting)."
+msgstr ""
+
+msgid "Snapshot location"
+msgstr "Położenie zrzutów obrazu"
+
+msgid "Where snapshots will be saved."
+msgstr "Gdzie zrzuty ekranów będą zachowywane"
+
+msgid "Screensaver reset interval (s)"
+msgstr ""
+
+msgid ""
+"Time, in seconds, between two faked events to keep a screensaver quiet, 0 to "
+"disable."
+msgstr ""
+"Czas, w sekundach, między dwoma symulacjami wydarzeń wygaszacza, 0 wyłącza"
+
+msgid "Chapter hopping"
+msgstr "Przeskakiwanie rozdziałów"
+
+msgid "Play next|previous chapter instead of mrl (dvdnav)"
+msgstr "Odtwarzaj następny/poprzedni rozdział zamiast mrl (dvdnav)"
+
+msgid "Visibility behavior of output window"
+msgstr "Zachowanie wizualne okna wyjścia"
+
+msgid "Hide video output window if there is no video in the stream"
+msgstr "Ukryj okno wyświtlania obrazu jeśli strumień nie zawiera obrazu"
+
+msgid "Visiblility behavior of panel"
+msgstr "Zachowanie panela"
+
+msgid ""
+"Automatically show/hide panel window, according to "
+"auto_video_output_visibility"
+msgstr ""
+"Automatycznie pokaż/ukryj panel, zgodnie z auto_video_output_visibility"
+
+msgid "Event sender behavior"
+msgstr "Zachowanie nawigatora"
+
+msgid "Event sender window stick to main panel"
+msgstr "Przyklejenie okna nawigatora do głównego panelu"
+
+msgid "Visual animation style"
+msgstr "Styl animacji wizualnej"
+
+msgid ""
+"Display some video animations when current stream is audio only (eg: mp3)."
+msgstr ""
+"Wyświetlaj animację gdy odtwarzany strumień to wyłącznie dźwięk (np. mp3)."
+
+msgid "Stream information"
+msgstr "Informacje o strumieniu"
+
+msgid "Update stream information (in stream info window) each half seconds."
+msgstr ""
+"Aktualizuj informacje o strumieniu (w oknie informacyjnym) co pół sekundy."
+
+msgid "Skin Server Url"
+msgstr "Adres serwera skór"
+
+msgid "From where we can get skins."
+msgstr "Skąd można pobierać skóry"
+
+msgid "Enable OSD support"
+msgstr "Włącz obsługę OSD"
+
+msgid ""
+"Enabling OSD permit one to display some status/informations in output window."
+msgstr ""
+"Włączenie OSD pozwala na wyświetlanie pewnych informacji w oknie wyjścia."
+
+msgid "Use unscaled OSD"
+msgstr "Użycie nieskalowanego OSD"
+
+msgid "Use unscaled (full screen resolution) OSD if possible"
+msgstr ""
+"Jeśli możliwe, użycie nieskalowanego (rozdzielczość pełno-ekranowa) OSD."
+
+msgid "Dismiss OSD time (s)"
+msgstr "Czas wygaszania OSD (s)"
+
+msgid "Persistence time of OSD visual, in seconds."
+msgstr "Czas wyświetlania wizualizacji OSD, w sekundach."
+
+msgid "Change xine's behavior for unexperienced user"
+msgstr "Zmiana zachowania xine dla niedoświadczonego użytkownika"
+
+msgid "In this mode, xine take some decisions to simplify user's life."
+msgstr ""
+"W tym trybie, xine podejmuje pewne decyzje sam, aby ułatwić życie "
+"użytkownikowi"
+
+msgid "Ask user for playback with unsupported codec"
+msgstr "Pytanie użytkownika o odtwarzanie pomimo nieobsługiwanego kodeka"
+
+msgid ""
+"If xine don't support audio or video codec of current stream the user will "
+"be asked if the stream should be played or not"
+msgstr ""
+"Jeśli xine nie obsługuje kodeka obrazu albo dźwięku aktualnego strumienia, "
+"użytkownik będzie pytany czy strumień powinien być odtwarzany czy nie"
+
+msgid "Configuration experience level"
+msgstr "Poziom trudności konfiguracji"
+
+msgid ""
+"Level of user's experience, this will show more or less configuration "
+"options."
+msgstr ""
+"Poziom doświadczenia użytkownika, to pozwala na ograniczenie opcji "
+"konfiguracji."
+
+msgid "Amplification level"
+msgstr "Poziom wzmocnienia"
+
+msgid "Display splash screen"
+msgstr "Wyświetl ekran powitalny"
+
+msgid "If enabled, xine will display its splash screen"
+msgstr "Jeśli włączone, xine będzie wyświetlać ekran powitalny"
+
+msgid "Audio mixer control method"
+msgstr "Metoda kontroli miksera dźwięku"
+
+msgid "Which method used to control audio volume."
+msgstr "Której metody użyć do kontroli głośności dźwięku."
+
+msgid "Menu shortcut style"
+msgstr "Styl skrótów menu"
+
+msgid "Shortcut representation in menu, 'Ctrl,Alt' or 'C,M'."
+msgstr "Prezentacja skrótów w menu, 'Ctrl,Alt' lub 'C,M'."
+
+msgid "Up"
+msgstr "Góra"
+
+msgid "Left"
+msgstr "Lewo"
+
+msgid "Right"
+msgstr "Prawo"
+
+msgid "Down"
+msgstr "Dół"
+
+msgid "Angle +"
+msgstr "Kąt +"
+
+msgid "Angle -"
+msgstr "Kąt -"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Red"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Yellow"
+msgstr ""
+
+msgid "Blue"
+msgstr ""
+
+msgid "xine Event Sender"
+msgstr "Wysyłacz wydarzeń xine"
+
+msgid "Close"
+msgstr "Koniec"
+
+#, fuzzy
+msgid "All"
+msgstr "Alt"
+
+#, fuzzy
+msgid "Media"
+msgstr "Wyciszone"
+
+msgid "Video"
+msgstr "Obraz"
+
+msgid "Images"
+msgstr ""
+
+#, fuzzy
+msgid "Subtitles"
+msgstr "Napisy"
+
+#, fuzzy
+msgid "Playlists"
+msgstr "Lista odtwarzania"
+
+msgid "Apply"
+msgstr "Zastosuj"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+#, c-format
+msgid "Unable to open directory '%s': %s."
+msgstr "Nie mogę otworzyć katalogu '%s': %s."
+
+#, c-format
+msgid "Unable to delete file '%s': %s."
+msgstr "Nie mogę skasować pliku '%s': %s."
+
+msgid "Confirm deletion ?"
+msgstr "Potwierdzasz kasowanie?"
+
+#, c-format
+msgid "Unable to rename file '%s' to '%s': %s."
+msgstr "Nie mogę zmienić nazwy pliku '%s' na '%s': %s."
+
+msgid "Rename file"
+msgstr "Zmień nazwę pliku"
+
+#, c-format
+msgid "Unable to create the directory '%s': %s."
+msgstr "Nie mogę stworzyć katalogu '%s': %s."
+
+msgid "Create a new directory"
+msgstr "Stwórz nowy katalog"
+
+msgid "File Browser"
+msgstr "Przeglądarka plików"
+
+msgid "Show hidden file"
+msgstr "Pokaż ukryte pliki"
+
+msgid "Rename"
+msgstr "Zmień nazwę"
+
+msgid "Create a directory"
+msgstr "Stwórz katalog"
+
+msgid "Undefined"
+msgstr "Niezdefiniowane"
+
+msgid "Help"
+msgstr "Pomoc"
+
+msgid "No Help Section Available"
+msgstr "Brak dostępnej pomocy"
+
+msgid "OOCH: key binding table is NULL.\n"
+msgstr "Ojej: tablica mapowania klawiszy jest PUSTA.\n"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "None"
+msgstr "Brak"
+
+msgid "Nothing selected"
+msgstr "Nie wybrano"
+
+msgid "Grab"
+msgstr "Przechwytuj"
+
+msgid "No more space for additional entries!"
+msgstr ""
+
+#, c-format
+msgid ""
+"This key binding is redundant with action:\n"
+"\"%s\".\n"
+msgstr ""
+"To mapowanie klawisza jest redundantne z akcją\n"
+"\"%s\".\n"
+
+msgid "Store new key binding"
+msgstr ""
+
+msgid "Press keyboard keys to bind..."
+msgstr ""
+
+msgid "Key Binding Editor"
+msgstr "Edytor mapowania klawiszy"
+
+msgid "Binding Action"
+msgstr "Akcja skrótu"
+
+msgid "Key"
+msgstr "Klawisz"
+
+msgid "Modifiers"
+msgstr "Modyfikator"
+
+msgid "Alias"
+msgstr "Alias"
+
+msgid "Save"
+msgstr "Zapis"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "ctrl"
+msgstr "ctrl"
+
+msgid "meta"
+msgstr "meta"
+
+msgid "mod3"
+msgstr "mod3"
+
+msgid "mod4"
+msgstr "mod4"
+
+msgid "mod5"
+msgstr "mod5"
+
+msgid "start playback"
+msgstr ""
+
+msgid "playback pause toggle"
+msgstr ""
+
+msgid "stop playback"
+msgstr ""
+
+msgid "close stream"
+msgstr ""
+
+msgid "take a snapshot"
+msgstr ""
+
+msgid "eject the current medium"
+msgstr ""
+
+msgid "select and play next MRL in the playlist"
+msgstr ""
+
+msgid "select and play previous MRL in the playlist"
+msgstr ""
+
+msgid "select and play MRL in the playlist"
+msgstr ""
+
+msgid "loop mode toggle"
+msgstr ""
+
+msgid "stop playback after played stream"
+msgstr ""
+
+msgid "scan playlist to grab stream infos"
+msgstr ""
+
+msgid "add a mediamark from current playback"
+msgstr ""
+
+msgid "edit selected mediamark"
+msgstr ""
+
+msgid "set position to -60 seconds in current stream"
+msgstr ""
+
+msgid "set position to +60 seconds in current stream"
+msgstr ""
+
+msgid "set position to -30 seconds in current stream"
+msgstr ""
+
+msgid "set position to +30 seconds in current stream"
+msgstr ""
+
+msgid "set position to -15 seconds in current stream"
+msgstr ""
+
+msgid "set position to +15 seconds in current stream"
+msgstr ""
+
+msgid "set position to -7 seconds in current stream"
+msgstr ""
+
+msgid "set position to +7 seconds in current stream"
+msgstr ""
+
+msgid "set position to beginning of current stream"
+msgstr ""
+
+msgid "set position to 1/10 of current stream"
+msgstr ""
+
+msgid "set position to 2/10 of current stream"
+msgstr ""
+
+msgid "set position to 3/10 of current stream"
+msgstr ""
+
+msgid "set position to 4/10 of current stream"
+msgstr ""
+
+msgid "set position to 5/10 of current stream"
+msgstr ""
+
+msgid "set position to 6/10 of current stream"
+msgstr ""
+
+msgid "set position to 7/10 of current stream"
+msgstr ""
+
+msgid "set position to 8/10 of current stream"
+msgstr ""
+
+msgid "set position to 9/10 of current stream"
+msgstr ""
+
+msgid "set position to end of current stream"
+msgstr ""
+
+msgid "increment playback speed"
+msgstr ""
+
+msgid "decrement playback speed"
+msgstr ""
+
+msgid "reset playback speed"
+msgstr ""
+
+msgid "increment audio volume"
+msgstr ""
+
+msgid "decrement audio volume"
+msgstr ""
+
+msgid "increment amplification level"
+msgstr ""
+
+msgid "decrement amplification level"
+msgstr ""
+
+msgid "reset amplification to default value"
+msgstr ""
+
+msgid "audio muting toggle"
+msgstr ""
+
+msgid "select next audio channel"
+msgstr ""
+
+msgid "select previous audio channel"
+msgstr ""
+
+msgid "visibility toggle of audio post effect window"
+msgstr ""
+
+msgid "toggle post effect usage"
+msgstr ""
+
+msgid "select next sub picture (subtitle) channel"
+msgstr ""
+
+msgid "select previous sub picture (subtitle) channel"
+msgstr ""
+
+msgid "interlaced mode toggle"
+msgstr ""
+
+msgid "cycle aspect ratio values"
+msgstr ""
+
+msgid "reduce the output window size by factor 1.2"
+msgstr ""
+
+msgid "enlarge the output window size by factor 1.2"
+msgstr ""
+
+msgid "set video output window to 50%"
+msgstr ""
+
+msgid "set video output window to 100%"
+msgstr ""
+
+msgid "set video output window to 200%"
+msgstr ""
+
+msgid "zoom in"
+msgstr ""
+
+msgid "zoom out"
+msgstr ""
+
+msgid "zoom in horizontally"
+msgstr ""
+
+msgid "zoom out horizontally"
+msgstr ""
+
+msgid "zoom in vertically"
+msgstr ""
+
+msgid "zoom out vertically"
+msgstr ""
+
+msgid "reset zooming"
+msgstr ""
+
+msgid "resize output window to stream size"
+msgstr ""
+
+msgid "flip video sideways"
+msgstr ""
+
+msgid "flip video upside down"
+msgstr ""
+
+msgid "fullscreen toggle"
+msgstr ""
+
+msgid "Xinerama fullscreen toggle"
+msgstr ""
+
+msgid "jump to media Menu"
+msgstr ""
+
+msgid "jump to Title Menu"
+msgstr ""
+
+msgid "jump to Root Menu"
+msgstr ""
+
+msgid "jump to Subpicture Menu"
+msgstr ""
+
+msgid "jump to Audio Menu"
+msgstr ""
+
+msgid "jump to Angle Menu"
+msgstr ""
+
+msgid "jump to Part Menu"
+msgstr ""
+
+msgid "menu navigate up"
+msgstr ""
+
+msgid "menu navigate down"
+msgstr ""
+
+msgid "menu navigate left"
+msgstr ""
+
+msgid "menu navigate right"
+msgstr ""
+
+msgid "menu select"
+msgstr ""
+
+msgid "jump to next chapter"
+msgstr ""
+
+msgid "jump to previous chapter"
+msgstr ""
+
+msgid "select next angle"
+msgstr ""
+
+msgid "select previous angle"
+msgstr ""
+
+msgid "visibility toggle of help window"
+msgstr ""
+
+msgid "visibility toggle of video post effect window"
+msgstr ""
+
+msgid "visibility toggle of output window"
+msgstr ""
+
+msgid "bordered window toggle of output window"
+msgstr ""
+
+msgid "visibility toggle of UI windows"
+msgstr ""
+
+msgid "visibility toggle of control window"
+msgstr ""
+
+msgid "visibility toggle of audio control window"
+msgstr ""
+
+msgid "visibility toggle of mrl browser window"
+msgstr ""
+
+msgid "visibility toggle of playlist editor window"
+msgstr ""
+
+msgid "visibility toggle of the setup window"
+msgstr ""
+
+msgid "visibility toggle of the event sender window"
+msgstr ""
+
+msgid "visibility toggle of analog TV window"
+msgstr ""
+
+msgid "visibility toggle of log viewer"
+msgstr ""
+
+msgid "visibility toggle of stream info window"
+msgstr ""
+
+msgid "display stream information using OSD"
+msgstr ""
+
+msgid "display information using OSD"
+msgstr ""
+
+msgid "show OSD menu"
+msgstr ""
+
+msgid "enter key binding editor"
+msgstr ""
+
+msgid "enable key bindings (not useful to bind a key to it!)"
+msgstr ""
+
+msgid "open file selector"
+msgstr ""
+
+msgid "select a subtitle file"
+msgstr ""
+
+msgid "download a skin from the skin server"
+msgstr ""
+
+msgid "display MRL/Ident toggle"
+msgstr ""
+
+msgid "grab pointer toggle"
+msgstr ""
+
+msgid "enter the number 0"
+msgstr ""
+
+msgid "enter the number 1"
+msgstr ""
+
+msgid "enter the number 2"
+msgstr ""
+
+msgid "enter the number 3"
+msgstr ""
+
+msgid "enter the number 4"
+msgstr ""
+
+msgid "enter the number 5"
+msgstr ""
+
+msgid "enter the number 6"
+msgstr ""
+
+msgid "enter the number 7"
+msgstr ""
+
+msgid "enter the number 8"
+msgstr ""
+
+msgid "enter the number 9"
+msgstr ""
+
+msgid "add 10 to the next entered number"
+msgstr ""
+
+msgid "set position in current stream to numeric percentage"
+msgstr ""
+
+msgid "set position forward by numeric argument in current stream"
+msgstr ""
+
+msgid "set position back by numeric argument in current stream"
+msgstr ""
+
+msgid "change audio video syncing (delay video)"
+msgstr ""
+
+msgid "change audio video syncing (delay audio)"
+msgstr ""
+
+msgid "reset audio video syncing offset"
+msgstr ""
+
+msgid "change subtitle syncing (delay video)"
+msgstr ""
+
+msgid "change subtitle syncing (delay subtitles)"
+msgstr ""
+
+msgid "reset subtitle syncing offset"
+msgstr ""
+
+msgid "toggle TV modes (on the DXR3)"
+msgstr ""
+
+msgid "switch Monitor to DPMS standby mode"
+msgstr ""
+
+msgid "increase hue by 10"
+msgstr ""
+
+msgid "decrease hue by 10"
+msgstr ""
+
+msgid "increase saturation by 10"
+msgstr ""
+
+msgid "decrease saturation by 10"
+msgstr ""
+
+msgid "increase brightness by 10"
+msgstr ""
+
+msgid "decrease brightness by 10"
+msgstr ""
+
+msgid "increase contrast by 10"
+msgstr ""
+
+msgid "decrease contrast by 10"
+msgstr ""
+
+msgid "increase gamma by 10"
+msgstr ""
+
+msgid "decrease gamma by 10"
+msgstr ""
+
+msgid "increase sharpness by 10"
+msgstr ""
+
+msgid "decrease sharpness by 10"
+msgstr ""
+
+msgid "increase noise reduction by 10"
+msgstr ""
+
+msgid "decrease noise reduction by 10"
+msgstr ""
+
+msgid "quit the program"
+msgstr ""
+
+msgid "input_pvr: set input"
+msgstr ""
+
+msgid "input_pvr: set frequency"
+msgstr ""
+
+msgid "input_pvr: mark the start of a new stream section"
+msgstr ""
+
+msgid "input_pvr: set the name for the current stream section"
+msgstr ""
+
+msgid "input_pvr: save the stream section"
+msgstr ""
+
+msgid "Open playlist"
+msgstr ""
+
+msgid "VDR Red button"
+msgstr ""
+
+msgid "VDR Green button"
+msgstr ""
+
+msgid "VDR Yellow button"
+msgstr ""
+
+msgid "VDR Blue button"
+msgstr ""
+
+msgid "VDR Play"
+msgstr ""
+
+msgid "VDR Pause"
+msgstr ""
+
+msgid "VDR Stop"
+msgstr ""
+
+msgid "VDR Record"
+msgstr ""
+
+msgid "VDR Fast forward"
+msgstr ""
+
+msgid "VDR Fast rewind"
+msgstr ""
+
+msgid "VDR Power"
+msgstr ""
+
+msgid "VDR Channel +"
+msgstr ""
+
+msgid "VDR Channel -"
+msgstr ""
+
+msgid "VDR Schedule menu"
+msgstr ""
+
+msgid "VDR Channel menu"
+msgstr ""
+
+msgid "VDR Timers menu"
+msgstr ""
+
+msgid "VDR Recordings menu"
+msgstr ""
+
+msgid "VDR Setup menu"
+msgstr ""
+
+msgid "VDR Command menu"
+msgstr ""
+
+msgid "VDR Command back"
+msgstr ""
+
+msgid "VDR User command 0"
+msgstr ""
+
+msgid "VDR User command 1"
+msgstr ""
+
+msgid "VDR User command 2"
+msgstr ""
+
+msgid "VDR User command 3"
+msgstr ""
+
+msgid "VDR User command 4"
+msgstr ""
+
+msgid "VDR User command 5"
+msgstr ""
+
+msgid "VDR User command 6"
+msgstr ""
+
+msgid "VDR User command 7"
+msgstr ""
+
+msgid "VDR User command 8"
+msgstr ""
+
+msgid "VDR User command 9"
+msgstr ""
+
+msgid "VDR Volume +"
+msgstr ""
+
+msgid "VDR Volume -"
+msgstr ""
+
+msgid "VDR Mute audio"
+msgstr ""
+
+msgid "VDR Audio menu"
+msgstr ""
+
+msgid "VDR Command info"
+msgstr ""
+
+msgid "VDR Previous channel"
+msgstr ""
+
+msgid "VDR Subtiles menu"
+msgstr ""
+
+#, c-format
+msgid "xine-ui: Too many Alias entries in keymap file, entry ignored.\n"
+msgstr ""
+
+msgid ""
+"The following key bindings pairs are identical:\n"
+"\n"
+msgstr ""
+"Te mapowania klawiszy są identyczne:\n"
+"\n"
+
+msgid "and"
+msgstr "i"
+
+msgid ""
+".\n"
+"\n"
+"What do you want to do ?\n"
+msgstr ""
+".\n"
+"\n"
+"Co chcesz zrobić?\n"
+
+msgid "Keybindings error!"
+msgstr "Błąd mapowania klawiszy!"
+
+msgid "Editor"
+msgstr "Edytor"
+
+msgid "Unknown"
+msgstr "Nieznany"
+
+#, c-format
+msgid "This is xine (X11 gui) - a free video player v%s"
+msgstr ""
+"To jest xine (interfejs użytkownika X11) - wolny odtwarzacz multimediów v%s"
+
+#, c-format
+msgid ""
+".\n"
+"(c) %s The xine Team.\n"
+msgstr ""
+
+#, c-format
+msgid "Built with xine library %d.%d.%d (%s)\n"
+msgstr "Skompilowane z biblioteką xine %d.%d.%d (%s)\n"
+
+#, c-format
+msgid "Found xine library version: %d.%d.%d (%s).\n"
+msgstr "Znaleziono bibliotekę xine w wersji: %d.%d.%d (%s).\n"
+
+msgid "   -Audio output:\n"
+msgstr "   -Wyjście dźwięku:\n"
+
+msgid "   -Video output:\n"
+msgstr "   -Wyjście obrazu:\n"
+
+msgid "   -Demuxer:\n"
+msgstr "   -Demultiplekser:\n"
+
+msgid "   -Input:\n"
+msgstr "   -Wejście:\n"
+
+msgid "   -Subpicture:\n"
+msgstr "   -Napisy:\n"
+
+msgid "   -Post processing:\n"
+msgstr "   -post przetwarzanie:\n"
+
+msgid "   -Audio decoder:\n"
+msgstr "   -Dekoder dźwięku:\n"
+
+msgid "   -Video decoder:\n"
+msgstr "   -Dekoder obrazu:\n"
+
+#, c-format
+msgid ""
+"\n"
+" Available xine's plugins:\n"
+msgstr ""
+"\n"
+" Dostępne wtyczki xine:\n"
+
+#, c-format
+msgid "No available plugins found of %s type!\n"
+msgstr "Nie znaleziono żadnych dostępnych wtyczek typu %s!\n"
+
+#, c-format
+msgid "Usage: xine [OPTIONS]... [MRL]\n"
+msgstr "Użytkowanie: xine [OPCJE]... [MRL]\n"
+
+#, c-format
+msgid "OPTIONS are:\n"
+msgstr "OPCJE są:\n"
+
+#, c-format
+msgid "  -v, --version                Display version.\n"
+msgstr "  -v, --version                Wyświetlenie numeru wersji.\n"
+
+#, c-format
+msgid "      --verbose [=level]       Set verbosity level. Default is 1.\n"
+msgstr ""
+"      --verbose [=poziom]       Ustaw poziom \"gadatliwości\" programu. "
+"Domyślnie 1.\n"
+
+#, c-format
+msgid ""
+"  -c, --config <file>          Use config file instead of default one.\n"
+msgstr ""
+"  -c, --config <plik>          Użyj podanego pliku konfiguracyjnego zamiast "
+"domyślnego.\n"
+
+#, c-format
+msgid ""
+"  -V, --video-driver <drv>     Select video driver by id. Available "
+"drivers: \n"
+msgstr ""
+"  -V, --video-driver <drv>     Wybór sterownika wideo. Dostępne "
+"sterowniki: \n"
+
+#, c-format
+msgid ""
+"  -A, --audio-driver <drv>     Select audio driver by id. Available "
+"drivers: \n"
+msgstr ""
+"  -A, --audio-driver <drv>     Wybór sterownika dźwięku. Dostępne "
+"sterowniki: \n"
+
+#, c-format
+msgid "  -u, --spu-channel <#>        Select SPU (subtitle) channel '#'.\n"
+msgstr "  -u, --spu-channel <#>        Wybór kanału SPU (napisy) '#'.\n"
+
+#, c-format
+msgid "  -a, --audio-channel <#>      Select audio channel '#'.\n"
+msgstr "  -a, --audio-channel <#>      Wybór kanału dźwięku '#'.\n"
+
+#, c-format
+msgid ""
+"  -p, --auto-play [opt]        Play on start. Can be followed by:\n"
+"                    'f': in fullscreen mode.\n"
+"                    'h': hide GUI (panel, etc.).\n"
+"                    'w': hide video window.\n"
+"                    'q': quit when play is done.\n"
+"                    'd': retrieve playlist from DVD. (deprecated. use -s "
+"DVD)\n"
+"                    'v': retrieve playlist from VCD. (deprecated. use -s "
+"VCD)\n"
+msgstr ""
+"  -p, --auto-play [opt]        Rozpocznij odtwarzanie. Dostępne opcje:\n"
+"                    'f': tryb pełnoekranowy.\n"
+"                    'h': ukryj interfejs użytkownika (panel, itp.).\n"
+"                    'w': ukryj okno obrazu.\n"
+"                    'q': zakończ wraz z końcem odtwarzania.\n"
+"                    'd': szukaj listy odtwarzania na DVD. (przestarzałe. "
+"używaj -s DVD)\n"
+"                    'v': szukaj listy odtwarzania na VCD. (przestarzałe. "
+"używaj -s VCD)\n"
+
+#, c-format
+msgid "                    'F': in xinerama fullscreen mode.\n"
+msgstr "                    'F': tryb pełnoekranowy w trybie xinerama\n"
+
+#, c-format
+msgid "  -s, --auto-scan <plugin>     auto-scan play list from <plugin>\n"
+msgstr "  -s, --auto-scan <wtyczka>    auto-skanowanie listy z <wtyczki>\n"
+
+#, c-format
+msgid "  -f, --fullscreen             start in fullscreen mode,\n"
+msgstr "  -f, --fullscreen             rozpoczęcie w trybie pełnoekranowym,\n"
+
+#, c-format
+msgid ""
+"  -F, --xineramafull           start in xinerama fullscreen (display on "
+"several screens),\n"
+msgstr ""
+"  -F, --xineramafull           rozpoczęcie w trybie pełnoekranowym, xinerama "
+"-  (na kilku ekranach),\n"
+
+#, c-format
+msgid "  -g, --hide-gui               hide GUI (panel, etc.)\n"
+msgstr "  -g, --hide-gui               ukrycie GUI (panel, etc.)\n"
+
+#, c-format
+msgid "  -I, --no-gui                 disable GUI\n"
+msgstr "  -I, --no-gui               wyłącz GUI\n"
+
+#, c-format
+msgid "      --no-mouse               disable mouse event\n"
+msgstr ""
+
+#, c-format
+msgid "  -H, --hide-video             hide video window\n"
+msgstr "  -H, --hide-video             ukrycie okna wideo\n"
+
+#, c-format
+msgid "  -L, --no-lirc                Turn off LIRC support.\n"
+msgstr "  -L, --no-lirc                wyłączenie obsługi dla LIRC'a\n"
+
+#, c-format
+msgid ""
+"      --visual <class-or-id>   Use the specified X11 visual. <class-or-id>\n"
+"                               is either an X11 visual class, or a visual "
+"id.\n"
+msgstr ""
+"      --visual <class-or-id>   Użyj podanego wyświetlania X11. <class-or-"
+"id>\n"
+"                               jest albo klasą ekranu X11, albo id ekranu.\n"
+
+#, c-format
+msgid "      --install                Install a private colormap.\n"
+msgstr "      --install                Instalowanie prywatnej mapy kolorów.\n"
+
+#, c-format
+msgid ""
+"      --keymap [=option]       Display keymap. Option are:\n"
+"                                 'default': display default keymap table,\n"
+"                                 'lirc': display draft of a .lircrc config "
+"file.\n"
+"                                 'remapped': user remapped keymap table.\n"
+"                                 'file:<filename>': use <filename> as "
+"keymap.\n"
+"                                 -if no option is given, 'default' is "
+"selected.\n"
+msgstr ""
+"      --keymap [=opcja]       Wyświetl mapowanie klawiszy. Opcjami są:\n"
+"                                 'default': pokaż domyślne mapowanie "
+"klawiszy,\n"
+"                                 'lirc': wyświetl szablon pliku "
+"konfiguracyjnego .lircrc\n"
+"                                  'remapped': zmodyfikowane mapowanie "
+"użytkownika.\n"
+"                                 'file:<plik>': użyj <plik> jako mapowania "
+"klawiszy\n"
+"                                 -jeśli brak opcji - użyty jest 'default' "
+"domyślnie.\n"
+
+#, c-format
+msgid "  -n, --network                Enable network remote control server.\n"
+msgstr ""
+"  -n, --network                Włącz sieciowy serwer zdalnej kontroli.\n"
+
+#, c-format
+msgid "      --network-port           Specify network server port number.\n"
+msgstr "      --network-port           Podaj numer portu serwera sieciowego.\n"
+
+#, c-format
+msgid "  -R, --root                   Use root window as video window.\n"
+msgstr "  -R, --root                   Użyj okna głównego jako okna wideo\n"
+
+#, c-format
+msgid "  -W, --wid                    Use a window id.\n"
+msgstr "  -W, --wid                    Użyj id okna wideo\n"
+
+#, c-format
+msgid "  -G, --geometry <WxH[+X+Y]>   Set output window geometry (X style).\n"
+msgstr "  -G, --geometry <WxH[+X+Y]>   Ustawianie geometrii okna (X style).\n"
+
+#, c-format
+msgid "  -B, --borderless             Borderless video output window.\n"
+msgstr "  -H, --hide-video             ukrywanie okna wideo\n"
+
+#, c-format
+msgid ""
+"  -N, --animation <mrl>        Specify mrl to play when video output isn't "
+"used.\n"
+"                                 -can be used more than one time.\n"
+msgstr ""
+"  -N, -animation <mrl>        Podaje MRL do odegrania w przypadku gdy "
+"strumień nie posiada obrazu.\n"
+"                                 -może być używane więcej niż raz.\n"
+
+#, c-format
+msgid "  -P, --playlist <filename>    Load a playlist file.\n"
+msgstr "  -P, --palylist <filname>     Ładuj plik z listą odtwarzania.\n"
+
+#, c-format
+msgid ""
+"  -l, --loop [=mode]           Set playlist loop mode (default: loop). Modes "
+"are:\n"
+"                                 'loop': loop entire playlist.\n"
+"                                 'repeat': repeat current playlist entry.\n"
+"                                 'shuffle': select randomly a yet unplayed "
+"entry from playlist\n"
+"                                 'shuffle+': same as 'shuffle', but "
+"indefinetely replay the playlist.\n"
+msgstr ""
+"  -l, --loop [=mode]           Ustaw tryb powtarzania listy odtwarzania "
+"(domyślnie: loop). Tryby:\n"
+"                                 'loop': powtarza całą listę odtwarzania.\n"
+"                                 'repeat': powtarza bierzącą pozycję z "
+"listy.\n"
+"                                 'shuffle': wybiera z listy losowo "
+"nieodtwarzane jeszcze pozycje\n"
+"                                 'shuffle+': to samo co 'shuffle' ale lista "
+"powtarzana jest bez końca.\n"
+
+#, c-format
+msgid "      --skin-server-url <url>  Define the skin server url.\n"
+msgstr "      --skin-server-url <url>  Definiuje adres serwera skór.\n"
+
+#, c-format
+msgid ""
+"      --enqueue <mrl> ...      Enqueue mrl of a running session (session 0)\n"
+msgstr ""
+"       --enqueue <mrl> ...      Kolejkuj MRL w bierzącej sesji (sesja 0)\n"
+
+#, c-format
+msgid ""
+"  -S, --session <option1,option2,...>\n"
+"                               Session managements. Options can be:\n"
+"                    session=n   specify session <n> number,\n"
+"                    mrl=m       add mrl <m> to the playlist,\n"
+"                    audio=c     select audio channel (<c>: 'next' or "
+"'prev'),\n"
+"                    spu=c       select spu channel (<c>: 'next' or 'prev'),\n"
+"                    volume=v    set audio volume,\n"
+"                    amp=v       set amplification level,\n"
+"                    loop=m      set loop mode (<m>: 'none' 'loop' 'repeat' "
+"'shuffle' or 'shuffle+'),\n"
+"                    get_speed   get speed value (see man page for returned "
+"value).\n"
+"                    (playlist|pl)=p\n"
+"                                 <p> can be:\n"
+"                                   'clear'  clear the playlist,\n"
+"                                   'first'  play first entry in the "
+"playlist,\n"
+"                                   'prev'   play previous playlist entry,\n"
+"                                   'next'   play next playlist entry,\n"
+"                                   'last'   play last entry in the "
+"playlist,\n"
+"                                   'load:s' load playlist file <s>,\n"
+"                                   'stop'   stop playback at the end of "
+"current playback.\n"
+"                                   'cont'   continue playback at the end of "
+"current playback.\n"
+"                    play, slow2, slow4, pause, fast2,\n"
+"                    fast4, stop, quit, fullscreen, eject.\n"
+msgstr ""
+"  -S, --session <opcja1,opcja2,...>\n"
+"                               Zarządzanie sesjami. Dostępne opcje:\n"
+"                    session=n   ustaw numer <n> sesji,\n"
+"                    mrl=m       dodaj mrl <m> do listy odtwarzania,\n"
+"                    audio=c     wybierz ścieżkę dźwięku (<c>: 'next' lub "
+"'prev'),\n"
+"                    spu=c       wybierz ścieżkę napisów (<c>: 'next' lub "
+"'prev'),\n"
+"                    volume=v    ustaw głośność dźwięku,\n"
+"                    amp=v       ustaw poziom wzmocnienia,\n"
+"                    loop=m      ustaw tryb powtarzania (<m>: 'none' 'loop' "
+"'repeat' 'shuffle' lub 'shuffle+'),\n"
+"                    (playlist|pl)=p\n"
+"                                 <p> może być:\n"
+"                                   'clear'  wczyść listę odtwarzania,\n"
+"                                   'first'  odtwarzaj pierwszą pozycję z "
+"listy odtwarzania,\n"
+"                                   'prev'   odtwarzaj poprzednią pozycję z "
+"listy,\n"
+"                                   'next'   odtwarzaj następną pozycję z "
+"listy,\n"
+"                                   'last'   odtwarzaj ostatnią pozycję z "
+"listy,\n"
+"                                   'load:s' ładuj listę odtwarzania z pliku "
+"<s>,\n"
+"                                   'stop'   zatrzymaj odtwarzanie po "
+"zakończeniubierzącej pozycji.\n"
+"                                   'cont'   kontynuuj odtwarzanie po "
+"zakończeniu bierzącej pozycji.\n"
+"                    play, slow2, slow4, pause, fast2,\n"
+"                    fast4, stop, quit, fullscreen, eject.\n"
+
+#, c-format
+msgid ""
+"  -Z                           Don't automatically start playback (smart "
+"mode).\n"
+msgstr ""
+"  -Z                           Nie rozpoczynaj automatycznie odtwarzania "
+"(smart-mode).\n"
+
+#, c-format
+msgid ""
+"  -D, --deinterlace [post]...  Deinterlace video output. One or more post "
+"plugin\n"
+"                                 can be specified, with optional "
+"parameters.\n"
+"                                 Syntax is the same as --post option.\n"
+msgstr ""
+"  -D, --deinterlace [post]...  Usuwanie przeplotu w oknie wyjścia obrazu. "
+"Jedna lub więcej \n"
+"                                 wtyczek post-przetwarzania może być "
+"ustawiona za pomocą  parametru.\n"
+"                                 Składnia taka sama jak w opcji --post \n"
+
+#, c-format
+msgid ""
+"  -r, --aspect-ratio <mode>    Set aspect ratio of video output. Modes are:\n"
+"                                 'auto', 'square', '4:3', 'anamorphic', "
+"'dvb'.\n"
+msgstr ""
+"  -r, --aspect-ratio <mode>    Ustaw proporcje okna wyjścia obrazu. Tryby "
+"to:\n"
+"                                 'auto', 'square', '4:3', 'anamorphic',  "
+"'dvb'.\n"
+
+#, c-format
+msgid ""
+"      --broadcast-port <port>  Set port of xine broadcaster (master side)\n"
+"                               Slave is started with 'xine slave://address:"
+"port'\n"
+msgstr ""
+"      --broadcast-port <port>  Ustaw port transmisji xine (strona nadająca)\n"
+"                               Stronę odbierającą xine startujemy z slave://"
+"address:port'\n"
+
+#, c-format
+msgid "      --no-logo                Don't display the logo.\n"
+msgstr "      --nologo                nie wyświetlaj logo.\n"
+
+#, c-format
+msgid "  -E, --no-reload              Don't reload old playlist.\n"
+msgstr ""
+"  -E, --no-reload              Nie ładuj ostatniej listy odtwarzania.\n"
+
+#, c-format
+msgid ""
+"      --post <plugin>[:parameter=value][,...][;...]\n"
+"                               Load one or many post plugin(s).\n"
+"                               Parameters are comma separated.\n"
+"                               This option can be used more than one time.\n"
+msgstr ""
+"      --post <plugin>[:parametr=wartość][,...][;...]\n"
+"                               Ładuj jeden lub więcej wtyczek post-"
+"przetwarzania.\n"
+"                               Parametry oddzielone przecinkiem.\n"
+"                               Ta opcja może być użyta więcej niż raz.\n"
+
+#, c-format
+msgid "      --disable-post           Don't enable post plugin(s).\n"
+msgstr ""
+"      --disable-post           Nie włączaj wtyczek post-przetwarzania.\n"
+
+#, c-format
+msgid "      --no-splash              Don't display the splash screen.\n"
+msgstr "      --no-splash              Nie pokazuj ekranu powitalnego.\n"
+
+#, c-format
+msgid ""
+"      --stdctl                 Control xine by the console, using lirc "
+"commands.\n"
+msgstr ""
+"      --stdctl                 Kontroluj xine przez konsolę używając komend "
+"lirc.\n"
+
+#, c-format
+msgid "  -T, --tvout <backend>        Turn on tvout support. Backend can be:\n"
+msgstr ""
+"  -T, --tvout <backend>        Wącz obsługę dla wyjścia TV. <backend> może "
+"być:\n"
+
+#, c-format
+msgid ""
+"      --list-plugins [=type]   Display the list of all available plugins,\n"
+"                               Optional <type> can be:\n"
+"                    audio_out, video_out, demux, input, sub, post,\n"
+"                    audio_decoder, video_decoder.\n"
+msgstr ""
+"      --list-plugins [=type]   Wyświetl wszystkie dostępne wtyczki,\n"
+"                               Opcjonalnie <type> może być:\n"
+"                    audio_out, video_out, demux, input, sub, post,\n"
+"                    audio_decoder, video_decoder.\n"
+
+#, c-format
+msgid ""
+"      --bug-report [=mrl]      Enable bug report mode:\n"
+"                                 Turn on verbosity, gather all output\n"
+"                                 messages and write them into a file named\n"
+"                                 BUG-REPORT.TXT.\n"
+"                                 If <mrl> is given, xine will play the mrl\n"
+"                                 then quit (like -pq).\n"
+msgstr ""
+"      --bug-report [=mrl]      Włącz tryb raportowania błędów:\n"
+"                                 Włącz 'gadatliwość', zbieraj wszystkie "
+"komunikaty\n"
+"                                 i zapisuj je do pliku nazwanego\n"
+"                                 BUG-REPORT.TXT.\n"
+"                                 Jeśli podany zostanie <mrl>, xine odtworzy "
+"go\n"
+"                                 i zakończy się (tak jak -pq).\n"
+
+#, c-format
+msgid ""
+"examples for valid MRLs (media resource locator):\n"
+"  File:  'path/foo.vob'\n"
+"         '/path/foo.vob'\n"
+"         'file://path/foo.vob'\n"
+"         'fifo://[[mpeg1|mpeg2]:/]path/foo'\n"
+"         'stdin://[mpeg1|mpeg2]' or '-' (mpeg2 only)\n"
+"  DVD:   'dvd://VTS_01_2.VOB'\n"
+"  VCD:   'vcd://<track number>'\n"
+msgstr ""
+"przykłady poprawnych MRL (lokalizator źródła mediów):\n"
+"  File:  'path/foo.vob'\n"
+"         '/path/foo.vob'\n"
+"         'file://path/foo.vob'\n"
+"         'fifo://[[mpeg1|mpeg2]:/]ścieżka/plik'\n"
+"         'stdin://[mpeg1|mpeg2]' lub '-' (wyłącznie mpeg2)\n"
+"  DVD:   'dvd://VTS_01_2.VOB'\n"
+"  VCD:   'vcd://<numer ścieżki>'\n"
+
+msgid "video driver to use"
+msgstr "wybór sterownika wideo"
+
+msgid "Choose video driver. NOTE: you may restart xine to use the new driver"
+msgstr ""
+"Wybierz sterownik obrazu. PAMIĘTAJ: musisz zrestartować xine by użyć nowego "
+"sterownika."
+
+#, c-format
+msgid "main: probing <%s> video output plugin\n"
+msgstr "main: próbkowanie <%s> wtyczki wyjścia wideo\n"
+
+#, c-format
+msgid "main: all available video drivers failed.\n"
+msgstr "main: żaden z dostępnych sterowników wyjścia wideo nie zadziałał.\n"
+
+#, c-format
+msgid "main: video driver <%s> failed\n"
+msgstr "main: sterownik wideo <%s> nie zadziałał\n"
+
+msgid "audio driver to use"
+msgstr "wybór sterownika dźwięku"
+
+msgid "Choose audio driver. NOTE: you may restart xine to use the new driver"
+msgstr ""
+"Wybierz sterownik dźwięku, PAMIĘTAJ: musisz zrestartować xine by użyć nowego "
+"sterownika."
+
+#, c-format
+msgid "main: not using any audio driver (as requested).\n"
+msgstr "main: nie używam żadnego sterownika dźwięku (tak jak rządano)\n"
+
+#, c-format
+msgid "main: probing <%s> audio output plugin\n"
+msgstr "main: próbkowanie wtyczki wyjścia dźwięku <%s>\n"
+
+#, c-format
+msgid "main: skipping <%s> audio output plugin from auto-probe\n"
+msgstr "main: pominięcie wtyczki dźwięku <%s> z auto-próbkowania\n"
+
+#, c-format
+msgid "main: audio driver probing failed => no audio output\n"
+msgstr ""
+"main: próbkowanie sterownika dźwięku zawiodło => brak wyjścia dźwięku\n"
+
+#, c-format
+msgid "main: audio driver <%s> failed\n"
+msgstr "main: sterownik dźwięku <%s> zawiódł\n"
+
+msgid ""
+"*drum roll*, xine lib wants to take your attention to deliver an important "
+"message to you ;-):"
+msgstr ""
+"*dudnienie werbla*, xine lib chce zwrócić Twoją uwagę przesyłając ci ważną "
+"informację ;-)"
+
+msgid ""
+"The host you're trying to connect is unknown.\n"
+"Check the validity of the specified hostname."
+msgstr ""
+"Host do którego próbujesz się podłączyć jest nieznany.\n"
+"Sprawdź poprawność podanego hostname."
+
+msgid "The device name you specified seems invalid."
+msgstr "Nazwa urządzenia, którą podałeś, wydaje się błędna."
+
+msgid ""
+"The network looks unreachable.\n"
+"Check your network setup and/or the server name."
+msgstr ""
+"Sieć wydaje się niedostępna.\n"
+"Sprawdź swoje ustawienia sieci i/lub nazwę serwera."
+
+msgid ""
+"The connection was refused.\n"
+"Check the host name."
+msgstr ""
+"Połączenie zostało odrzucone.\n"
+"Sprawdź nazwę hosta."
+
+msgid "The specified file or MRL could not be found. Please check it twice."
+msgstr "Podany plik lub mrl nie został znaleziony. Proszę sprawdzić ponownie."
+
+msgid ""
+"The source can't be read.\n"
+"Maybe you don't have enough rights for this, or source doesn't contain data "
+"(e.g: not disc in drive)."
+msgstr ""
+"Źródło nie daje się odczytać.\n"
+"Możliwe że nie masz wystarczających do niego uprawnień, lub źródło nie "
+"zawiera danych (np. brak dysku w napędzie)."
+
+msgid "A problem occurred while loading a library or a decoder"
+msgstr "Pojawił się problem przy ładowaniu bibliotek lub dekodera"
+
+msgid "The source seems encrypted, and can't be read."
+msgstr "Źródło wydaje się zaszyfrowane, i nie może być odczytane."
+
+msgid ""
+"\n"
+"Your DVD is probably crypted. According to your country laws, you can or "
+"can't install/use libdvdcss to be able to read this disc, which you bought."
+msgstr ""
+"\n"
+"Twój DVD jest prawdopodobnie szyfrowany. Zgodnie z prawem Twojego kraju, "
+"możesz lub nie zainstalować/używać libdvdcss aby odczytać dysk, który "
+"kupiłeś."
+
+msgid ""
+"The audio device is unavailable. Please verify if another program already "
+"uses it."
+msgstr ""
+"Urządzenie dźwiękowe jest nieosiągalne. Proszę sprawdzić czy inny program "
+"już go nie używa."
+
+msgid "Sorry, not implemented (authentication)"
+msgstr ""
+
+msgid "The following stream has finished recording:"
+msgstr ""
+
+msgid "*sight*, unknown error."
+msgstr ""
+
+msgid "No information available."
+msgstr "Informacja niedostępna."
+
+#, c-format
+msgid "Require xine library version 1.0.0, found %d.%d.%d.\n"
+msgstr "Wymaga biblioteki xine 1.0.0, znaleziono %d.%d.%d.\n"
+
+#, c-format
+msgid "video driver id required for -V option\n"
+msgstr "id serownika wideo wymagane dla opcji -V\n"
+
+#, c-format
+msgid "audio driver id required for -A option\n"
+msgstr "ID serownika dźwięku wymagane dla opcji -A\n"
+
+#, c-format
+msgid "Bad aspect ratio mode '%s', see xine --help\n"
+msgstr "Błędne proporcjie ekranu '%s', Zobacz xine --help\n"
+
+#, c-format
+msgid "Bad port number: %d\n"
+msgstr ""
+
+#, c-format
+msgid "Bad loop mode '%s', see xine --help\n"
+msgstr "Błędny tryb powtarzania '%s', Zobacz xine --help\n"
+
+#, c-format
+msgid "*** NOTE ***\n"
+msgstr "*** NOTATKA ***\n"
+
+#, c-format
+msgid ""
+" Bug Report mode: All output messages will be added in BUG-REPORT.TXT file.\n"
+msgstr ""
+"Tryb raportowania błędów: Wszystkie komunikaty wyjścia zostaną dodane do "
+"pliku BUG-REPORT.TXT.\n"
+
+#, c-format
+msgid "window id required for -W option\n"
+msgstr "id okna wymagane dla opcji -W\n"
+
+#, c-format
+msgid "invalid argument %d => exit\n"
+msgstr "Błędny argument %d => exit\n"
+
+#, c-format
+msgid "You should specify at least one MRL to enqueue!\n"
+msgstr "Powinieneś podać przynajmniej jeden MRL do kolejkowania!\n"
+
+msgid "Automatically reload old playlist"
+msgstr "Automatycznie załaduj starą listę odtwarzania"
+
+msgid ""
+"If it's enabled and if you don't specify any MRL in command line, xine will "
+"automatically load previous playlist."
+msgstr ""
+"Jeśli włączone, i nie podasz żadnego MRL z linii poleceń, xine automatycznie "
+"załaduje poprzednią listę odtwarzania."
+
+msgid "Subtitle autoloading"
+msgstr "Auto-ładowanie napisów"
+
+msgid "Automatically load subtitles if they exist."
+msgstr "Automatycznie ładuje napisy jeśli istnieją."
+
+msgid "Enable deinterlacing by default"
+msgstr "Włącz korektę przeplotu automatycznie"
+
+msgid ""
+"Deinterlace plugin will be enabled on startup. Progressive streams are "
+"automatically detected with no performance penalty."
+msgstr ""
+"Wtyczka koretky przeplotu zostanie włączona przy starcie. Strumienie "
+"progresywne są wykrywane automatycznie bez żadnego wpływu na wydajność."
+
+msgid "Logo MRL"
+msgstr "Położenie logo"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "There is no MRL."
+msgstr "Brak MRL."
+
+msgid "!!Invalid entry!!"
+msgstr "!!błędny wpis!!"
+
+#, c-format
+msgid "Playlist file (%s) is invalid.\n"
+msgstr "Plik listy odtwarzania (%s) jest niepoprawny.\n"
+
+#, c-format
+msgid "Unable to save playlist (%s): %s.\n"
+msgstr "Nie mogę zachować listy odtwarzania (%s): %s.\n"
+
+msgid "Mediamark Editor"
+msgstr "Edytor Mediamark"
+
+msgid "Identifier"
+msgstr "Identyfikator"
+
+msgid "Mrl"
+msgstr "MRL"
+
+msgid "Start at"
+msgstr "Rozpocznij od"
+
+msgid "End at"
+msgstr "Koniec na"
+
+msgid "A/V offset"
+msgstr "Wyrównanie A/V"
+
+msgid "SPU offset"
+msgstr "Wyrównanie SPU"
+
+msgid "Mediamark Identifier"
+msgstr "Identyfikator Mediamark"
+
+msgid "Mediamark Mrl"
+msgstr "MRL Mediamark"
+
+msgid "Subtitle File"
+msgstr "Plik napisów"
+
+msgid "Sub File"
+msgstr "Plik nap."
+
+msgid "Select a subtitle file to use together with the mrl."
+msgstr "Wybierz plik napisów do odtwarzania z MRL."
+
+msgid "Mediamark start time (secs)."
+msgstr "Czas startu Mediamark (sek)."
+
+msgid "Mediamark end time (secs)."
+msgstr "Czas końca Mediamark (sek)."
+
+msgid "Offset of Audio and Video."
+msgstr "Wyrównanie dźwięku i obrazu."
+
+msgid "Subpicture offset."
+msgstr "Wyrównanie Napisów."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Apply the changes and close the window."
+msgstr "Zastosuj zmiany i zamknij okno."
+
+msgid "Apply the changes to the playlist."
+msgstr "Zastosuj zmiany do pliku listy odtwarzania."
+
+msgid "Discard changes and dismiss the window."
+msgstr "Porzuć zmiany i zamknij okno."
+
+msgid "xine MRL Browser"
+msgstr "Przeglądarka MRL xine"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Source:"
+msgstr "Zrodlo:"
+
+msgid "post animation"
+msgstr "Post-animacja"
+
+msgid "unknown"
+msgstr "nieznany"
+
+msgid "Audio: "
+msgstr "Dźwięk: "
+
+msgid "of"
+msgstr "z"
+
+msgid "Position in Stream"
+msgstr "Pozycja w strumieniu"
+
+msgid "Subtitles: "
+msgstr "Napisy: "
+
+msgid "Audio Channel: "
+msgstr "Ścieżka Dźwięku: "
+
+msgid "Play previous chapter or mrl"
+msgstr "Odtwarzanie poprzedniego wpisu z listy"
+
+msgid "Play next chapter or mrl"
+msgstr "Odtwarzanie nastepnego wpisu z listy"
+
+msgid "Play previous entry from playlist"
+msgstr "Odtwarzanie poprzedniego wpisu z listy"
+
+msgid "Play next entry from playlist"
+msgstr "Odtwarzanie nastepnego wpisu z listy"
+
+msgid "Total time: "
+msgstr "Całkowity czas: "
+
+#, c-format
+msgid "Amp: %s"
+msgstr "Wzm: %s"
+
+msgid "Muted"
+msgstr "Wyciszone"
+
+msgid "Unmuted"
+msgstr "Dźwięk włączony"
+
+#, c-format
+msgid "Audio: %s"
+msgstr "Dźwięk: %s"
+
+#, fuzzy
+msgid "More sources..."
+msgstr "Więcej..."
+
+msgid "gui panel visibility"
+msgstr "wyświetlanie panela gui"
+
+msgid "Volume control"
+msgstr "Kontrola głośności"
+
+msgid "Mute toggle"
+msgstr "Wyciszenie"
+
+msgid "xine Panel"
+msgstr "Panel xine"
+
+msgid "panel: couldn't find image for background\n"
+msgstr "panel: nie mogę znaleźć obrazu tła\n"
+
+msgid "panel: couldn't create window\n"
+msgstr ""
+
+msgid "Previous audio channel"
+msgstr "Poprzedni kanał dźwięku"
+
+msgid "Previous SPU channel"
+msgstr "Poprzedni kanał napisów"
+
+msgid "Slow motion"
+msgstr "Zwolnienie"
+
+msgid "Next audio channel"
+msgstr "Następny kanał dźwięku"
+
+msgid "Next SPU channel"
+msgstr "Następny kanał napisów"
+
+msgid "Fast motion"
+msgstr "Przyspieszenie"
+
+msgid "Stop playback"
+msgstr "Zatrzymanie"
+
+msgid "Play selected entry"
+msgstr "Odtwarzanie"
+
+msgid "Eject current medium"
+msgstr "Wyrzut nośnika"
+
+msgid "Setup window"
+msgstr "Okno ustawień"
+
+msgid "Navigator"
+msgstr "Nawigator"
+
+msgid "Fullscreen/Window mode"
+msgstr "Tryb pełnoekranowy/okienkowy"
+
+msgid "Control"
+msgstr "Kontrola wyświetlania"
+
+msgid "Audio control"
+msgstr ""
+
+msgid "Open Location"
+msgstr "Otwieranie Lokalizacji"
+
+msgid "Hide GUI"
+msgstr "Ukrycie GUI"
+
+msgid "Take a snapshot"
+msgstr "Zrzut obrazu"
+
+msgid "Total time: --:--:--"
+msgstr "Całkowity czas: --:--:--"
+
+msgid "Stream playback position slider"
+msgstr "Suwak pozycji odtwarzania strumienia"
+
+msgid "Pause/Resume playback"
+msgstr "Pauza"
+
+msgid "gui tips visibility"
+msgstr "wyświetlanie podpowiedzi gui"
+
+msgid "If disabled, no tooltips are shown."
+msgstr ""
+
+msgid "Tips timeout (ms)"
+msgstr "Czas wyświetlania podpowiedzi (ms)"
+
+msgid "Persistence time of tooltips, in milliseconds."
+msgstr "Czas wyświetlania wizualizacji podpowiedzi, w millisekundach."
+
+msgid "Load"
+msgstr "Ładuj"
+
+msgid "Load a playlist"
+msgstr "Ładowanie listy"
+
+msgid "Save a playlist"
+msgstr "Zapis listy"
+
+msgid "xine Playlist Editor"
+msgstr "Edytor listy odtwarzania xine"
+
+msgid "playlist: couldn't find image for background\n"
+msgstr "playlist: nie mogę znaleźć obrazu tła\n"
+
+msgid "Move up selected MRL"
+msgstr "Przesuń do góry wybrany MRL"
+
+msgid "Move down selected MRL"
+msgstr "Przesuń w dól wybrany MRL"
+
+msgid "Start playback of selected MRL"
+msgstr "Rozpocznij odtwarzanie wybranego MRL"
+
+msgid "Delete selected MRL from playlist"
+msgstr "Skasuj wybrany MRL z listy odtwarzania"
+
+msgid "Delete all entries in playlist"
+msgstr "Skasuj wszystkie wpisy z listy odtwarzania"
+
+msgid "Add one or more entries in playlist"
+msgstr "Dodanie jednego lub wiecej wpisów do listy"
+
+msgid "Load saved playlist"
+msgstr "Ładowanie zapisanej listy"
+
+msgid "Save playlist"
+msgstr "Zapis listy"
+
+msgid "Close playlist window"
+msgstr "Zamykanie okna listy odtwarzania"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Scan for:"
+msgstr "Skanuj:"
+
+msgid "Direct MRL entry"
+msgstr "Bezpośredni wpis MRL"
+
+msgid "Audio visualization plugin"
+msgstr "Wtyczka wizualizacji dźwięku"
+
+msgid "Post audio plugin to used when playing streams without video"
+msgstr ""
+"Wtyczka dźwieku post-przetwarzania do użycia ze strumieniami bez obrazu."
+
+#, c-format
+msgid "Entered value is out of bounds (%d>%d<%d)."
+msgstr "Wpisana wartość wykracza poza granice (%d>%d<%d)."
+
+#, c-format
+msgid "Entered value is out of bounds (%e>%e<%e)."
+msgstr "Wpisana wartość wykracza poza granice (%e>%e<%e)."
+
+msgid "parameter type POST_PARAM_TYPE_STRING not supported yet.\n"
+msgstr "Typ parametru POST_PARAM_TYPE_STRING nie jest jeszcze obsługiwany.\n"
+
+msgid "parameter type POST_PARAM_TYPE_STRINGLIST not supported yet.\n"
+msgstr ""
+"Typ parametru POST_PARAM_TYPE_STRINGLIST nie jest jeszcze obsługiwany.\n"
+
+msgid "No description available"
+msgstr "Brak dostępnego opisu"
+
+msgid "No Filter"
+msgstr "Brak filtra"
+
+msgid "Plugin Help"
+msgstr "Pomoc wtyczki"
+
+msgid "There is no parameter available for this plugin."
+msgstr "Brak dostępnego parametru dla tej wtyczki."
+
+msgid "Video Chain Reaction"
+msgstr ""
+
+msgid "Audio Chain Reaction"
+msgstr ""
+
+msgid "Enable"
+msgstr "Włącz"
+
+msgid "Deinterlace plugin."
+msgstr "Wtyczka usuwania przeplotu."
+
+msgid ""
+"Plugin (with optional parameters) to use when deinterlace is used (plugin "
+"separator is ';')."
+msgstr ""
+"Wtyczka (z opcjonalnymi parametrami) do użycia gdy korekta przeplotu jest "
+"używana (separator wtyczek to ';')."
+
+#, c-format
+msgid "Session %d isn't running.\n"
+msgstr "Sesja %d nie jest uruchomiona.\n"
+
+msgid "Important Notice"
+msgstr "Ważna informacja"
+
+msgid ""
+"You changed some configuration value which require to restart xine to take "
+"effect."
+msgstr ""
+"Zmieniłeś pewne wartości konfiguracji które, aby zadziałać, wymagają "
+"restartu xine."
+
+msgid "No help available"
+msgstr "Pomoc niedostępna"
+
+msgid ""
+"There is no configuration option available in this user experience level."
+msgstr ""
+"Brak opcji do konfigurowania na tym poziomie doświadczenia użytkownika."
+
+msgid "xine Setup"
+msgstr "Ustawienia xine"
+
+msgid "(*)  you need to restart xine for this setting to take effect"
+msgstr "(*) musisz zrestartować xine aby to ustawienie zadziałało"
+
+msgid "Skin theme"
+msgstr ""
+
+#, c-format
+msgid "Failed to load %s/%s. Load fallback skin %s\n"
+msgstr "Nie udało się załadować %s/%s. Przeładuj starą skórę '%s'\n"
+
+#, c-format
+msgid "Failed to load %s/%s. Reload old skin '%s'.\n"
+msgstr "Nie udało się załadować %s/%s. Przeładuj starą skórę '%s'.\n"
+
+#, c-format
+msgid "Failed to load %s, wrong version. Load fallback skin '%s'.\n"
+msgstr "Nie udało się załadować %s, błedna wersja. Powrót do skóry '%s'.\n"
+
+#, c-format
+msgid "No available skin found. Say goodbye.\n"
+msgstr "Nie znalazłem żadnej dostępnej skóry. Powiedz do widzenia\n"
+
+msgid "gui skin theme"
+msgstr "Wybór skóry gui"
+
+msgid "Grapics quality"
+msgstr ""
+
+msgid "Trade speed for quality with some screen modes."
+msgstr ""
+
+#, c-format
+msgid "Ooch, gui.skin config entry isn't registered. Say goodbye.\n"
+msgstr ""
+"Oj!, wpis konfiguracji gui.skin jest niezarejestrowany. Powiedz DoWidzenia.\n"
+
+#, c-format
+msgid "Ooch, skin '%s' not found, use fallback '%s'.\n"
+msgstr "Ojej, skóra '%s' nie znaleziona, powrót do '%s'.\n"
+
+#, c-format
+msgid "Failed to load fallback skin. Check your installed skins. Exiting.\n"
+msgstr ""
+"Nie udało się załadować poprzedniej skóry. Sprawdź zainstalowane skóry. "
+"Koniec\n"
+
+#, c-format
+msgid "Failed to load %s/%s. Exiting.\n"
+msgstr "Nie udało się załadować %s/%s. Koniec.\n"
+
+#, c-format
+msgid "Failed to load %s skin, wrong version. Load fallback skin '%s'.\n"
+msgstr ""
+"Nie udało się załadować skóry %s, Błędna wersja. Powrót do skóry '%s'.\n"
+
+#, c-format
+msgid "Unable to retrieve skin list from %s: %s"
+msgstr "Nie mogę odnaleźć listy skór z %s: %s"
+
+#, c-format
+msgid "Unable to download '%s': %s"
+msgstr "Nie mogę pobrać '%s': %s"
+
+#, c-format
+msgid "Unable to create '%s' directory: %s."
+msgstr "Nie mogę stworzyć katalogu '%s': %s."
+
+#, c-format
+msgid "Unable to create '%s'."
+msgstr "Nie mogę stworzyć '%s'."
+
+#, c-format
+msgid "Skin %s correctly installed"
+msgstr "Skóra %s zainstalowana poprawnie"
+
+msgid "Be patient..."
+msgstr "Bądź cierpliwy..."
+
+#, c-format
+msgid "Retrieving skin list from %s"
+msgstr "Pobieranie listy skór z %s"
+
+msgid "Choose a skin to download..."
+msgstr "Wybierz skórę do pobrania..."
+
+msgid "Error: "
+msgstr "Błąd: "
+
+msgid "PNG Parsing failed\n"
+msgstr "PNG Parsing zawiodło\n"
+
+msgid "xine_grab_video_frame.grab () failed\n"
+msgstr ""
+
+msgid "xine_new_grab_video_frame () failed\n"
+msgstr ""
+
+msgid "Wrong image size: "
+msgstr "Błędny rozmiar obrazu: "
+
+msgid ". Snapshot aborted."
+msgstr "Snapshot przerwany."
+
+msgid "File open failed"
+msgstr "Nie udane otwarcie pliku"
+
+msgid "png_create_write_struct() failed\n"
+msgstr "png_create_write_struct() zawiódł\n"
+
+msgid "png_create_info_struct() failed\n"
+msgstr "png_create_info_struct() zawiódł\n"
+
+msgid "File written: "
+msgstr "Plik zapisany: "
+
+msgid "xine_get_current_frame() failed\n"
+msgstr "xine_get_current_frame() zawiodło\n"
+
+msgid "prvt_image_alloc failed\n"
+msgstr "prvt_image_alloc zawiodło\n"
+
+msgid "Framegrabber failed\n"
+msgstr "Framegrabber zawiódł\n"
+
+msgid "Not supported for this video out driver\n"
+msgstr "Nie obługiwane dla tego sterownika wyjścia obrazu\n"
+
+msgid "Error: yuy2_fudge failed\n"
+msgstr "Błąd: yuy2_fudge zawiodło\n"
+
+msgid "rgb_alloc() failed\n"
+msgstr "rgb_alloc() zawiodło\n"
+
+msgid "xine Splash"
+msgstr "obrazek tytułowy xine"
+
+msgid "General"
+msgstr "Ogólne"
+
+msgid "Misc"
+msgstr "Różne"
+
+msgid "Title: "
+msgstr "Tytuł: "
+
+msgid "Comment: "
+msgstr "Komentarz: "
+
+msgid "Artist: "
+msgstr "Artysta: "
+
+msgid "Genre: "
+msgstr "Rodzaj: "
+
+msgid "Year: "
+msgstr "Rok: "
+
+msgid "Album: "
+msgstr "Album: "
+
+msgid "Input Plugin: "
+msgstr "Wtyczka wejścia: "
+
+msgid "System Layer: "
+msgstr "Warstwa systemu: "
+
+msgid "Bitrate: "
+msgstr "Szybkość transmisji:"
+
+msgid "Frame Duration: "
+msgstr "czas trwania ramki: "
+
+msgid "Is Seekable: "
+msgstr "Jest przeszukiwalne: "
+
+msgid "Has Chapters: "
+msgstr "Ma rozdziały: "
+
+msgid "Ignore Spu: "
+msgstr "Ignorowane napisy: "
+
+msgid "Has Still: "
+msgstr "Wciąż ma: "
+
+msgid "Has: "
+msgstr "Ma: "
+
+msgid "Handled: "
+msgstr "Wspierany: "
+
+msgid "Ignore: "
+msgstr "Ignorowane: "
+
+msgid "Codec: "
+msgstr "Kodek: "
+
+msgid "FourCC: "
+msgstr "Formatu obrazu: "
+
+msgid "Channel(s): "
+msgstr "Kanał(y): "
+
+msgid "Resolution: "
+msgstr "Rozdzielczość:"
+
+msgid "Ratio: "
+msgstr "Proporcje: "
+
+msgid "Stream(s): "
+msgstr "Strumień(nie): "
+
+msgid "Bits: "
+msgstr "Bity: "
+
+msgid "Samplerate: "
+msgstr "Częstotliwość próbkowania: "
+
+msgid "Stream Information"
+msgstr "Informacje o strumieniu"
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Update"
+msgstr "Uaktualnienie"
+
+msgid "nvtv TV output system"
+msgstr "System wyjścia nvtv TV"
+
+msgid "Select which TV output system supported by your TV."
+msgstr "Wybierz który system wyjśćia TV jest obsługiwany przez twój telewizor."
+
+msgid "Enable XRandr extension"
+msgstr "Włącz rozszerzenie XRandr"
+
+msgid ""
+"Enable the use of xrandr to autofit the screen to match the TV-resolution"
+msgstr ""
+"Włącz używanie xrandr do wypełnienia obrazu aby zapewnić rozdzielczość TV."
+
+msgid "Command to turn off TV out"
+msgstr "Komenda do wyłączenia wyjścia TV"
+
+msgid "atitvout command line used to turn on TV output."
+msgstr "Linia poleceń atitvout używana do włączenia wyjścia TV."
+
+msgid "Command to turn on TV out"
+msgstr "Komenda do wyłączenia wyjścia TV"
+
+msgid "TV Analog Video Parameters"
+msgstr "TV Analog parametry obrazu"
+
+msgid "Input: "
+msgstr "Wejście: "
+
+msgid "Broadcast System: "
+msgstr "System nadawania: "
+
+msgid "Channel: "
+msgstr "Kanał: "
+
+msgid "Standard"
+msgstr "Standard"
+
+msgid "Frame Rate: "
+msgstr "Częstotliwość ramki: "
+
+msgid "Analog Standard: "
+msgstr "Standard Analogowy: "
+
+msgid "Frame Size"
+msgstr "Rozmiar ramki"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+#, c-format
+msgid "videowin: output driver cannot select a working visual\n"
+msgstr "videowin: sterownik wyjścia nie może wybrać działającego ekranu\n"
+
+#, c-format
+msgid "videowin: output driver overrides selected visual to visual id 0x%lx\n"
+msgstr ""
+"videowin: sterownik wyjścia omija wybrany ekran i przechodzi do ekranu o id "
+"0x%lx\n"
+
+msgid ""
+"Screens to use in order to do a very fullscreen in xinerama mode. (example 0 "
+"2 3)"
+msgstr ""
+"Ekrany mające być użyte przy odgrywaniu pełnoekranowym w trybie xinerama. "
+"(np. 0 2 3)"
+
+msgid ""
+"Example, if you want the display to expand on screen 0, 2 and 3, enter 0 2 3"
+msgstr ""
+"Przykład: jeśli chcesz rozszerzyć wyświetlanie na ekrany 0, 2 i 3, wpisz 0 2 "
+"3"
+
+msgid "x coordinate for xinerama fullscreen (-8192 = autodetect)"
+msgstr ""
+"współrzędna x dla trybu pełnoekranowego w xineramie (-8192 = autodetekcja)"
+
+msgid "y coordinate for xinerama fullscreen (-8192 = autodetect)"
+msgstr ""
+"współrzędna y dla trybu pełnoekranowego w xineramie (-8192 = autodetekcja)"
+
+msgid "width for xinerama fullscreen (-8192 = autodetect)"
+msgstr "długość dla trybu pełnoekranowego w xineramie (-8192 = autodetekcja)"
+
+msgid "height for xinerama fullscreen (-8192 = autodetect)"
+msgstr "wysokość dla trybu pełnoekranowego w xineramie (-8192 = autodetekcja)"
+
+msgid "Name of video display"
+msgstr ""
+
+msgid ""
+"Use this setting to configure to which display xine will show videos. When "
+"left blank, the main display will be used. Setting this option to something "
+"like ':0.1' or ':1' makes possible to display video and control on different "
+"screens (very useful for TV presentations)."
+msgstr ""
+
+#, c-format
+msgid "Cannot open display '%s' for video. Falling back to primary display.\n"
+msgstr ""
+
+#, c-format
+msgid "Cannot open any X11 display for video.\n"
+msgstr ""
+
+#, c-format
+msgid "Bad geometry '%s'\n"
+msgstr "Błędna geometria '%s'\n"
+
+msgid "xine Video Window"
+msgstr "Okno obrazu xine"
+
+msgid "xine Video Fullscreen Window"
+msgstr "Tryb pełnoekranowy okna obrazu xine"
+
+msgid "xine Video Borderless Window"
+msgstr "Nie obramowane okno wyjścia obrazu xine"
+
+msgid "New stream sizes resize output window"
+msgstr "Rozmiar nowego strumienia zmienia rozmiar okna wyjścia obrazu"
+
+msgid "Double size for small streams (require stream_resize_window)"
+msgstr "Podwójny rozmiar dla małych strumieni (wymaga stream_resize_window)"
+
+msgid "use XVidModeExtension when switching to fullscreen"
+msgstr "używaj XVidModeExtension podczas przełączania do trybu pełnoekranowego"
+
+msgid "log info"
+msgstr "info o logach"
+
+#, c-format
+msgid "There is no log entry for logging section '%s'.\n"
+msgstr "Brak w logach wpisu o sekcji '%s'.\n"
+
+msgid "xine Log Viewer"
+msgstr "Podgląd logów xine"
+
+msgid "Refresh"
+msgstr "Odświeżanie"
+
+#~ msgid "Open"
+#~ msgstr "Otwieranie"
+
+#~ msgid "Stream"
+#~ msgstr "Strumień"
+
+#~ msgid "Video/Postprocess"
+#~ msgstr "Obraz/Post-przetwarzanie"
+
+#~ msgid "Audio/Volume"
+#~ msgstr "Dźwięk/Natężenie dźwięku"
+
+#~ msgid "Settings"
+#~ msgstr "Ustawienia"
+
+#~ msgid "All files"
+#~ msgstr "Wszystkie pliki"
+
+#, fuzzy
+#~ msgid "All media files"
+#~ msgstr "Wszystkie znane napisy"
+
+#~ msgid "All subtitles"
+#~ msgstr "Wszystkie napisy"
+
+#~ msgid "All playlists"
+#~ msgstr "Wszystkie listy"
+
+#~ msgid "All extensions"
+#~ msgstr "Wszystkie rozszerzenia"
+
+#~ msgid "Do you really want to delete the file '%s%s%s' ?"
+#~ msgstr "Czy naprawdę chcesz skasować plik: %s%s%s"
+
+#~ msgid "XF86VidMode Extension (%d.%d) detected, trying to use it.\n"
+#~ msgstr "Zanleziono rozszerzenie XF86VidMode (%d.%d), próba użycia.\n"
+
+#~ msgid "XF86VidMode Extension: %d modelines found.\n"
+#~ msgstr "Rozszerzenie XF86VidMode: znaleziono modelines %d.\n"
+
+#~ msgid "XF86VidModeModeLine %dx%d isn't valid: discarded.\n"
+#~ msgstr "XF86VidModeModeLine %dx%d nie jest poprawny: porzucony.\n"
+
+#~ msgid ""
+#~ "XF86VidMode Extension: could not get list of available modelines. "
+#~ "Failed.\n"
+#~ msgstr ""
+#~ "Rozszerzenie XF86VidMode: Zawiodła próba znalezienia listy dostępnych "
+#~ "rozdzielczości.\n"
+
+#~ msgid "XF86VidMode Extension: initialization failed, not using it.\n"
+#~ msgstr ""
+#~ "Rozszerzenie XF86VidMode: inicjalizacja zawiodła, nie będzie używany.\n"
+
+#~ msgid "XF86VidMode Extension: modeline switching failed.\n"
+#~ msgstr "XF86VidMode Extension: zawiodło przełączanie modeline.\n"
+
+#~ msgid "Error"
+#~ msgstr "Błąd"
+
+#~ msgid "You can only delete alias entries."
+#~ msgstr "Można usuwać tylko aliasy wpisów"
+
+#~ msgid "XAllocWMHints() failed\n"
+#~ msgstr "XAllocWMHints() zawiodło\n"
+
+#~ msgid "Event Receiver Window:  Press keyboard keys to bind..."
+#~ msgstr "Okno odbiornika wydarzeń:  Naciśnij kawisz..."
+
+#~ msgid "XSendEvent(display, 0x%x ...) failed.\n"
+#~ msgstr "XSendEvent(display, 0x%x ...) zawiódł.\n"
+
+#~ msgid ""
+#~ "gui_main: selected visual %#lx does not exist, trying default visual\n"
+#~ msgstr ""
+#~ "gui_main: selected visual %#lx does not exist, trying default visual\n"
+
+#~ msgid "gui_main: couldn't find true color visual.\n"
+#~ msgstr "gui_main: nie mogę znaleźć ekranu w trybie true-color.\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "XInitThreads failed - looks like you don't have a thread-safe xlib.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "XInitThreads zawiódł - wygląda na to że nie masz thread-safe xlib.\n"
+
+#~ msgid "Warning! Synchronized X activated - this is very slow...\n"
+#~ msgstr ""
+#~ "Uwaga! Synchronizowany protokół X aktywowany - to jest powolna metoda...\n"
+
+#~ msgid "Unable to initialize Imlib\n"
+#~ msgstr "Nie mogę zainicjować Imlib\n"
+
+#~ msgid "Accept?"
+#~ msgstr "Zaakceptować?"
+
+#~ msgid "Bad visual '%s'\n"
+#~ msgstr "Błędna wizualizacja '%s'\n"
+
+#~ msgid "Bad geometry '%s', see xine --help\n"
+#~ msgstr "Błędna geometria '%s', Zobacz xine --help\n"
+
+#~ msgid "Ooch, skin not found, use fallback '%s'.\n"
+#~ msgstr "Ojej, skóra nie znaleziona, powrót do '%s'.\n"
+
+#~ msgid "New Filter"
+#~ msgstr "Nowy filtr"
+
+#~ msgid "Event receiver window"
+#~ msgstr "Okno odbiornika wydarzeń"
+
+#~ msgid "No Informations available."
+#~ msgstr "Brak dostępnych informacji."
+
+#~ msgid "Ok"
+#~ msgstr "OK"
+
+#~ msgid "Use wm layer property to place window on top."
+#~ msgstr "Użyj własności warstwy wm aby umieścić okno na wierzchu"
+
+#~ msgid "Screensaver wakeup"
+#~ msgstr "Budzenie wygaszacza ekranu"

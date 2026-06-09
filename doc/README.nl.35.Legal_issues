@@ -1,0 +1,34 @@
+xine is vrije software. "free software" is een beetje gerelateerd aan
+"open-source". Echter, de betekenis van "free software" gaat verder
+dan alleen dat: het gaat over de vrijheid (freedom) van de gebruikers van software.
+Als u genoeg tijd heeft, lees dan wat de free software foundation zegt
+over de onderwerpen vrijheid (freedom) en software:
+=> http://www.gnu.org/philosophy/free-sw.html
+
+Er is een zeer speciaal gevaar wat betreft vrijheid als het gaat over DVD's: de
+filmindustrie spant zich heel erg in om het afspelen van DVD's te beperken tot
+apparaten die onder controle staan. De meeste DVD's die op 
+dit moment worden verkocht zijn met geheime codes versleutelt - 
+en in sommige landen (met name de VS, maar de meeste EU-landen zullen waarschijnlijk volgen),
+is het verboden om ze te ontsleutelen - zelfs voor eigen gebruik.
+Hopelijk zullen de meeste mensen het er mee eens zijn dat dit een dubieuze manier is
+om met klanten om te gaan. Het xine project team veroordeelt deze inspanningen van
+de filmindustrie - om de mindere verkoop op een dergelijke manier proberen te voorkomen
+toont veel minachting naar al hun eerlijke klanten.
+Aan de andere kant, is het xine project team tegen het breken van bestaande wetten.
+Niemand weet precies of het ergens in de wereld daadwerkelijk illegaal is om
+software voor het bekijken van versleutelde DVD's te schrijven, te bezitten en te gebruiken.
+Maar omdat dit een vaag onderwerp is (dat potentieel erg gevaarlijk lijkt),
+heeft xine geen specifieke code voor het ontsleutelen van DVD's. Het lijkt echter,
+dat andere partijen wel aan dergelijke extensies werken. Misschien
+dat op sommige plaatsen legaal is om deze te gebruiken. Hoe dan ook - u zal niet
+in staat zijn om versleutelde DVD's af te spelen met xine out-of-the-box.
+
+Merk op dat dit geen bug is of een 'ontbrekende functionaliteit', maar een echt legaal
+probleem. Het zou geweldig zijn als dit probleem wordt opgelost (b.v. door het overtuigen
+van America en/of de filmindustrie ze echt vervelend zijn en onnodig 
+onredelijk naar klanten maar ook naar gebruikers en ontwikkelaars van vrije software),
+maar het toevoegen van code aan xine voor het ontcijferen van DVD's
+zal dit probleem niet oplossen.We nodigen daarom alle gebruikers van xine uit
+om beslissingen van hun overheid wat betreft het criminaliseren van het afspelen van DVD's en het redelijk gebruik in het algemeen
+aan te vechten met alle middelen die uw rechtssysteem heeft.

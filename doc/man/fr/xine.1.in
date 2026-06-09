@@ -1,0 +1,696 @@
+.\" -*-Nroff-*-
+.\""
+.TH XINE 1 2002-01-05 "Le projet xine"
+.SH NOM
+xine \- Lecteur audio/vidéo libre.
+.SH SYNOPSIS
+.B xine
+.I "[options] [MRL] ..."
+.SH DESCRIPTION
+Cette page de manuel documente brièvement le lecteur audio/vidéo \fBxine\fP.
+.PP
+\fBxine\fP est capable de jouer les flux MPEG (audio et vidéo), les flux mpeg élémentaire (ex: fichiers .mp3 ou .mpv), 
+les flux mpeg transport, les fichiers ogg, avi, asf, quicktime, les (S)VCD et DVD, et bien plus...
+.SH OPTIONS
+Ce programme utilise la syntaxe GNU pour la ligne de commande, avec les 
+longues options commençant par deux tirets ('\-').
+Une liste de ces options est donnée plus bas.
+Pour une description complète, lisez les fichiers \fIREADME\fP et \fIFAQ\fP présents
+dans le répertoire \fI@XINE_DOCDIR@\fP ou sur la page du projet.
+.TP
+.B \-h, \-\-help
+Affiche la liste des options ainsi que la liste des pilotes 
+(plugins) disponibles.
+.TP
+.B \-\-verbose\ [=level]
+Défini le niveau de verbiage.
+.TP
+.B \-c,\ \-\-config\ <fichier>
+Utilise \fBfichier\fP en tand que fichier de configuration.
+.TP
+.B \-a,\ \-\-audio\-channel\ <num>
+Sélectionne le canal audio spécifié. \fBnum\fP est le numéro du canal, la valeur
+par defaut est \fB0\fP.
+.br
+xine 0.5 et plus tente de collecter tous les canaux audio (ac3, mpeg 
+audio, avi audio, ...) du flux et les classe en "canaux virtuels" 
+en partant du canal \fB0\fP.
+.TP
+.B \-V,\ \-\-video\-driver\ <drv>
+Sélectionne le pilote vidéo. Utilisez \fIxine \-\-help\fP pour avoir la
+liste des pilotes disponible sur votre système. Cette sélection est
+automatiquement enregistrée dans votre \fB~/.xine/config\fP, donc vous n'avez à
+spécifier ce paramêtre qu'une seule fois.
+.TP
+.B \-A,\ \-\-audio\-driver\ <drv>
+Sélectionne le pilote audio. Utilisez \fIxine \-\-help\fP pour avoir la
+liste des pilotes disponible sur votre système. Cette sélection est
+automatiquement enregistrée dans votre \fB~/.xine/config\fP, donc vous n'avez à
+spécifier ce paramêtre qu'une seule fois.
+.TP
+.B \-u,\ \-\-spu\-channel\ <num>
+Sélectionne le canal de sous-titre. \fBnum\fP est le numéro
+du canal de sous-titre. par défaut il n'y a pas de sous-titre (\fB\-1\fP)
+.TP
+.B \-p,\ \-\-auto\-play=[f][F][h][w][q][d][v]
+Démarre la lecture immédiatement apres l'exécution. Peut être suivi par:
+.br
+\'\fBf\fP\' en mode plein écran,
+.br
+\'\fBf\fP\' en mode vraiment plein écran (avec xinerama),
+.br
+\'\fBh\fP\' cache l'interface utilisateur (panneau principal, etc...),
+.br
+\'\fBw\fP\' cache la fenêtre de sortie,
+.br
+\'\fBq\fP\' quitte apres la fin de la lecture,
+.br
+Il est possible d'obtenir automatiquement les listes de lecture à partir 
+d'un DVD \'\fBd\fP\', ou d'un VCD \'\fBv\fP\'.
+Il y a désormais un option générique, \fI\-\-auto\-scan\fP, pour çà (voir plus bas).
+.TP
+.B \-s,\ \-\-auto\-scan\ <plugin>
+Recherche automatique de la liste de lecture à partir d'un plugin donné. Beaucoup
+de plugins autorisent une liste de lecture générique, afin de \fBtout\fP lire. Ceci
+fonctionne parfaitement pour les DVDs ou VCDs, par exemple. Specifier cette option
+reviens à presser le bouton concerné dans le paneau pricipal.
+
+Cette option est particulièrement utile en combinaison avec la lecture automatique.
+Vous pouvez executer \fIxine\~\-\-auto\-play\~\-\-auto\-scan\~dvd\fP dans le 
+but de lire un DVD entier, sans avoir a appuyer sur un ou plusieurs boutons. Ceci
+fonctionne aussi avec des plugins non fournis avec xine, donnez seulement le nom
+du bouton que le plugin affiche dans le paneau principal de xine!.
+.TP
+.B \-f,\ \-\-fullscreen
+Passe en mode plein écran au lancement (comme en pressant \'\fBf\fP\').
+.TP
+.B \-F,\ \-\-xineramafull
+Passe en mode plein écran sur plusieurs ecran au lancement (comme en pressant \'\fBF\fP\').
+Les ecrans à utiliser sont définis dans le fichier de configuration.
+.TP
+.B \-g,\ \-\-hide\-gui
+Cache toutes les fenêtre graphique (excepté la fenêtre vidéo) au démarrage.
+Ceci reviens à presser \'\fBG\fP\' dans xine.
+.TP
+.B \-H,\ \-\-hide\-video
+Cache la fenêtre de sortie.
+.TP
+.B \-L,\ \-\-no\-lirc
+Arrête le support de LIRC. Cette option est \fIseulement\~disponible\fP si xine 
+a été compilé avec le support LIRC.
+.TP
+.B \-\-visual\ <visual\-class\-or\-id>
+Tente d'utiliser le visuel du serveur X11 pour les fenêtres de xine. Le
+paramêtre \fB<visual\-class\-or\-id>\fP est soit le nom d'une classe
+de visuel X11 (\fBStaticGray\fP, \fBGrayScale\fP, \fBStaticColor\fP, \fBPseudoColor\fP, 
+\fBTrueColor\fP ou \fBDirectColor\fP), soit la valeur \fBhexadecimale\fP du
+visuel X11.
+
+Quand xine est utilisé avec un nom de classe de visuel, xine tente de trouver
+ce visuel avec un profondeur de \fB15\fP or \fB16\fP, \fB24\fP, \fB32\fP ou
+\fB8\fP (dans cet ordre). La classe de visuel par defaut utilisé par xine en
+l'absence de l'option \fI\-\-visual\fP est \fBTrueColor\fP.
+
+Si aucun visuel utilisable n'est trouvé, xine utilisera de visuel par
+defaut de la fenêtre root du serveur X11.
+.TP
+.B \-\-install
+Quand un visuel X11 avec changement de couleurs est utilisé (colormaps), 
+un colormap privé est installé pour xine. Avec un colormap privé, xine
+peux allouer plus de couleurs, donc la sortie vidéo sera meilleure.
+.TP
+.B \-\-keymap\ [=option]
+Affiche l'assignement des touches. Option peux être:
+.br
+\'\fBdefault\fP\' affiche la table d'assignements par defaut,
+.br
+\'\fBlirc\fP\' affiche le brouillon d'un fichier de configuration .lircrc,
+.br
+\'\fBremapped\fP\' table d'assignement de l'utilisateur,
+.br
+\'\ffile:<fichier>\fP\' utilise \fBfichier\fP comme table d'assignement.
+.br
+Si aucune option n'est spécifié, \'\fBdefault\fP\' sera sélectionné.
+.TP
+.B \-n,\ \-\-network
+Mise en fonction du serveur de contrôle distant.
+Pour utiliser le serveur de contrôle distant, un fichier de 
+mot de passe est requis.
+Si xine ne le trouve pas, le serveur sera arrêté.
+La syntaxe du fichier de mot de passe suit le schéma (famillier)
+<\fBidentification\fP>:<\fBpassword\fP>. Depuis que la cryptographie
+est sujette à des problèmes de légalitée dans certains pays, le mot
+de passe n'est pas crypté, et est aussi transmis sous une forme non
+crypté. Donc, faites attention avec les connection distantes.
+Deux régles (optionnelles) sont disponible (une seule a la fois)
+.nf
+\fBALL:ALLOW\fP ou \fBALL:DENY\fP
+.fi
+Dans le premier cas, tout les clients sont autorisés à executer toutes les 
+commandes disponibles sans aucune restriction. Dans le second cas, personne
+n'est autorisé à executer de commande, exeption faites des utilisateurs
+authentifiés (en utilisant la commande 'identify').
+
+Si un champ de mot de passe commence avec un asterisque \'\fB*\fP\',
+l'utilisateur est bloqué. Si un champ de mot de passe est vide, l'entrée
+complète sera ignorée. Voici un exemple d'un petit fichier \fI~/.xine/passwd\fP: 
+.nf
+
+ALL:DENY
+daniel:mypasswd
+foo:*
+
+.fi
+Ceci autorisera uniquement 'daniel' à executer des commandes, aprés
+avoir été correctement authentifié.
+
+Le port par defaut du serveur est \fB6789\fP, ce nombre est totalement arbitraire. Vous
+pouvez connecter le serveur en utilisant un simple \fItelnet\fP:
+.nf
+\fBtelnet\~localhost\~6789\fP
+.fi
+Pour changer le port par defaut, vous pouvez (en tand que root) editer votre \fI/etc/services\fP,
+et ajouter une entrée comme ceci:
+.nf
+
+xinectl    7890/tcp        # xine control
+
+.fi
+Ceci changera le port par defaut de 6789 à 7890, et créera un service "humain" 
+appelé \fIxinectl\fP.
+
+Ce serveur offre de lui même l'aide et la syntaxe des commandes:
+.br
+.BR help [commande]
+.br
+Sans \fIcommande\fP spécifié, toutes les commandes disponibles seront affichées.
+Si une commande est spécifié, un court texte à propos de la fonctionnalité de
+la commande sera affiché.
+.br
+.BR syntaxe <commande>
+.br
+Affiche la syntaxe de la \fIcommande\fP.
+.TP
+.B \-R,\ \-\-root
+Utilise la fenêtre root comme fenêtre de sortie.
+.TP
+.B \-G,\ \-\-geometry\ <WxH[+X+Y]>
+Vous pouvez spécifié la taille et la position de la fenêtre de sortie en utilisant
+la géométrie de style X (\fIvoir X(7)\fP). Les décalages \fBX\fP et \fBY\fP sont optionnels.
+.TP
+.B \-B,\ \-\-borderless
+Retire les bordures de la fenêtre de sortie, en mode fenêtré.
+.TP
+.TP
+.B \-N,\ \-\-animation\ <mrl>
+Spécifie une ou plusieurs mrls à jouer pour les flux sans vidéo.
+.TP
+.B \-P, \-\-playlist\ <fichier>
+Utilise le fichier spécifié comme liste de lecture. Les formats reconnues sont:
+asx, toxine, m3u, pls, sfv et les fichiers texte.
+.TP
+.B \-l,\ \-\-loop\ [=mode]
+Defini le mode de bouclage de la liste de lecture. Si aucun mode n'est precisé, le 
+mode \fBloop\fP est utilisé. Les modes possibles sont:
+.br
+\fBloop\fP: lecture du debut à la fin de la liste de lecture.
+.br
+\fBrepeat\fP: répète l'entrée courante dans la liste de lecture.
+.br
+\fBshuffle\fP: sélection aléatoire d'une entrée, non encore jouée, dans la liste de lecture.
+.br
+\fBshuffle\+\fP: identique à shuffle, mais rejoue indéfiniement la liste de lecture.
+.TP
+.B \-\-skin\-server\-url\ <url>
+Defini l'url du serveur d'apparences.
+.TP
+.B \-\-enqueue\ <mrl>\ ...
+Ajoute une ou plusieurs \fBmrls\fP à la liste de lecture de la session existante (session 0). 
+.br
+Si vous désirez spécifier une autre session, utilisez l'option \fB\-S session=\fP\fIx\fP.
+.TP
+.B \-S,\ \-\-session\ <option1,option2,...>
+.br
+Gestion de session. Toutes les options peuvent être utilisées plus d'une fois, 
+excepté \fBsession\fP.
+.br
+Les options sont:
+.br
+\fBsession=\fP\fIn\fP specifie le numéro de session \<\fIn\fP\>,
+.br
+\fBmrl=\fP\fIm\fP     ajoute la mrl \<\fIm\fP\> à la liste de lecture,
+.br
+\fBaudio=\fP\fIc\fP   sélectionne le canal audio (\<\fIc\fP\>: \fBnext\fP ou \fBprev\fP),
+.br
+\fBspu=\fP\fIc\fP     sélectionne le canal de sous-titre (\<\fIc\fP\>: \fBnext\fP ou \fBprev\fP),
+.br
+\fBvolume=\fP\fIv\fP  règle le volume audio (\<\fIv\fP\>: 0 à 100),
+.br
+\fBamp=\fP\fIv\fP     règle le niveau d'amplification de l'instance (\<\fIv\fP\>: 0 à 200),
+.br
+\fBloop=\fP\fIm\fP    défini le mode de bouclage (\<\fIm\fP\>: \fBnone\fP \fBloop\fP \fBrepeat\fP \fBshuffle\fP ou \fBshuffle+\fP),
+.br
+\fBget_speed\fP       récupère le status de vitesse courante. Les valeurs retournées sont:
+    - 1: erreur
+    - 2: stop
+    - 3: play
+    - 4: pause
+    - 5: slow4
+    - 6: slow2
+    - 7: fast2
+    - 8: fast4
+.br
+\fBget_time[=p|pos]\fP retourne la position courante en secondes, ou en position dans le flux (0..65535).
+.br
+(\fBplaylist\fP|\fBpl\fP)\fB=\fP\fIp\fP
+.br
+  \<\fIp\fP\> peut être:
+.br
+    \fBclear\fP:     efface la liste de lecture,
+    \fBfirst\fP:     joue la première entrée dans la liste de lecture,
+    \fBprev\fP:      joue l'entrée précédente de la liste de lecture,
+    \fBnext\fP:      joue l'entrée suivante de la liste de lecture,
+    \fBlast\fP:      joue la dernière entrée dans la liste de lecture,
+    \fBload:\fP\fIs\fP:    charge le fichier de liste de lecture <\fIs\fP>.
+    \fBstop\fP:      arrête la lecture à la fin de la lecture courante,
+    \fBcont\fP:      continu la lecture à la fin de la lecture courante.
+.br
+Il y a aussi d'autres options qui s'expliquent d'elles même.
+    \fBplay\fP, \fBslow2\fP, \fBslow4\fP, \fBpause\fP, \fBfast2\fP, \fBfast4\fP, \fBstop\fP, \fBquit\fP, \fBfullscreen\fP, \fBeject\fP.
+.TP
+.B \-Z
+Ne démarre pas automatiquement la lecture. N'affecte que le démarrage automatique de la lecture quand le mode smart est utilisé.
+.TP
+.B \-D,\ \-\-deinterlace\ [post]
+Désentrelacement de la vidéo. Vous pouvez spécifier le(s) plugin(s) à utiliser pour le désentrelacement de la sortie vidéo. Voir la syntaxe de \fI\-\-post\fP.
+.TP
+.B \-r,\ \-\-aspect\-ratio\ <mode>
+Défini le ratio d'aspect le la sortie vidéo. Les modes sont:
+\fBauto\fP, \fBsquare\fP, \fB4:3\fP, \fBanamorphic\fP, \fBdvb\fP. 
+.TP
+.BI \-\-broadcast\-port\ <port>
+Defini le port du diffuseur de xine (coté maître), l'esclave est démarré par 'xine slave://address:port'
+.TP
+.BI \-\-no\-logo
+N'affiche pas le logo.
+.TP
+.BI \-E,\ \-\-no\-reload
+Ne recharge pas l'ancienne liste de lecture. La liste de lecture est sauvée quand vous quittez xine, puis elle est rechargée est lue à la prochaine execution de xine. Cette fonctionnalité peut être dévalidée via la fenêtre de réglage.
+.TP
+.BI \-\-post\ <plugin>[:parameter=value][,...]
+Charge un ou plusieurs plugin(s) de post-traitement. Les paramètres sont séparés par des virgules. Cette option peut être utilisée plus d'une fois afin de chainer deux ou plusieurs plugins de post-traitement vidéo. Vous pouvez specifier deux (et plus) plugins, séparés par un point-virgule ';'.
+.TP
+.BI \-\-disable\-post
+Ne mets pas en fonction le(s) plugin(s). De cette manière, vous pouvre specifier un ou plusieurs plugins à utiliser, à l'aide de l'option de ligne de commande \-\-post, mais en ne validant pas leurs effets.
+.TP
+.BI \-\-no\-splash
+N'affiche las l'écran splash.
+.TP
+.B \-\-stdctl
+Met en fonction le contrôle de xine via le STDIN.
+.TP
+.BI \-T,\ \-\-tvout\ <controleur>
+Met en fonction le support de la Sortie TV. \<\fIbackend\fP\> peut être: nvtv, ati.
+.TP
+.BI \-\-list\-plugins\ [=type]
+Affiche la liste des plugins disponibles. L'optionel \<\fItype\fP\> peut être:
+audio_out, video_out, demux, input, sub, post, audio_decoder, video_decoder
+.TP
+.BI \-\-bug\-report\ [=mrl]
+Met en fonction le mode de rapport de bogue. Il positionne le mode verbeux, collecte tout les messages et les écris dans un fichier nommé BUG\-REPORT.TXT. Si \<\fImrl\fP\> est spécifié, xine jouera cette mrl puis quittera (comme le fais \-pq).
+.LP
+Si vous ne spécifiez aucune MRL, vous pourrez sélectionner un fichier
+par glisser-lacher.
+Glisser des fichiers depuis \fBGNOME\~Midnight\~Commander\fP (gmc), \fBNautilus\fP 
+ou \fBKonqueror\fP est connu pour fonctionner.
+.bt
+.SH MRL (media resource locator)
+.br
+Les MRLs sont similaires aux URLs de votre navigateur internet. Elles
+définissent le média à utiliser comme source de lecture.
+Les MRLs valides peuvent être des noms de fichiers ou un de ceux qui suit:
+.br
+.BI file: <chemin>
+.br
+.BI fifo: <chemin>
+.br
+.B stdin:/
+.br
+.BI dvd:/ <titre> . <part>
+.br
+.BI vcd://[<image-CD>|<nom-periphérique>][@[lettre]<nombre>]
+.br
+.BI tcp:// <hôte> : <port>
+.br
+.BI rtp:// <hôte> : <port>
+.br
+.BI udp:// <hôte> : <port> <?iface=interface>
+.br
+.BI mms:// <hôte>...
+.br
+.BI http:// <hôte>...
+.LP
+Plusieurs MRLs peuvent être spécifiées pour lire un nombre consécutif de flux. Des plugins supplémentaires permettent l'accés à de nouveaux types de MRL. La liste de MRLs ci-dessus est disponible avec la version "originale" de la bibliothèque xine.
+.br
+.SS Syntaxe des MRL VCD
+	FILLME
+.SH SOUS-TITRE
+.B utilisation des sous-titres externes (toute mrl)
+.LP
+Les fichiers de sous-titre peuvent êre ajoutés a une MRL:
+.TP
+.BI <mrl>::<fichier-sous-titre>
+Ceci est spécifique a xine-ui pour définir le fichier de sous-titre à utiliser. Le nom
+de fichier sera extrait par le programme, ce qui permet de le changer, le sauver dans
+un liste de lecture, etc...
+.TP
+.BI <mrl>#subtitle:<fichier-sous-titre>
+Ceci est spécifique a xine-lib pour définir le fichier de sous-titre à utiliser. Le 
+programme ne portera aucune attention au fichier de sous-titre utilisé.
+.br
+.SH OPTIONS DE FLUX
+.br
+Aprés un délimiteur \fB#\fP vous pouvez ajouter plusieurs paramètres pour le flux:
+.TP
+.B novideo
+la vidéo sera ignorée
+.TP
+.B noaudio
+l\'audio sera ignoré
+.TP
+.B nospu
+le sous-titre sera ignoré
+.TP
+.BI demux: <nom\ de\ demultiplexeur>
+spécifie le démultiplexeur à utiliser
+.TP
+.BI volume: <niveau>
+spécifie le volume sonore
+.TP
+.BI compression: <niveau>
+définie le niveau de compression dynamique
+.TP
+.IB <section\ de\ configuration> : <valeur\ de\ configuration>
+assigne une nouvelle valeur a n\'importe quelle section de configuration
+.TP
+.B changer une option de configuration 'à la volée':
+.br
+Vous pouvez changer une option de configuration à n'importe quel moment, en utilisant la mrl spéciale cfg:/.
+Sa syntaxe est:
+.br
+	cfg:/<section\ de\ configuration> : <valeur\ de\ configuration>
+.br
+Contrairement à l'option de configuration du flux, vous pouvez changer quelque chose \fIavant\fP de jouer le flux.
+.SH TOUCHES DE CONTRÔLE
+Beaucoup de fonctions peuvent êtres contrôlées en pressant certaines touches. '\fBM\-\fP' est la touche Meta ('Alt' sur les claviers de PC), '\fBC\-\fP' est la touche Control 'Ctrl', les autres touches spéciales sont délimitées par les caractères '\fB<\fP' et '\fB>\fP', par exemple: la touche FIN est affiché \fB<END>\fP.
+La liste des raccourçis par default est :
+.IP "\fB\<Return\>\fP"
+Lance la lecture.
+.IP "\fB\<space\>\fP"
+Bascule de la pause.
+.IP "\fBS\fP"
+Arrête la lecture.
+.IP "\fBt\fP"
+Prends un photo.
+.IP "\fBe\fP"
+Ejecte le medium courant.
+.IP "\fB\<Next\>\fP"
+Sélectionne et joue la mrl suivante dans la liste de lecture.
+.IP "\fB\<Prior\>\fP"
+Sélectionne et joue la mrl précédante dans la liste de lecture.
+.IP "\fBl\fP"
+Sélecteur de mode de bouclage.
+.IP "\fBC\fP\-\fBs\fP"
+Parcours la liste de lecture pour collecter les informations de flux.
+.IP "\fBC\fP\-\fBa\fP"
+Ajoute un mediamark depuis la lecture courante.
+.IP "\fBC\fP\-\fBe\fP"
+Edite le mediamark sélectionné.
+.IP "\fB\<Left\>\fP"
+Déplace la position courante de \-60 secondes dans le flux en cours de lecture.
+.IP "\fB\<Right\>\fP"
+Déplace la position courante de +60 secondes dans le flux en cours de lecture.
+.IP "\fBM\fP\-\fB\<Left\>\fP"
+Déplace la position courante de \-30 secondes dans le flux en cours de lecture.
+.IP "\fBM\fP\-\fB\<Right\>\fP"
+Déplace la position courante de +30 secondes dans le flux en cours de lecture.
+.IP "\fBC\fP\-\fB\<Left\>\fP"
+Déplace la position courante de \-15 secondes dans le flux en cours de lecture.
+.IP "\fBC\fP\-\fB\<Right\>\fP"
+Déplace la position courante de +15 secondes dans le flux en cours de lecture.
+.IP "\fBM3\fP\-\fB\<Left\>\fP"
+Déplace la position courante de \-7 secondes dans le flux en cours de lecture.
+IP "\fBM3\fP\-\fB\<Right\>\fP"
+Déplace la position courante de +7 secondes dans le flux en cours de lecture.
+.IP "\fBC\fP\-\fB0\fP"
+Déplace la position courante au debut du flux en cours de lecture.
+.IP "\fBC\fP\-\fB1\fP"
+Déplace la position courante à 10% du flux en cours de lecture.
+.IP "\fBC\fP\-\fB2\fP"
+Déplace la position courante à 20% du flux en cours de lecture.
+.IP "\fBC\fP\-\fB3\fP"
+Déplace la position courante à 30% du flux en cours de lecture.
+.IP "\fBC\fP\-\fB4\fP"
+Déplace la position courante à 40% du flux en cours de lecture.
+.IP "\fBC\fP\-\fB5\fP"
+Déplace la position courante à 50% du flux en cours de lecture.
+.IP "\fBC\fP\-\fB6\fP"
+Déplace la position courante à 60% du flux en cours de lecture.
+.IP "\fBC\fP\-\fB7\fP"
+Déplace la position courante à 70% du flux en cours de lecture.
+.IP "\fBC\fP\-\fB8\fP"
+Déplace la position courante à 80% du flux en cours de lecture.
+.IP "\fBC\fP\-\fB9\fP"
+Déplace la position courante à 90% du flux en cours de lecture.
+.IP "\fB\<Up\>\fP"
+Augmente la vitesse de lecture.
+.IP "\fB\<Down\>\fP"
+Diminue la vitesse de lecture.
+.IP "\fBM\fP\-\fB\<Down\>\fP"
+Reviens à la vitesse de lecture par defaut.
+.IP "\fBV\fP"
+Augmente le volume sonore.
+.IP "\fBv\fP"
+Diminue le volume sonore.
+.IP "\fBC\fP\-\fBV\fP"
+Augmente le niveau d'amplification.
+.IP "\fBC\fP\-\fBv\fP"
+Diminue le niveau d'amplification.
+.IP "\fBC\fP\-\fBA\fP"
+Reviens au niveau d'amplification par defaut.
+.IP "\fBC\fP\-\fBm\fP"
+Bascule de la sourdine.
+.IP "\fB\<plus\>\fP"
+Sélectionne le canal audio suivant.
+.IP "\fB\<minus\>\fP"
+Sélectionne le canal audio précédant.
+.IP "\fB\<period\>\fP"
+Sélectionne le canal de sous-titre suivant.
+.IP "\fB\<comma\>\fP"
+Sélectionne le canal de sous-titre précédant.
+.IP "\fBi\fP"
+Bascule du mode de désentrelacement.
+.IP "\fBa\fP"
+Sélecteur des ratio d'aspect.
+.IP "\fB\<less\>\fP"
+Reduit la taille de la fenêtre de sortie par un facteur de 1.2
+.IP "\fB\<greater\>\fP"
+Agrandit la taille de la fenêtre de sortie par un facteur de 1.2
+.IP "\fBM\fP\-\fB1\fP"
+Dimensionne la fenêtre a 50% de la taille du flux.
+.IP "\fBM\fP\-\fB2\fP"
+Dimensionne la fenêtre a 100% de la taille du flux.
+.IP "\fBM\fP\-\fB3\fP"
+Dimensionne la fenêtre a 200% de la taille du flux.
+.IP "\fBz\fP"
+Zoom avant.
+.IP "\fBZ\fP"
+Zoom arrière.
+.IP "\fBC\fP\-\fBz\fP"
+Zoom avant horizontal.
+.IP "\fBC\fP\-\fBZ\fP"
+Zoom arrière horizontal.
+.IP "\fBM\fP\-\fBz\fP"
+Zoom avant vertical.
+.IP "\fBM\fP\-\fBZ\fP"
+Zoom arrière vertical.
+.IP "\fBC\fP\-\fBM\fP\-\fBz\fP"
+Remise a zéro du zoom.
+.IP "\fBs\fP"
+Redimensionne la fenêtre de sortie à la taille du flux.
+.IP "\fBf\fP"
+Bascule du mode fenêtré/plein écran.
+.IP "\fBF\fP"
+Bascule du mode plein écran Xinerama.
+.IP "\fBb\fP"
+Bascule du l'affichage des bordures de la fenêtre de sortie.
+.IP "\fB\<Escape\>\fP"
+Va au Menu du media
+.IP "\fB\<F1\>\fP"
+Va au Menu Titre.
+.IP "\fB\<F2\>\fP"
+Va au Menu Principal
+.IP "\fB\<F3\>\fP"
+Va au Menu Sous-Titre.
+.IP "\fB\<F4\>\fP"
+Va au Menu Audio.
+.IP "\fB\<F5\>\fP"
+Va au Menu Angle.
+.IP "\fB\<F6\>\fP"
+Va au Menu Chapitre.
+.IP "\fB\<Keypad Up\>\fP"
+Navigation: Haut.
+.IP "\fB\<Keypad Down\>\fP"
+Navigation: Bas.
+.IP "\fB\<Keypad Left\>\fP"
+Navigation: Gauche.
+.IP "\fB\<Keypad Right\>\fP"
+Navigation: Droit.
+.IP "\fB\<Keypad Enter\>\fP"
+Navigation: Sélection
+.IP "\fB\<Keypad Next\>\fP"
+Va au chapitre suivant.
+.IP "\fB\<Keypad Prior\>\fP"
+Va au chapitre précédant.
+.IP "\fB\<Keypad Home\>\fP"
+Sélectionne l'angle suivant.
+.IP "\fB\<Keypad End\>\fP"
+Sélectionne l'angle précédant.
+.IP "\fBM\fP\-\fBh\fP"
+Bascule de visualisation de la fenêtre d'aide.
+.IP "\fBM\fP\-\fBP\fP"
+Bascule de visualisation de la fenêtre de post-traitement.
+.IP "\fBC\fP\-\fBM\fP\-\fBP\fP"
+Bascule du fonctionnement du post-traitement.
+.IP "\fBh\fP"
+Bascule de visualisation de la fenêtre de sortie.
+.IP "\fBg\fP"
+Bascule de visualisation de l'interface utilisateur.
+.IP "\fBM\fP\-\fBc\fP"
+Bascule de visualisation de la fenêtre de contrôle.
+.IP "\fBM\fP\-\fBm\fP"
+Bascule de visualisation du brouteur de mrl
+.IP "\fBM\fP\-\fBp\fP"
+Bascule de visualisation de l'éditeur de liste de lecture.
+.IP "\fBM\fP\-\fBs\fP"
+Bascule de visualisation de la fenêtre de configuration.
+.IP "\fBM\fP\-\fBe\fP"
+Bascule de visualisation de la fenêtre d'envoi d'évenements.
+.IP "\fBM\fP\-\fBt\fP"
+Bascule de visualisation de la fenêtre de contrôle de TV analogique.
+.IP "\fBM\fP\-\fBl\fP"
+Bascule de visualisation de la fenêtre de traçage.
+.IP "\fBM\fP\-\fBi\fP"
+Bascule de visualisation de la fenêtre d'information de flux.
+.IP "\fBC\fP\-\fBi\fP"
+Affichage OSD des informations du flux.
+.IP "\fBM\fP\-\fBk\fP"
+Ouvre la fenêtre de l'éditeur de raccourçis.
+.IP "\fBC\fP\-\fBo\fP"
+Ouvre le sélecteur de fichier.
+.IP "\fBC\fP\-\fBS\fP"
+Ouvre la fenêtre de sélection de fichier de sous-titre.
+.IP "\fBC\fP\-\fBd\fP"
+Ouvre la fenêtre du recupérateur d'apparence.
+.IP "\fBC\fP\-\fBt\fP"
+Bascule d'affichage MRL/Identifiant.
+.IP "\fB\<Insert\>\fP"
+Bascule de capture du pointeur de souris.
+.IP "\fB0\fP"
+Entre le chiffre 0.
+.IP "\fB1\fP"
+Entre le chiffre 1.
+.IP "\fB2\fP"
+Entre le chiffre 2.
+.IP "\fB3\fP"
+Entre le chiffre 3.
+.IP "\fB4\fP"
+Entre le chiffre 4.
+.IP "\fB5\fP"
+Entre le chiffre 5.
+.IP "\fB6\fP"
+Entre le chiffre 6.
+.IP "\fB7\fP"
+Entre le chiffre 7.
+.IP "\fB8\fP"
+Entre le chiffre 8.
+.IP "\fB9\fP"
+Entre le chiffre 9.
+.IP "\fBM3\fP\-\fB\<plus\>\fP"
+Ajoute 10 au prochain chiffre saisie.
+.IP "\fB\<slash\>\fP"
+Définition en pourcentage de la position courante dans le flux.
+.IP "\fBM\fP\-\fB\<Up\>\fP"
+Déplace en avant la position courante dans le flux par un argument numérique.
+.IP "\fBM3\fP\-\fB\<Up\>\fP"
+Déplace en arrière la position courante dans le flux par un argument numérique.
+.IP "\fBm\fP"
+Change la synchronisation audio/video (retarde la vidéo).
+.IP "\fBn\fP"
+Change la synchronisation audio/video (retarde l'audio).
+.IP "\fB\<Home\>\fP"
+Remise à zéro du décalage audio/video.
+.IP "\fBM\fP"
+Change la synchronisation du sous-titre (retarde la video)?
+.IP "\fBN\fP"
+Change la synchronisation du sous-titre (retarde le sous-titre).
+.IP "\fBC\fP\-\fBM\fP\-\fBo\fP"
+Sélecteur de modes de TV (pour DXR3).
+.IP "\fBd\fP"
+Bascule de mode de veille de moniteur DPMS.
+.IP "\fBC\fP\-\fBl\fP"
+Arrête la lecture à la fin de la lecture courante.
+.IP "\fBq\fP"
+Quitte le programme.
+.br
+.SH Ajustement de la synchronization audio/video
+Il existe des flux ayant de mauvaises informations de temporisation, de ce 
+fait la synchronisation échoue. Il est possible de corriger ceci en utilisant
+les touches directionnelle:
+.IP "\fBn\fP"
+Pressez cette touche si la vidéo est en retard par rapport à l'audio.
+.IP "\fBm\fB"
+Pressez cette touche si la vidéo est en avance par rapport à l'audio.
+.IP "\fB\<début\>\fP"
+Pressez cette touche pour remettre à 0.
+.br
+.SH Ajustement de la synchronization des sous-titres
+Il est possible de modifier la synchronisation des sous-titres en utilisant les touches suivantes:
+.br
+\fBM\fP et \fBN\fP
+.br
+.SH FICHIERS
+Tout les fichiers de configurations sont désormais dans ~/.xine:
+.TP \w'~/.xine/passwdXX'u
+~/.xine/config :
+fichier principal de configuration
+.TP
+~/.xine/keymap :
+fichier d'assignement des touches de xine-ui
+.TP
+~/.xine/passwd :
+fichier de mots de passes de xine-ui
+.TP
+~/xine/xinerc :
+vous pouvez ajouter des arguments de ligne de commande habituel dans ce 
+fichier (un argument par ligne), comme ci\-dessous:
+.nf
+\-\-geometry 720x576+0+0
+\-\-network
+\-s DVD
+\-p
+.fi
+.SH "VOIR AUSSI"
+\fBxine-remote\fP(1).
+.br
+La documentation pour le plugin VCD est disponible séparement.
+.br
+Le programme est complètement documenté sur la page du projet de xine:
+.UR http://www.xine-project.org/
+.IR "http://www.xine-project.org/"
+.UE
+.SH AUTEURS
+Cette page de manuel a été écrite par Siggi Langauf <siggi@users.sourceforge.net>, 
+de nombreux ajouts de Guenter Bartsch <guenter@users.sourceforge.net> et
+Daniel Caujolle-Bert <f1rmb@users.sourceforge.net>, pour le projet xine.
+Traduction par Daniel Caujolle-Bert <f1rmb@users.sourceforge.net>.

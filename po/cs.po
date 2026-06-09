@@ -1,0 +1,3700 @@
+# Czech translate, xine-ui.po.
+# Copyright (C) 2002-2010 Free Software Foundation, Inc.
+# Frantisek Dvorak <valtri@civ.zcu.cz>, 2002-2010.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xine-ui-0.99.7\n"
+"Report-Msgid-Bugs-To: xine-devel@lists.sourceforge.net\n"
+"POT-Creation-Date: 2023-01-07 21:29+0200\n"
+"PO-Revision-Date: 2010-10-14 23:58+0200\n"
+"Last-Translator: František Dvořák <valtri@civ.zcu.cz>\n"
+"Language-Team: Czech <cs@li.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Audio Volume"
+msgstr "Hlasitost zvuku"
+
+msgid "Playlist: no loop."
+msgstr "Playlist: neopakovat"
+
+msgid "Playlist: loop."
+msgstr "Playlist: opakovat"
+
+msgid "Playlist: entry repeat."
+msgstr "Playlist: opakovat položku"
+
+msgid "Playlist: shuffle."
+msgstr "Playlist: náhodné pořadí"
+
+msgid "Playlist: shuffle forever."
+msgstr "Playlist: náhodné pořadí bez přestání"
+
+#. TRANSLATORS: the next snippets define a menu tree.
+#. * Wherever you got something like "foo", "foo/bar" and "foo/bar/buff",
+#. * make sure to translate all "foo"s the same way,
+#. * and all "bar"s aother same way.
+#. * Also, just leave "SEP" as is.
+#. * Different translations for the same word sometimes are good style.
+#. * However, here they will create unintended extra branches.
+msgid "Show controls"
+msgstr "Zobrazit ovládání"
+
+msgid "Show video window"
+msgstr "Zobrazit okno videa"
+
+msgid "Fullscreen"
+msgstr "Celá obrazovka"
+
+msgid "Window frame"
+msgstr ""
+
+msgid "Open/File..."
+msgstr "Otevřít/Soubor..."
+
+msgid "Open/Playlist..."
+msgstr "Otevřít/Playlist..."
+
+msgid "Open/Location..."
+msgstr "Otevřít/Umístění..."
+
+msgid "Playback/Play"
+msgstr "Přehrávání/Přehrát"
+
+msgid "Playback/Stop"
+msgstr "Přehrávání/Zastavit"
+
+msgid "Playback/Pause"
+msgstr "Přehrávání/Pauza"
+
+msgid "Playback/SEP"
+msgstr "Přehrávání/SEP"
+
+msgid "Playback/Next MRL"
+msgstr "Přehrávání/Další MRL"
+
+msgid "Playback/Previous MRL"
+msgstr "Přehrávání/Předchozí MRL"
+
+msgid "Playback/Increase Speed"
+msgstr "Přehrávání/Zvýšit rychlost"
+
+msgid "Playback/Decrease Speed"
+msgstr "Přehrávání/Snížit rychlost"
+
+msgid "Playlist/Get from"
+msgstr "Playlist/Získat z"
+
+msgid "Playlist/Load..."
+msgstr "Playlist/Načíst..."
+
+msgid "Playlist/Editor..."
+msgstr "Playlist/Editor..."
+
+msgid "Playlist/SEP"
+msgstr "Playlist/SEP"
+
+msgid "Playlist/Loop modes"
+msgstr "Playlist/Režim opakování"
+
+msgid "Playlist/Loop modes/Disabled"
+msgstr "Playlist/Režim opakování/Zakázat"
+
+msgid "Playlist/Loop modes/Loop"
+msgstr "Playlist/Režim opakování/Opakovat"
+
+msgid "Playlist/Loop modes/Repeat Selection"
+msgstr "Playlist/Režim opakování/Opakovat výběr"
+
+msgid "Playlist/Loop modes/Shuffle"
+msgstr "Playlist/Režim opakování/Náhodně"
+
+msgid "Playlist/Loop modes/Non-stop Shuffle"
+msgstr "Playlist/Režim opakování/Náhodně bez přestání"
+
+msgid "Playlist/Continue Playback"
+msgstr "Playlist/Pokračovat v přehrávání"
+
+msgid "Menus/Navigation..."
+msgstr "Volby/Navigace..."
+
+msgid "Menus/SEP"
+msgstr "Volby/SEP"
+
+msgid "Stream/Information..."
+msgstr "Sekvence/Informace..."
+
+msgid "Stream/Information (OSD)"
+msgstr "Sekvence/Informace (OSD)"
+
+msgid "Video/Deinterlace"
+msgstr "Video/Korekce prokládání"
+
+msgid "Video/SEP"
+msgstr "Video/SEP"
+
+msgid "Video/Aspect ratio"
+msgstr "Video/Poměr stran"
+
+msgid "Video/Aspect ratio/Automatic"
+msgstr "Video/Poměr stran/Automaticky"
+
+msgid "Video/Aspect ratio/Square"
+msgstr "Video/Poměr stran/Čtvercový"
+
+msgid "Video/Aspect ratio/4:3"
+msgstr "Video/Poměr stran/4:3"
+
+msgid "Video/Aspect ratio/Anamorphic"
+msgstr "Video/Poměr stran/Anamorphic"
+
+msgid "Video/Aspect ratio/DVB"
+msgstr "Video/Poměr stran/DVB"
+
+msgid "Video/200%"
+msgstr "Video/200%"
+
+msgid "Video/100%"
+msgstr "Video/100%"
+
+msgid "Video/50%"
+msgstr "Video/50%"
+
+msgid "Video/mirrored"
+msgstr ""
+
+msgid "Video/upside down"
+msgstr ""
+
+msgid "Video/Postprocess/Chain Reaction..."
+msgstr "Video/Dodatečné zpracování/Zřetězený účinek..."
+
+msgid "Video/Postprocess/Enable Postprocessing"
+msgstr "Video/Dodatečné zpracování/Povolit"
+
+msgid "Audio/Volume/Mute"
+msgstr "Zvuk/Hlasitost/Ztlumit"
+
+msgid "Audio/Volume/Increase 10%"
+msgstr "Zvuk/Hlasitost/Zesílit o 10%"
+
+msgid "Audio/Volume/Decrease 10%"
+msgstr "Zvuk/Hlasitost/Ztlumit o 10%"
+
+msgid "Audio/Channel"
+msgstr "Zvuk/Kanál"
+
+msgid "Audio/Visualization"
+msgstr "Zvuk/Vizualizace"
+
+msgid "Audio/SEP"
+msgstr "Zvuk/SEP"
+
+msgid "Audio/Postprocess"
+msgstr "Zvuk/Dodatečné zpracování"
+
+msgid "Audio/Postprocess/Chain Reaction..."
+msgstr "Zvuk/Dodatečné zpracování/Zřetězený účinek..."
+
+msgid "Audio/Postprocess/Enable Postprocessing"
+msgstr "Zvuk/Dodatečné zpracování/Povolit"
+
+msgid "Subtitle/Channel"
+msgstr "Titulky/Kanál"
+
+msgid "Settings/Setup..."
+msgstr "Nastavení/Nastavit..."
+
+msgid "Settings/Skin Downloader..."
+msgstr "Nastavení/Stahovač skinů..."
+
+msgid "Settings/Keymap Editor..."
+msgstr "Nastavení/Editor klávesových zkratek..."
+
+msgid "Settings/Video..."
+msgstr "Nastavení/Video..."
+
+msgid "Settings/Audio..."
+msgstr "Nastavení/Audio..."
+
+msgid "Settings/TV Analog..."
+msgstr "Nastavení/Analogová TV..."
+
+msgid "Help..."
+msgstr "Nápověda..."
+
+msgid "Logs..."
+msgstr "Zprávy..."
+
+msgid "Quit"
+msgstr "Konec"
+
+#, c-format
+msgid "xine %s"
+msgstr "xine %s"
+
+msgid "Open/Subtitle..."
+msgstr "Otevřít/Titulky..."
+
+msgid "Playlist/Save..."
+msgstr "Playlist/Uložit..."
+
+msgid "Audio/Visualization/None"
+msgstr "Zvuk/Vizualizace/Žádná"
+
+msgid "Audio/Channel/Off"
+msgstr "Zvuk/Kanál/Vypnout"
+
+msgid "Audio/Channel/Auto"
+msgstr "Zvuk/Kanál/Automaticky"
+
+msgid "Subtitle/Channel/Off"
+msgstr "Titulky/Kanál/Vypnout"
+
+msgid "Subtitle/Channel/Auto"
+msgstr "Titulky/Kanál/Automaticky"
+
+msgid "Menu 1"
+msgstr "Volba 1"
+
+msgid "Menu 2"
+msgstr "Volba 2"
+
+msgid "Menu 3"
+msgstr "Volba 3"
+
+msgid "Menu 4"
+msgstr "Volba 4"
+
+msgid "Menu 5"
+msgstr "Volba 5"
+
+msgid "Menu 6"
+msgstr "Volba 6"
+
+msgid "Menu 7"
+msgstr "Volba 7"
+
+msgid "Menu toggle"
+msgstr "Přepnutí menu"
+
+msgid "Title"
+msgstr "Název"
+
+msgid "Root"
+msgstr "Počátek"
+
+msgid "Subpicture"
+msgstr "Titulek"
+
+msgid "Audio"
+msgstr "Zvuk"
+
+msgid "Angle"
+msgstr "Úhel"
+
+msgid "Part"
+msgstr "Část"
+
+msgid "Top Menu"
+msgstr ""
+
+msgid "Popup Menu"
+msgstr ""
+
+msgid "Menus"
+msgstr "Volby"
+
+msgid "Playback"
+msgstr "Přehrávání"
+
+msgid "Add Mediamark"
+msgstr "Přidat záložku"
+
+msgid "Off"
+msgstr "Vypnout"
+
+msgid "Auto"
+msgstr "Automaticky"
+
+msgid "Subtitle"
+msgstr "Titulky"
+
+msgid "Scan"
+msgstr "Prozkoumat"
+
+msgid "Add"
+msgstr "Přidat"
+
+msgid "Play"
+msgstr "Přehrát"
+
+msgid "Edit"
+msgstr "Editovat"
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Delete All"
+msgstr "Smazat vše"
+
+msgid "Move Up"
+msgstr "Posunout nahoru"
+
+msgid "Move Down"
+msgstr "Posunout dolů"
+
+msgid "Playlist"
+msgstr "Playlist"
+
+msgid "Reset video settings"
+msgstr "Vynulovat nastavení videa"
+
+#. TRANSLATORS: last of menu tree snippets.
+msgid "Video Control"
+msgstr "Ovládání videa"
+
+#, c-format
+msgid ""
+"You tried to change the configuration with a cfg: MRL.\n"
+"This is not allowed unless you enable the 'misc.implicit_config' setting "
+"after reading and understanding its help text."
+msgstr ""
+"Pokusili jste změnit konfiguraci pomocí konfiguračního MRL cfg://.\n"
+"Toto není dovoleno, pokud nepovolíte nastavení 'misc.implicit_config'."
+"Předtím si přečtěte nápovědu u této volby."
+
+#, c-format
+msgid ""
+"For security reason, you're not allowed to change the configuration entry "
+"named '%s'."
+msgstr "Z bezpečnostních důvodů nemáte dovoleno měnit konfigurační volbu '%s'."
+
+#, c-format
+msgid "%s: option `%s' is ambiguous\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `--%s' doesn't allow an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `%c%s' doesn't allow an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `%s' requires an argument\n"
+msgstr ""
+
+#, c-format
+msgid "%s: unrecognized option `--%s'\n"
+msgstr ""
+
+#, c-format
+msgid "%s: unrecognized option `%c%s'\n"
+msgstr ""
+
+#, c-format
+msgid "%s: illegal option -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: invalid option -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option requires an argument -- %c\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `-W %s' is ambiguous\n"
+msgstr ""
+
+#, c-format
+msgid "%s: option `-W %s' doesn't allow an argument\n"
+msgstr ""
+
+# window title
+msgid "xine audio control Window"
+msgstr ""
+
+msgid "Audio amplification"
+msgstr "Úroveň zesílení"
+
+msgid "Neutral sound"
+msgstr ""
+
+msgid "Dismiss"
+msgstr "Zpět"
+
+msgid "Close control window"
+msgstr "Zavře řídící okno"
+
+#, c-format
+msgid ""
+"The stream '%s' isn't supported by xine:\n"
+"\n"
+msgstr ""
+"Sekvence '%s' není ve xine podporována:\n"
+"\n"
+
+#, c-format
+msgid ""
+"The stream '%s' uses an unsupported codec:\n"
+"\n"
+msgstr ""
+"Sekvence '%s' používá nepodporovaný kodek:\n"
+"\n"
+
+#, c-format
+msgid "Video Codec: %s (%s)\n"
+msgstr "Kodek videa: %s (%s)\n"
+
+msgid "Unavailable"
+msgstr "Není k dispozici"
+
+#, c-format
+msgid "Audio Codec: %s (%s)\n"
+msgstr "Kodek zvuku: %s (%s)\n"
+
+# window title
+msgid "Start Playback ?"
+msgstr "Začít přehrávání ?"
+
+msgid ""
+"\n"
+"Start playback anyway ?\n"
+msgstr ""
+"\n"
+"Přesto spustit přehrávání ?\n"
+
+msgid "No MRL (input stream) specified"
+msgstr "Nebylo specifikováno žádné MRL (vstupní data)"
+
+#, c-format
+msgid "Aspect ratio: %s"
+msgstr "Poměr stran: %s"
+
+#, c-format
+msgid "Deinterlace: %s"
+msgstr "Korekce prokládání: %s"
+
+msgid "enabled"
+msgstr "povoleno"
+
+msgid "disabled"
+msgstr "zakázáno"
+
+#, c-format
+msgid "%s(): can't create new thread (%s)\n"
+msgstr "%s(): nelze vytvořit nové vlákno (%s)\n"
+
+#, c-format
+msgid "Video post plugins: %s."
+msgstr "Koncové moduly videa: %s."
+
+msgid "Amplification Level"
+msgstr "Úroveň zesílení"
+
+#, c-format
+msgid "Audio post plugins: %s."
+msgstr "Koncové moduly zvuku: %s."
+
+#, c-format
+msgid "TV Mode: %d"
+msgstr "Režim TV: %d"
+
+msgid "Select"
+msgstr "Vybrat"
+
+msgid "Select all"
+msgstr "Vybrat vše"
+
+msgid "Stream(s) Loading"
+msgstr "Načtení sekvencí"
+
+# window title
+msgid "Pick a subtitle file"
+msgstr "Výběr souboru s titulky"
+
+msgid "Hue"
+msgstr "Ods"
+
+msgid "Saturation"
+msgstr "Sytost"
+
+msgid "Brightness"
+msgstr "Světlost"
+
+msgid "Contrast"
+msgstr "Kontrastu."
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "Sharpness"
+msgstr "Ostrost"
+
+msgid "Noise"
+msgstr "Sum"
+
+msgid "Control HUE value"
+msgstr "Nastavení odstínu"
+
+msgid "Control SATURATION value"
+msgstr "Nastavení sytosti"
+
+msgid "Control BRIGHTNESS value"
+msgstr "Nastavení jasu"
+
+msgid "Control CONTRAST value"
+msgstr "Nastavení kontrastu"
+
+msgid "Control GAMMA value"
+msgstr "Nastavení GAMA"
+
+msgid "Control SHARPNESS value"
+msgstr "Nastavení ostrosti"
+
+msgid "Control NOISE REDUCTION value"
+msgstr "Nastavení redukce šumu"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Hue"
+msgstr "Ods"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Sat"
+msgstr "Syt"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Brt"
+msgstr "Jas"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Ctr"
+msgstr "Kon"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Gam"
+msgstr "Gam"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Sha"
+msgstr "Ost"
+
+#. TRANSLATORS: only ASCII characters (skin).
+msgctxt "skin"
+msgid "Noi"
+msgstr "Sum"
+
+msgid "hue value"
+msgstr "Odstín"
+
+msgid "saturation value"
+msgstr "Sytost"
+
+msgid "brightness value"
+msgstr "Světlost"
+
+msgid "contrast value"
+msgstr "Kontrast"
+
+msgid "gamma value"
+msgstr ""
+
+msgid "sharpness value"
+msgstr ""
+
+msgid "noise reduction value"
+msgstr "Redukce šumu"
+
+msgid "Hue value."
+msgstr "Hodnota odstínu."
+
+msgid "Saturation value."
+msgstr "Hodnota sytosti."
+
+msgid "Brightness value."
+msgstr "Hodnota světlosti."
+
+msgid "Contrast value."
+msgstr "Hodnota kontrastu."
+
+msgid "Gamma value."
+msgstr "Hodnota gamma."
+
+msgid "Sharpness value."
+msgstr ""
+
+msgid "Noise reduction value."
+msgstr "Redukce šumu"
+
+msgid "control: couldn't find image for background\n"
+msgstr "control: nelze nalézt obrázek na pozadí\n"
+
+# window title
+msgid "xine Control Window"
+msgstr "Řídící okno xine"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Choose a Skin"
+msgstr "Vyber skinu"
+
+#, c-format
+msgid "%s(): couldn't find image for background\n"
+msgstr "%s(): nelze nalézt obrázek na pozadí\n"
+
+msgid "Download in progress"
+msgstr "Probíhá stahování"
+
+#. TRANSLATORS: only ASCII characters (skin)
+#, c-format
+msgctxt "skin"
+msgid "Download progress: %d%%."
+msgstr "Prubeh stahovani: %d%%."
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "More..."
+msgstr "Více ..."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"There is no input plugin available to handle '%s'.\n"
+"Maybe MRL syntax is wrong or file/stream source doesn't exist."
+msgstr ""
+"- chyba z enginu xine -\n"
+"\n"
+"Pro práci s '%s' není dostupný žádný vstupní modul.\n"
+"Možná je špatná syntaxe MRL nebo neexistuje soubor nebo data."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"There is no demuxer plugin available to handle '%s'.\n"
+"Usually this means that the file format was not recognized."
+msgstr ""
+"- chyba z enginu xine -\n"
+"\n"
+"Pro práci s '%s' není dostupný žádný demultiplexní modul.\n"
+"Toto obvykle znamená, že nebyl rozpoznán formát souboru."
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Demuxer failed. Maybe '%s' is a broken file?\n"
+msgstr ""
+"- chyba z enginu xine -\n"
+"\n"
+"Demultiplexor selhal. Možná je '%s' poškozený soubor?\n"
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Malformed mrl. Mrl '%s' seems malformed/invalid.\n"
+msgstr ""
+"- chyba z enginu xine -\n"
+"\n"
+"Neplatné MRL. Zdá se, že MRL '%s' nemá správný formát.\n"
+
+#, c-format
+msgid ""
+"- xine engine error -\n"
+"\n"
+"Input plugin failed to open mrl '%s'\n"
+msgstr ""
+"- chyba z enginu xine -\n"
+"\n"
+"Vstupnímu modulu se nepodařilo se otevřít MRL '%s'\n"
+
+msgid ""
+"- xine engine error -\n"
+"\n"
+"!! Unhandled error !!\n"
+msgstr ""
+"- chyba z enginu xine -\n"
+"\n"
+"!! Neznámá chyba !!\n"
+
+msgid "Opening mozilla web browser, this might take a while..."
+msgstr "Otevírá se webový prohlížeč mozilla, může to chvíli trvat..."
+
+msgid ""
+"The amount of dropped frame is too high, your system might be slow, not "
+"properly optimized or just too loaded.\n"
+"\n"
+"http://www.xine-project.org/faq#SPEEDUP"
+msgstr ""
+"Množství zahozených snímků je příliš vysoké. Váš systém by mohl být pomalý, "
+"nedostatečně optimalizovaný nebo jen příliš zatížený.\n"
+"\n"
+"http://www.xine-project.org/faq#SPEEDUP"
+
+msgid "Warn user when too much frames are dropped."
+msgstr "Varovat uživatele, pokud je zahozeno příliš mnoho snímků."
+
+msgid "Learn More..."
+msgstr "Dozvědět se více ..."
+
+msgid "Disable this warning."
+msgstr "Zakázat toto varování."
+
+msgid "Zoom: 1:1"
+msgstr "Zvětšení: 1:1"
+
+#, c-format
+msgid "Zoom: 200%%"
+msgstr "Zvětšení: 200%%"
+
+#, c-format
+msgid "Zoom: 50%%"
+msgstr "Zvětšení: 50%%"
+
+#, c-format
+msgid "A/V offset: %s"
+msgstr "Odstup zvuku a videa: %s"
+
+msgid "A/V Offset: reset."
+msgstr "Odstup zvuku a videa: reset"
+
+#, c-format
+msgid "SPU Offset: %s"
+msgstr "Odstup titulků: %s"
+
+msgid "SPU Offset: reset."
+msgstr "Odstup titulků: reset"
+
+msgid "No text to display!"
+msgstr "Žádný text k zobrazení!"
+
+#, c-format
+msgid "Playlist: %s"
+msgstr "Playlist: %s"
+
+msgid "Stop (persistent)"
+msgstr "Zastavit (trvale)"
+
+msgid "Stop"
+msgstr "Zastavit"
+
+msgid "Continue"
+msgstr "Pokračovat"
+
+msgid "Video upright"
+msgstr ""
+
+msgid "Video mirrored"
+msgstr ""
+
+msgid "Video upside down"
+msgstr ""
+
+msgid "Video upside down and mirrored"
+msgstr ""
+
+msgid "Enable extra XLib thread safety."
+msgstr ""
+
+msgid ""
+"This is needed for some very old XLib/XCB versions.\n"
+"Otherwise, it may boost or brake performance - just try out."
+msgstr ""
+
+msgid "Synchronized X protocol (debug)"
+msgstr "Synchronizovaný protokol X (debug)"
+
+msgid ""
+"Do X transactions in synchronous mode. Very slow, use only for debugging!"
+msgstr ""
+"Provádět transakce X v synchronním režimu. Velmi pomalé, používat pouze pro "
+"debugování!"
+
+msgid "Windows stacking"
+msgstr "Umisťování oken"
+
+msgid ""
+"Use WM layer property to place windows on top\n"
+"except for the video window in non-fullscreen mode."
+msgstr ""
+"K umisťování oken na popředí použít vlastnosti okenního manažeru\n"
+"vyjma okna s videem v neceloobrazovkovém režimu."
+
+# ?
+msgid "Windows stacking (more)"
+msgstr "Umisťování oken (více)"
+
+msgid ""
+"Use WM layer property to place windows on top\n"
+"for all windows (surpasses the 'layer_above' setting)."
+msgstr ""
+"K umisťování oken na popředí použít vlastnosti okenního manažeru\n"
+"pro všechna okna (má přednost před nastavením 'layer_above')."
+
+msgid "Snapshot location"
+msgstr "Umístění snímků"
+
+msgid "Where snapshots will be saved."
+msgstr "Kam se budou ukládat snímky"
+
+msgid "Screensaver reset interval (s)"
+msgstr "Interval nulování spořiče obrazovky (s)"
+
+msgid ""
+"Time, in seconds, between two faked events to keep a screensaver quiet, 0 to "
+"disable."
+msgstr ""
+"Čas v sekundách mezi dvěma předstíranými událostmi pro šetřič obrazovky, 0 "
+"zakáže"
+
+msgid "Chapter hopping"
+msgstr "Přeskakování kapitol"
+
+msgid "Play next|previous chapter instead of mrl (dvdnav)"
+msgstr "Přehrát další nebo předchozí kapitolu místo MRL (dvdnav)"
+
+msgid "Visibility behavior of output window"
+msgstr "Chování viditelnosti výstupního okna"
+
+msgid "Hide video output window if there is no video in the stream"
+msgstr "Skrýt výstupní okno, jestliže není v sekvenci video"
+
+msgid "Visiblility behavior of panel"
+msgstr "Chování viditelnosti panelu"
+
+msgid ""
+"Automatically show/hide panel window, according to "
+"auto_video_output_visibility"
+msgstr ""
+"Automaticky zobrazit nebo skrýt okno panelu podle hodnoty "
+"auto_video_output_visibility"
+
+msgid "Event sender behavior"
+msgstr "Chování okna na posílání událostí"
+
+msgid "Event sender window stick to main panel"
+msgstr "Přilepit okno na posílání událostí k hlavnímu panelu"
+
+msgid "Visual animation style"
+msgstr "Styl obrazové animace"
+
+msgid ""
+"Display some video animations when current stream is audio only (eg: mp3)."
+msgstr ""
+"Zobrazovat video animace, je-li aktuální sekvence pouze zvuková (např. mp3)."
+
+# window title
+msgid "Stream information"
+msgstr "Informace o datech"
+
+msgid "Update stream information (in stream info window) each half seconds."
+msgstr "Obnovovat informace o datech (v informačním okně) každých půl sekundy."
+
+msgid "Skin Server Url"
+msgstr "URL serveru skinů"
+
+msgid "From where we can get skins."
+msgstr "Odkud můžeme získávat skiny."
+
+msgid "Enable OSD support"
+msgstr "Povolení výstupu OSD"
+
+msgid ""
+"Enabling OSD permit one to display some status/informations in output window."
+msgstr "Povolení OSD umožní zobrazovat některé informace ve výstupním okně."
+
+msgid "Use unscaled OSD"
+msgstr "Používat OSD bez změn měřítka"
+
+msgid "Use unscaled (full screen resolution) OSD if possible"
+msgstr ""
+"Nepoužívat změny měřítka OSD, ale použít obrazovkové rozlišení, je-li to "
+"možné"
+
+msgid "Dismiss OSD time (s)"
+msgstr "Čas do zrušení OSD (s)"
+
+msgid "Persistence time of OSD visual, in seconds."
+msgstr "Čas trvání zobrazení OSD v sekundách."
+
+msgid "Change xine's behavior for unexperienced user"
+msgstr "Změna chování xine pro nezkušené uživatele"
+
+msgid "In this mode, xine take some decisions to simplify user's life."
+msgstr ""
+"V tomto režimu xine provádí některá rozhodnutí, aby se zjednodušil život "
+"uživateli."
+
+msgid "Ask user for playback with unsupported codec"
+msgstr "Ptát se uživatele na přehrávání s nepodporovaným kodekem"
+
+msgid ""
+"If xine don't support audio or video codec of current stream the user will "
+"be asked if the stream should be played or not"
+msgstr ""
+"Jestliže xine nepodporuje u aktuální sekvence kodek zvuku nebo videa, "
+"uživatel bude dotázán, jestli má být sekvence přehrána nebo ne"
+
+msgid "Configuration experience level"
+msgstr "Úroveň znalostí konfigurace"
+
+msgid ""
+"Level of user's experience, this will show more or less configuration "
+"options."
+msgstr ""
+"Úroveň znalostí uživatele, toto zobrazí více nebo méně konfiguračních voleb."
+
+msgid "Amplification level"
+msgstr "Úroveň zesílení"
+
+msgid "Display splash screen"
+msgstr "Zobrazovat úvodní obrazovku"
+
+msgid "If enabled, xine will display its splash screen"
+msgstr "Když je povoleno, xine bude zobrazovat svoji úvodní obrazovku"
+
+msgid "Audio mixer control method"
+msgstr "Metoda řízení mixování zvuku"
+
+msgid "Which method used to control audio volume."
+msgstr "Jaká metoda by měla být použita k řízení hlasitosti zvuku."
+
+msgid "Menu shortcut style"
+msgstr "Styl zkratek menu"
+
+msgid "Shortcut representation in menu, 'Ctrl,Alt' or 'C,M'."
+msgstr "Reprezentace zkratek v menu, 'Ctrl,Alt' nebo 'C,M'."
+
+msgid "Up"
+msgstr "Nahoru"
+
+msgid "Left"
+msgstr "Vlevo"
+
+msgid "Right"
+msgstr "Vpravo"
+
+msgid "Down"
+msgstr "Dolů"
+
+msgid "Angle +"
+msgstr "Úhel +"
+
+msgid "Angle -"
+msgstr "Úhel -"
+
+msgid "Menu"
+msgstr "Volby"
+
+msgid "Red"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Yellow"
+msgstr ""
+
+msgid "Blue"
+msgstr ""
+
+# window title
+msgid "xine Event Sender"
+msgstr "Posílání událostí"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "All"
+msgstr "Vše"
+
+#, fuzzy
+msgid "Media"
+msgstr "je ztlumen"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Images"
+msgstr ""
+
+msgid "Subtitles"
+msgstr "Titulky"
+
+msgid "Playlists"
+msgstr "Playlisty"
+
+msgid "Apply"
+msgstr "Použít"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+#, c-format
+msgid "Unable to open directory '%s': %s."
+msgstr "Nelze otevřít adresář '%s': %s."
+
+#, c-format
+msgid "Unable to delete file '%s': %s."
+msgstr "Nelze smazat soubor '%s': %s."
+
+# window title
+msgid "Confirm deletion ?"
+msgstr "Potvrzení smazání"
+
+#, c-format
+msgid "Unable to rename file '%s' to '%s': %s."
+msgstr "Nelze přejmenovat soubor '%s' na '%s': %s."
+
+# window title
+msgid "Rename file"
+msgstr "Přejmenování souboru"
+
+#, c-format
+msgid "Unable to create the directory '%s': %s."
+msgstr "Nelze vytvořit adresář '%s': %s."
+
+# window title
+msgid "Create a new directory"
+msgstr "Vytvoření nového adresáře"
+
+# window title
+msgid "File Browser"
+msgstr "Prohlížeč souborů"
+
+msgid "Show hidden file"
+msgstr "Zobrazovat skryté soubory"
+
+msgid "Rename"
+msgstr "Přejmenovat"
+
+msgid "Create a directory"
+msgstr "Vytvořit adresář"
+
+msgid "Undefined"
+msgstr "Není definováno"
+
+msgid "Help"
+msgstr "Nápověda"
+
+msgid "No Help Section Available"
+msgstr "Žádná sekce s nápovědou není k dispozici"
+
+msgid "OOCH: key binding table is NULL.\n"
+msgstr "JEJDA: tabulka klávesových zkratek je NULL.\n"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "None"
+msgstr "-"
+
+msgid "Nothing selected"
+msgstr "Nic nebylo vybráno"
+
+msgid "Grab"
+msgstr "Zachytit"
+
+msgid "No more space for additional entries!"
+msgstr "Pro další položky není více prostoru!"
+
+#, c-format
+msgid ""
+"This key binding is redundant with action:\n"
+"\"%s\".\n"
+msgstr ""
+"Tato klávesová kombinace je již použita u akce:\n"
+"\"%s\".\n"
+
+msgid "Store new key binding"
+msgstr ""
+"Uložit %s jako\n"
+"klávesovou zkratku pro '%s'?"
+
+msgid "Press keyboard keys to bind..."
+msgstr "Tiskněte klávesy..."
+
+# window title
+msgid "Key Binding Editor"
+msgstr "Editor klávesových zkratek"
+
+msgid "Binding Action"
+msgstr "Odpovídající akce"
+
+msgid "Key"
+msgstr "Klávesa"
+
+msgid "Modifiers"
+msgstr "Modifikátory"
+
+msgid "Alias"
+msgstr "Zástupce"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "ctrl"
+msgstr "ctrl"
+
+msgid "meta"
+msgstr "meta"
+
+msgid "mod3"
+msgstr "mod3"
+
+msgid "mod4"
+msgstr "mod4"
+
+msgid "mod5"
+msgstr "mod5"
+
+# window title
+msgid "start playback"
+msgstr "Začít přehrávání ?"
+
+msgid "playback pause toggle"
+msgstr "Přehrávání/Pauza"
+
+msgid "stop playback"
+msgstr "Stop"
+
+msgid "close stream"
+msgstr ""
+
+msgid "take a snapshot"
+msgstr "Získat snímek"
+
+msgid "eject the current medium"
+msgstr "Vysunout současné médium"
+
+msgid "select and play next MRL in the playlist"
+msgstr ""
+
+msgid "select and play previous MRL in the playlist"
+msgstr ""
+
+msgid "select and play MRL in the playlist"
+msgstr ""
+
+msgid "loop mode toggle"
+msgstr ""
+
+msgid "stop playback after played stream"
+msgstr ""
+
+msgid "scan playlist to grab stream infos"
+msgstr ""
+
+msgid "add a mediamark from current playback"
+msgstr ""
+
+msgid "edit selected mediamark"
+msgstr ""
+
+msgid "set position to -60 seconds in current stream"
+msgstr ""
+
+msgid "set position to +60 seconds in current stream"
+msgstr ""
+
+msgid "set position to -30 seconds in current stream"
+msgstr ""
+
+msgid "set position to +30 seconds in current stream"
+msgstr ""
+
+msgid "set position to -15 seconds in current stream"
+msgstr ""
+
+msgid "set position to +15 seconds in current stream"
+msgstr ""
+
+msgid "set position to -7 seconds in current stream"
+msgstr ""
+
+msgid "set position to +7 seconds in current stream"
+msgstr ""
+
+msgid "set position to beginning of current stream"
+msgstr ""
+
+msgid "set position to 1/10 of current stream"
+msgstr ""
+
+msgid "set position to 2/10 of current stream"
+msgstr ""
+
+msgid "set position to 3/10 of current stream"
+msgstr ""
+
+msgid "set position to 4/10 of current stream"
+msgstr ""
+
+msgid "set position to 5/10 of current stream"
+msgstr ""
+
+msgid "set position to 6/10 of current stream"
+msgstr ""
+
+msgid "set position to 7/10 of current stream"
+msgstr ""
+
+msgid "set position to 8/10 of current stream"
+msgstr ""
+
+msgid "set position to 9/10 of current stream"
+msgstr ""
+
+msgid "set position to end of current stream"
+msgstr ""
+
+msgid "increment playback speed"
+msgstr ""
+
+msgid "decrement playback speed"
+msgstr ""
+
+msgid "reset playback speed"
+msgstr ""
+
+msgid "increment audio volume"
+msgstr ""
+
+msgid "decrement audio volume"
+msgstr ""
+
+msgid "increment amplification level"
+msgstr ""
+
+msgid "decrement amplification level"
+msgstr ""
+
+msgid "reset amplification to default value"
+msgstr ""
+
+msgid "audio muting toggle"
+msgstr "Ztlumit"
+
+msgid "select next audio channel"
+msgstr "Další zvukový kanál"
+
+msgid "select previous audio channel"
+msgstr "Předchozí zvukový kanál"
+
+msgid "visibility toggle of audio post effect window"
+msgstr ""
+
+msgid "toggle post effect usage"
+msgstr ""
+
+msgid "select next sub picture (subtitle) channel"
+msgstr ""
+
+msgid "select previous sub picture (subtitle) channel"
+msgstr ""
+
+msgid "interlaced mode toggle"
+msgstr ""
+
+msgid "cycle aspect ratio values"
+msgstr "Poměr stran"
+
+msgid "reduce the output window size by factor 1.2"
+msgstr ""
+
+msgid "enlarge the output window size by factor 1.2"
+msgstr ""
+
+msgid "set video output window to 50%"
+msgstr ""
+
+msgid "set video output window to 100%"
+msgstr ""
+
+msgid "set video output window to 200%"
+msgstr ""
+
+msgid "zoom in"
+msgstr ""
+
+msgid "zoom out"
+msgstr ""
+
+msgid "zoom in horizontally"
+msgstr ""
+
+msgid "zoom out horizontally"
+msgstr ""
+
+msgid "zoom in vertically"
+msgstr ""
+
+msgid "zoom out vertically"
+msgstr ""
+
+msgid "reset zooming"
+msgstr ""
+
+msgid "resize output window to stream size"
+msgstr ""
+
+msgid "flip video sideways"
+msgstr ""
+
+msgid "flip video upside down"
+msgstr ""
+
+msgid "fullscreen toggle"
+msgstr "Celá obrazovka"
+
+msgid "Xinerama fullscreen toggle"
+msgstr ""
+
+msgid "jump to media Menu"
+msgstr ""
+
+msgid "jump to Title Menu"
+msgstr ""
+
+msgid "jump to Root Menu"
+msgstr ""
+
+msgid "jump to Subpicture Menu"
+msgstr ""
+
+msgid "jump to Audio Menu"
+msgstr ""
+
+msgid "jump to Angle Menu"
+msgstr ""
+
+msgid "jump to Part Menu"
+msgstr ""
+
+msgid "menu navigate up"
+msgstr ""
+
+msgid "menu navigate down"
+msgstr ""
+
+msgid "menu navigate left"
+msgstr ""
+
+msgid "menu navigate right"
+msgstr ""
+
+msgid "menu select"
+msgstr ""
+
+msgid "jump to next chapter"
+msgstr ""
+
+msgid "jump to previous chapter"
+msgstr "Předchozí kapitolaL"
+
+msgid "select next angle"
+msgstr ""
+
+msgid "select previous angle"
+msgstr ""
+
+msgid "visibility toggle of help window"
+msgstr ""
+
+msgid "visibility toggle of video post effect window"
+msgstr ""
+
+msgid "visibility toggle of output window"
+msgstr ""
+
+msgid "bordered window toggle of output window"
+msgstr ""
+
+msgid "visibility toggle of UI windows"
+msgstr ""
+
+msgid "visibility toggle of control window"
+msgstr ""
+
+msgid "visibility toggle of audio control window"
+msgstr ""
+
+msgid "visibility toggle of mrl browser window"
+msgstr ""
+
+msgid "visibility toggle of playlist editor window"
+msgstr ""
+
+msgid "visibility toggle of the setup window"
+msgstr ""
+
+msgid "visibility toggle of the event sender window"
+msgstr ""
+
+msgid "visibility toggle of analog TV window"
+msgstr ""
+
+msgid "visibility toggle of log viewer"
+msgstr ""
+
+msgid "visibility toggle of stream info window"
+msgstr ""
+
+msgid "display stream information using OSD"
+msgstr "Sekvence/Informace (OSD)"
+
+msgid "display information using OSD"
+msgstr ""
+
+msgid "show OSD menu"
+msgstr ""
+
+# window title
+msgid "enter key binding editor"
+msgstr "Editor klávesových zkratek"
+
+msgid "enable key bindings (not useful to bind a key to it!)"
+msgstr ""
+
+msgid "open file selector"
+msgstr ""
+
+# window title
+msgid "select a subtitle file"
+msgstr "Výběr souboru s titulky"
+
+msgid "download a skin from the skin server"
+msgstr ""
+
+msgid "display MRL/Ident toggle"
+msgstr ""
+
+msgid "grab pointer toggle"
+msgstr ""
+
+msgid "enter the number 0"
+msgstr ""
+
+msgid "enter the number 1"
+msgstr ""
+
+msgid "enter the number 2"
+msgstr ""
+
+msgid "enter the number 3"
+msgstr ""
+
+msgid "enter the number 4"
+msgstr ""
+
+msgid "enter the number 5"
+msgstr ""
+
+msgid "enter the number 6"
+msgstr ""
+
+msgid "enter the number 7"
+msgstr ""
+
+msgid "enter the number 8"
+msgstr ""
+
+msgid "enter the number 9"
+msgstr ""
+
+msgid "add 10 to the next entered number"
+msgstr ""
+
+msgid "set position in current stream to numeric percentage"
+msgstr ""
+
+msgid "set position forward by numeric argument in current stream"
+msgstr ""
+
+msgid "set position back by numeric argument in current stream"
+msgstr ""
+
+msgid "change audio video syncing (delay video)"
+msgstr ""
+
+msgid "change audio video syncing (delay audio)"
+msgstr ""
+
+msgid "reset audio video syncing offset"
+msgstr ""
+
+msgid "change subtitle syncing (delay video)"
+msgstr ""
+
+msgid "change subtitle syncing (delay subtitles)"
+msgstr ""
+
+msgid "reset subtitle syncing offset"
+msgstr ""
+
+msgid "toggle TV modes (on the DXR3)"
+msgstr ""
+
+msgid "switch Monitor to DPMS standby mode"
+msgstr ""
+
+msgid "increase hue by 10"
+msgstr ""
+
+msgid "decrease hue by 10"
+msgstr ""
+
+msgid "increase saturation by 10"
+msgstr ""
+
+msgid "decrease saturation by 10"
+msgstr ""
+
+msgid "increase brightness by 10"
+msgstr ""
+
+msgid "decrease brightness by 10"
+msgstr ""
+
+msgid "increase contrast by 10"
+msgstr ""
+
+msgid "decrease contrast by 10"
+msgstr ""
+
+msgid "increase gamma by 10"
+msgstr ""
+
+msgid "decrease gamma by 10"
+msgstr ""
+
+msgid "increase sharpness by 10"
+msgstr ""
+
+msgid "decrease sharpness by 10"
+msgstr ""
+
+msgid "increase noise reduction by 10"
+msgstr "Redukce šumu +"
+
+msgid "decrease noise reduction by 10"
+msgstr "Redukce šumu -"
+
+msgid "quit the program"
+msgstr ""
+
+msgid "input_pvr: set input"
+msgstr ""
+
+msgid "input_pvr: set frequency"
+msgstr ""
+
+msgid "input_pvr: mark the start of a new stream section"
+msgstr ""
+
+msgid "input_pvr: set the name for the current stream section"
+msgstr ""
+
+msgid "input_pvr: save the stream section"
+msgstr ""
+
+msgid "Open playlist"
+msgstr ""
+
+msgid "VDR Red button"
+msgstr ""
+
+msgid "VDR Green button"
+msgstr ""
+
+msgid "VDR Yellow button"
+msgstr ""
+
+msgid "VDR Blue button"
+msgstr ""
+
+msgid "VDR Play"
+msgstr ""
+
+msgid "VDR Pause"
+msgstr ""
+
+msgid "VDR Stop"
+msgstr ""
+
+msgid "VDR Record"
+msgstr ""
+
+msgid "VDR Fast forward"
+msgstr ""
+
+msgid "VDR Fast rewind"
+msgstr ""
+
+msgid "VDR Power"
+msgstr ""
+
+msgid "VDR Channel +"
+msgstr ""
+
+msgid "VDR Channel -"
+msgstr ""
+
+msgid "VDR Schedule menu"
+msgstr ""
+
+msgid "VDR Channel menu"
+msgstr ""
+
+msgid "VDR Timers menu"
+msgstr ""
+
+msgid "VDR Recordings menu"
+msgstr ""
+
+msgid "VDR Setup menu"
+msgstr ""
+
+msgid "VDR Command menu"
+msgstr ""
+
+msgid "VDR Command back"
+msgstr ""
+
+msgid "VDR User command 0"
+msgstr ""
+
+msgid "VDR User command 1"
+msgstr ""
+
+msgid "VDR User command 2"
+msgstr ""
+
+msgid "VDR User command 3"
+msgstr ""
+
+msgid "VDR User command 4"
+msgstr ""
+
+msgid "VDR User command 5"
+msgstr ""
+
+msgid "VDR User command 6"
+msgstr ""
+
+msgid "VDR User command 7"
+msgstr ""
+
+msgid "VDR User command 8"
+msgstr ""
+
+msgid "VDR User command 9"
+msgstr ""
+
+msgid "VDR Volume +"
+msgstr ""
+
+msgid "VDR Volume -"
+msgstr ""
+
+msgid "VDR Mute audio"
+msgstr ""
+
+msgid "VDR Audio menu"
+msgstr ""
+
+msgid "VDR Command info"
+msgstr ""
+
+msgid "VDR Previous channel"
+msgstr ""
+
+msgid "VDR Subtiles menu"
+msgstr ""
+
+#, c-format
+msgid "xine-ui: Too many Alias entries in keymap file, entry ignored.\n"
+msgstr ""
+"xine-ui: v keymap souboru příliš mnoho položek aliasů, položka ignorována.\n"
+
+msgid ""
+"The following key bindings pairs are identical:\n"
+"\n"
+msgstr ""
+"Následující pár klávesových kombinací je identický:\n"
+"\n"
+
+msgid "and"
+msgstr "a"
+
+msgid ""
+".\n"
+"\n"
+"What do you want to do ?\n"
+msgstr ""
+".\n"
+"\n"
+"Co chcete udělat?\n"
+
+# window title
+msgid "Keybindings error!"
+msgstr "Chyba klávesových zkratek!"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Unknown"
+msgstr "Neznámý"
+
+#, c-format
+msgid "This is xine (X11 gui) - a free video player v%s"
+msgstr "Toto je xine (GUI pro X11) - svobodný videopřehrávač v%s"
+
+#, c-format
+msgid ""
+".\n"
+"(c) %s The xine Team.\n"
+msgstr ""
+
+#, c-format
+msgid "Built with xine library %d.%d.%d (%s)\n"
+msgstr "Přeloženo s knihovnou xine %d.%d.%d (%s)\n"
+
+#, c-format
+msgid "Found xine library version: %d.%d.%d (%s).\n"
+msgstr "Nalezena knihovna xine verze: %d.%d.%d (%s).\n"
+
+msgid "   -Audio output:\n"
+msgstr "   -Zvukový výstup:\n"
+
+msgid "   -Video output:\n"
+msgstr "   -Video výstup:\n"
+
+msgid "   -Demuxer:\n"
+msgstr "   -Demultiplexor:\n"
+
+msgid "   -Input:\n"
+msgstr "   -Vstup:\n"
+
+msgid "   -Subpicture:\n"
+msgstr "   -Titulky:\n"
+
+msgid "   -Post processing:\n"
+msgstr "   -Dodatečné zpracování:\n"
+
+msgid "   -Audio decoder:\n"
+msgstr "   -Dekodér zvuku:\n"
+
+msgid "   -Video decoder:\n"
+msgstr "   -Dekodér videa:\n"
+
+#, c-format
+msgid ""
+"\n"
+" Available xine's plugins:\n"
+msgstr ""
+"\n"
+" Moduly xine, které jsou k dispozici:\n"
+
+#, c-format
+msgid "No available plugins found of %s type!\n"
+msgstr "Nebyly nalezeny žádné moduly typu %s, které by byly k dispozici!\n"
+
+#, c-format
+msgid "Usage: xine [OPTIONS]... [MRL]\n"
+msgstr "Použití: xine [VOLBY]... [MRL]\n"
+
+#, c-format
+msgid "OPTIONS are:\n"
+msgstr "VOLBY jsou:\n"
+
+#, c-format
+msgid "  -v, --version                Display version.\n"
+msgstr "  -v, --version                Zobrazení verze.\n"
+
+#, c-format
+msgid "      --verbose [=level]       Set verbosity level. Default is 1.\n"
+msgstr ""
+"      --verbose [=úroveň]      Nastavit úroveň množství výpisů. Implicitní "
+"je 1.\n"
+
+#, c-format
+msgid ""
+"  -c, --config <file>          Use config file instead of default one.\n"
+msgstr ""
+"  -c, --config <soubor>        Použít konfigurační soubor místo "
+"standardního.\n"
+
+#, c-format
+msgid ""
+"  -V, --video-driver <drv>     Select video driver by id. Available "
+"drivers: \n"
+msgstr ""
+"  -V, --video-driver <drv>     Výběr video ovladače. K dispozici jsou: \n"
+
+#, c-format
+msgid ""
+"  -A, --audio-driver <drv>     Select audio driver by id. Available "
+"drivers: \n"
+msgstr ""
+"  -A, --audio-driver <drv>     Výběr zvukového ovladače. K dispozici jsou: \n"
+
+#, c-format
+msgid "  -u, --spu-channel <#>        Select SPU (subtitle) channel '#'.\n"
+msgstr "  -u, --spu-channel <#>        Výběr kanálu SPU (titulky).\n"
+
+#, c-format
+msgid "  -a, --audio-channel <#>      Select audio channel '#'.\n"
+msgstr "  -a, --audio-channel <#>      Výběr zvukového kanálu '#'.\n"
+
+#, c-format
+msgid ""
+"  -p, --auto-play [opt]        Play on start. Can be followed by:\n"
+"                    'f': in fullscreen mode.\n"
+"                    'h': hide GUI (panel, etc.).\n"
+"                    'w': hide video window.\n"
+"                    'q': quit when play is done.\n"
+"                    'd': retrieve playlist from DVD. (deprecated. use -s "
+"DVD)\n"
+"                    'v': retrieve playlist from VCD. (deprecated. use -s "
+"VCD)\n"
+msgstr ""
+"  -p, --auto-play [opt]        Při startu začít přehrávat. Může následovat:\n"
+"                    'f': v celoobrazovkovém režimu.\n"
+"                    'h': skrýt GUI (panel, atd.).\n"
+"                    'w': skrýt okno s videem.\n"
+"                    'q': skončit, když skončí přehrávání.\n"
+"                    'd': získat playlist z DVD. (raději použijte -s DVD)\n"
+"                    'v': získat playlist z VCD. (raději použijte -s VCD)\n"
+
+#, c-format
+msgid "                    'F': in xinerama fullscreen mode.\n"
+msgstr "                    'F': v celoobrazovkovém režimu xinerama.\n"
+
+#, c-format
+msgid "  -s, --auto-scan <plugin>     auto-scan play list from <plugin>\n"
+msgstr "  -s, --auto-scan <modul>      Získat playlist z daného modulu\n"
+
+#, c-format
+msgid "  -f, --fullscreen             start in fullscreen mode,\n"
+msgstr "  -f, --fullscreen             Začít v celoobrazovkovém režimu\n"
+
+#, c-format
+msgid ""
+"  -F, --xineramafull           start in xinerama fullscreen (display on "
+"several screens),\n"
+msgstr ""
+"  -F, --xineramafull           Začít v celoobrazovkovém režimu xinerama "
+"(zobrazení na několika obrazovkách),\n"
+
+#, c-format
+msgid "  -g, --hide-gui               hide GUI (panel, etc.)\n"
+msgstr "  -g, --hide-gui               Skrýt GUI (panel, atd.)\n"
+
+#, c-format
+msgid "  -I, --no-gui                 disable GUI\n"
+msgstr "  -I, --no-gui                 Zakázat GUI.\n"
+
+#, c-format
+msgid "      --no-mouse               disable mouse event\n"
+msgstr "      --no-mouse               Zakázat události myši.\n"
+
+#, c-format
+msgid "  -H, --hide-video             hide video window\n"
+msgstr "  -H, --hide-video             Skrýt okno s videem.\n"
+
+#, c-format
+msgid "  -L, --no-lirc                Turn off LIRC support.\n"
+msgstr "  -L, --no-lirc                Vypnout podporu LIRC.\n"
+
+#, c-format
+msgid ""
+"      --visual <class-or-id>   Use the specified X11 visual. <class-or-id>\n"
+"                               is either an X11 visual class, or a visual "
+"id.\n"
+msgstr ""
+"      --visual <třída-nebo-id> Použít uvedené zobrazení X11.\n"
+"                               Jde buď o třídu zobrazení X11 nebo id. "
+"obrazovky.\n"
+
+#, c-format
+msgid "      --install                Install a private colormap.\n"
+msgstr "      --install                Instalovat vlastní paletu.\n"
+
+#, c-format
+msgid ""
+"      --keymap [=option]       Display keymap. Option are:\n"
+"                                 'default': display default keymap table,\n"
+"                                 'lirc': display draft of a .lircrc config "
+"file.\n"
+"                                 'remapped': user remapped keymap table.\n"
+"                                 'file:<filename>': use <filename> as "
+"keymap.\n"
+"                                 -if no option is given, 'default' is "
+"selected.\n"
+msgstr ""
+"      --keymap [=volba]        Zobrazit mapu klávesnice. Volby jsou:\n"
+"                                 'default': zobrazit implicitní mapu "
+"klávesnice,\n"
+"                                 'lirc': zobrazit vzorový konfigurační "
+"soubor .lircrc.\n"
+"                                 'remapped': uživatelem pozměněnou mapu "
+"klávesnice.\n"
+"                                 'file:<soubor>': použít <soubor> jako mapu "
+"klávesnice.\n"
+"                                 -jestliže není zadána žádná volba, je "
+"vybráno 'default'.\n"
+
+#, c-format
+msgid "  -n, --network                Enable network remote control server.\n"
+msgstr ""
+"  -n, --network                Povolit vzdálenou síťovou kontrolu serveru.\n"
+
+#, c-format
+msgid "      --network-port           Specify network server port number.\n"
+msgstr "      --network-port           Uvézt číslo portu síťového serveru.\n"
+
+#, c-format
+msgid "  -R, --root                   Use root window as video window.\n"
+msgstr ""
+"  -R, --root                   Pro zobrazení videa použít pracovní plochu.\n"
+
+#, c-format
+msgid "  -W, --wid                    Use a window id.\n"
+msgstr "  -W, --wid                    Použít id okna.\n"
+
+#, c-format
+msgid "  -G, --geometry <WxH[+X+Y]>   Set output window geometry (X style).\n"
+msgstr ""
+"  -G, --geometry <WxH[+X+Y]>   Nastavit velikost a umístění výstupního okna "
+"(ve stylu X).\n"
+
+#, c-format
+msgid "  -B, --borderless             Borderless video output window.\n"
+msgstr "  -B, --borderless             Výstupní okno s videem bez okrajů\n"
+
+#, c-format
+msgid ""
+"  -N, --animation <mrl>        Specify mrl to play when video output isn't "
+"used.\n"
+"                                 -can be used more than one time.\n"
+msgstr ""
+"  -N, --animation <MRL>        Specifikování MRL, které se má přehrát, když "
+"není použit výstup videa.\n"
+"                                 -může být použito více než jednou.\n"
+
+#, c-format
+msgid "  -P, --playlist <filename>    Load a playlist file.\n"
+msgstr "  -P, --playlist <soubor>      Načíst soubor playlistu.\n"
+
+#, c-format
+msgid ""
+"  -l, --loop [=mode]           Set playlist loop mode (default: loop). Modes "
+"are:\n"
+"                                 'loop': loop entire playlist.\n"
+"                                 'repeat': repeat current playlist entry.\n"
+"                                 'shuffle': select randomly a yet unplayed "
+"entry from playlist\n"
+"                                 'shuffle+': same as 'shuffle', but "
+"indefinetely replay the playlist.\n"
+msgstr ""
+"  -l, --loop [=režim]          Nastavit režim opakování playlistu "
+"(implicitně: loop). Režimy jsou:\n"
+"                                 'loop': opakovat celý playlist.\n"
+"                                 'repeat': opakovat aktuální položku "
+"playlistu.\n"
+"                                 'shuffle': náhodně vybrat zatím nepřehranou "
+"položku playlistu.\n"
+"                                 'shuffle+': stejně jako 'shuffle', ale do "
+"nekonečna přehrávat playlist.\n"
+
+#, c-format
+msgid "      --skin-server-url <url>  Define the skin server url.\n"
+msgstr "      --skin-server-url <URL>  Definovat URL serveru se skiny.\n"
+
+#, c-format
+msgid ""
+"      --enqueue <mrl> ...      Enqueue mrl of a running session (session 0)\n"
+msgstr ""
+"      --enqueue <MRL> ...      Zařadit MRL do fronty běžící relace (relace "
+"0)\n"
+
+#, c-format
+msgid ""
+"  -S, --session <option1,option2,...>\n"
+"                               Session managements. Options can be:\n"
+"                    session=n   specify session <n> number,\n"
+"                    mrl=m       add mrl <m> to the playlist,\n"
+"                    audio=c     select audio channel (<c>: 'next' or "
+"'prev'),\n"
+"                    spu=c       select spu channel (<c>: 'next' or 'prev'),\n"
+"                    volume=v    set audio volume,\n"
+"                    amp=v       set amplification level,\n"
+"                    loop=m      set loop mode (<m>: 'none' 'loop' 'repeat' "
+"'shuffle' or 'shuffle+'),\n"
+"                    get_speed   get speed value (see man page for returned "
+"value).\n"
+"                    (playlist|pl)=p\n"
+"                                 <p> can be:\n"
+"                                   'clear'  clear the playlist,\n"
+"                                   'first'  play first entry in the "
+"playlist,\n"
+"                                   'prev'   play previous playlist entry,\n"
+"                                   'next'   play next playlist entry,\n"
+"                                   'last'   play last entry in the "
+"playlist,\n"
+"                                   'load:s' load playlist file <s>,\n"
+"                                   'stop'   stop playback at the end of "
+"current playback.\n"
+"                                   'cont'   continue playback at the end of "
+"current playback.\n"
+"                    play, slow2, slow4, pause, fast2,\n"
+"                    fast4, stop, quit, fullscreen, eject.\n"
+msgstr ""
+"  -S, --session <volba1,volba2,...>\n"
+"                               Správa relací. Volby mohou být:\n"
+"                    session=n   specifikování čísla relace <n>,\n"
+"                    mrl=m       přidat MRL <m> do playlistu,\n"
+"                    audio=k     vybrat zvukový kanál (<k>: 'next' nebo "
+"'prev'),\n"
+"                    spu=k       vybrat kanál s titulky (<k>: 'next' nebo "
+"'prev'),\n"
+"                    volume=v    nastavit hlasitost zvuku,\n"
+"                    amp=v       nastavit úroveň zesílení\n"
+"                    loop=r      nastavit režim opakování (<r>: 'none' 'loop' "
+"'repeat' 'shuffle' nebo 'shuffle+'),\n"
+"                    get_speed   získat hodnotu rychlosti (hodnoty viz. "
+"manuálová stránka).\n"
+"                    (playlist|pl)=p\n"
+"                                 <p> může být:\n"
+"                                   'clear'  vyčistit playlist,\n"
+"                                   'first'  přehrát první položku "
+"playlistu,\n"
+"                                   'prev'   přehrát předchozí položku "
+"playlistu,\n"
+"                                   'next'   přehrát další položku "
+"playlistu,\n"
+"                                   'last'   přehrát poslední položku "
+"playlistu,\n"
+"                                   'load:s' načíst soubor playlistu <s>.\n"
+"                                   'stop'   na konci zastavit přehrávání.\n"
+"                                   'cont'   na konci pokračovat v "
+"přehrávání.\n"
+"                    play, slow2, slow4, pause, fast2,\n"
+"                    fast4, stop, quit, fullscreen, eject.\n"
+
+#, c-format
+msgid ""
+"  -Z                           Don't automatically start playback (smart "
+"mode).\n"
+msgstr ""
+"  -Z                           Nezačínat automaticky přehrávat (režim "
+"smart).\n"
+
+#, c-format
+msgid ""
+"  -D, --deinterlace [post]...  Deinterlace video output. One or more post "
+"plugin\n"
+"                                 can be specified, with optional "
+"parameters.\n"
+"                                 Syntax is the same as --post option.\n"
+msgstr ""
+"  -D, --deinterlace [post]...  Korekce prokládání videa. Jeden nebo více "
+"modulů\n"
+"                                 může být uvedeno s volitelnými parametry\n"
+"                                 Syntaxe je stejná jako u volby --post.\n"
+
+#, c-format
+msgid ""
+"  -r, --aspect-ratio <mode>    Set aspect ratio of video output. Modes are:\n"
+"                                 'auto', 'square', '4:3', 'anamorphic', "
+"'dvb'.\n"
+msgstr ""
+"  -r, --aspect-ratio <režim>   Nastavit poměr stran výstupu videa. Režimy "
+"jsou:\n"
+"                                 'auto', 'square', '4:3', 'anamorphic', "
+"'dvb'.\n"
+
+#, c-format
+msgid ""
+"      --broadcast-port <port>  Set port of xine broadcaster (master side)\n"
+"                               Slave is started with 'xine slave://address:"
+"port'\n"
+msgstr ""
+"      --broadcast-port <port>  Nastavit port vysílače xine (strana mastera)\n"
+"                               Slave se spustí: 'xine slave://addresa:port'\n"
+
+#, c-format
+msgid "      --no-logo                Don't display the logo.\n"
+msgstr "      --no-logo                Nezobrazovat logo.\n"
+
+#, c-format
+msgid "  -E, --no-reload              Don't reload old playlist.\n"
+msgstr "  -E, --no-reload              Nenačítat znovu původní playlist.\n"
+
+#, c-format
+msgid ""
+"      --post <plugin>[:parameter=value][,...][;...]\n"
+"                               Load one or many post plugin(s).\n"
+"                               Parameters are comma separated.\n"
+"                               This option can be used more than one time.\n"
+msgstr ""
+"      --post <modul>[:parametr=hodnota][,...][;...]\n"
+"                               Načíst jeden nebo více koncových modulů.\n"
+"                               Parametry jsou odděleny čárkou.\n"
+"                               Tato volba může být použita více než jednou.\n"
+
+#, c-format
+msgid "      --disable-post           Don't enable post plugin(s).\n"
+msgstr "      --disable-post           Nepovolit koncové moduly.\n"
+
+#, c-format
+msgid "      --no-splash              Don't display the splash screen.\n"
+msgstr "      --no-splash              Nezobrazovat úvodní obrázek.\n"
+
+#, c-format
+msgid ""
+"      --stdctl                 Control xine by the console, using lirc "
+"commands.\n"
+msgstr ""
+"      --stdctl                 Řídit xine z konzole použitím lirc příkazů.\n"
+
+#, c-format
+msgid "  -T, --tvout <backend>        Turn on tvout support. Backend can be:\n"
+msgstr ""
+"  -T, --tvout <backend>        Zapnout podporu tvout. Backend může být:\n"
+
+#, c-format
+msgid ""
+"      --list-plugins [=type]   Display the list of all available plugins,\n"
+"                               Optional <type> can be:\n"
+"                    audio_out, video_out, demux, input, sub, post,\n"
+"                    audio_decoder, video_decoder.\n"
+msgstr ""
+"      --list-plugins [=typ]    Zobrazit seznam všech dostupných modulů,\n"
+"                               Volitelný <typ> může být:\n"
+"                    audio_out, video_out, demux, input, sub, post,\n"
+"                    audio_decoder, video_decoder.\n"
+
+#, c-format
+msgid ""
+"      --bug-report [=mrl]      Enable bug report mode:\n"
+"                                 Turn on verbosity, gather all output\n"
+"                                 messages and write them into a file named\n"
+"                                 BUG-REPORT.TXT.\n"
+"                                 If <mrl> is given, xine will play the mrl\n"
+"                                 then quit (like -pq).\n"
+msgstr ""
+"      --bug-report [=mrl]      Povolit režim zprávy o chybě:\n"
+"                                 Zapne upovídanost, vezme všechny výstupní\n"
+"                                 zprávy a zapíše je do souboru "
+"pojmenovaného\n"
+"                                 BUG-REPORT.TXT.\n"
+"                                 Jestliže je dodáno <mrl>, xine ho přehraje\n"
+"                                 a potom skončí (jako -pq).\n"
+
+#, c-format
+msgid ""
+"examples for valid MRLs (media resource locator):\n"
+"  File:  'path/foo.vob'\n"
+"         '/path/foo.vob'\n"
+"         'file://path/foo.vob'\n"
+"         'fifo://[[mpeg1|mpeg2]:/]path/foo'\n"
+"         'stdin://[mpeg1|mpeg2]' or '-' (mpeg2 only)\n"
+"  DVD:   'dvd://VTS_01_2.VOB'\n"
+"  VCD:   'vcd://<track number>'\n"
+msgstr ""
+"Příklady platných MRL (media resource locator):\n"
+" Soubor: 'cesta/soubor.vob'\n"
+"         '/cesta/soubor.vob'\n"
+"         'file://cesta/soubor.vob'\n"
+"         'fifo://[[mpeg1|mpeg2]:/]cesta/soubor'\n"
+"         'stdin://[mpeg1|mpeg2]' nebo '-' (pouze mpeg2)\n"
+"  DVD:   'dvd://VTS_01_2.VOB'\n"
+"  VCD:   'vcd://<číslo stopy>'\n"
+
+msgid "video driver to use"
+msgstr "Použít video ovladač"
+
+msgid "Choose video driver. NOTE: you may restart xine to use the new driver"
+msgstr ""
+"Výběr video ovladače. POZNÁMKA: k použití nového ovladače je třeba "
+"restartovat xine"
+
+#, c-format
+msgid "main: probing <%s> video output plugin\n"
+msgstr "main: zkouší se výstupní modul videa <%s> \n"
+
+#, c-format
+msgid "main: all available video drivers failed.\n"
+msgstr "main: všechny dostupné video ovladače selhaly.\n"
+
+#, c-format
+msgid "main: video driver <%s> failed\n"
+msgstr "main: video ovladač <%s> selhal\n"
+
+msgid "audio driver to use"
+msgstr "použít zvukový ovladač"
+
+msgid "Choose audio driver. NOTE: you may restart xine to use the new driver"
+msgstr ""
+"Výběr zvukového ovladače. POZNÁMKA: k použití nového ovladače je třeba "
+"restartovat xine"
+
+#, c-format
+msgid "main: not using any audio driver (as requested).\n"
+msgstr "main: nepoužijí se žádné zvukové ovladače (jak bylo žádáno)\n"
+
+#, c-format
+msgid "main: probing <%s> audio output plugin\n"
+msgstr "main: zkouší se výstupní zvukový modul <%s>\n"
+
+#, c-format
+msgid "main: skipping <%s> audio output plugin from auto-probe\n"
+msgstr "main: přeskočí se zkouška zvukového modulu <%s>\n"
+
+#, c-format
+msgid "main: audio driver probing failed => no audio output\n"
+msgstr "main: zkouška zvukového ovladače selhala => žádný zvukový výstup\n"
+
+#, c-format
+msgid "main: audio driver <%s> failed\n"
+msgstr "main: zvukový ovladač <%s> selhal\n"
+
+msgid ""
+"*drum roll*, xine lib wants to take your attention to deliver an important "
+"message to you ;-):"
+msgstr ""
+"*bubny*, xine lib chce získat vaši pozornost, aby vám předal důležitou "
+"zprávu ;-):"
+
+msgid ""
+"The host you're trying to connect is unknown.\n"
+"Check the validity of the specified hostname."
+msgstr ""
+"Hostitel, ke kterému se snažíte připojit, je neznámý.\n"
+"Zkontrolujte platnost uvedeného jména hostitele."
+
+msgid "The device name you specified seems invalid."
+msgstr "Jméno zařízení, které jste uvedli, se zdá být neplatné"
+
+msgid ""
+"The network looks unreachable.\n"
+"Check your network setup and/or the server name."
+msgstr ""
+"Síť se zdá být nepřístupná.\n"
+"Zkontrolujte vaše síťové nastavení nebo také jméno serveru."
+
+msgid ""
+"The connection was refused.\n"
+"Check the host name."
+msgstr ""
+"Spojení bylo odmítnuto.\n"
+"Zkontrolujte jméno hostitele."
+
+msgid "The specified file or MRL could not be found. Please check it twice."
+msgstr ""
+"Uvedený soubor nebo MRL nebyly nalezeny. Pečlivě to prosím zkontrolujte."
+
+msgid ""
+"The source can't be read.\n"
+"Maybe you don't have enough rights for this, or source doesn't contain data "
+"(e.g: not disc in drive)."
+msgstr ""
+"Zdroj dat nelze přečíst.\n"
+"Možná nemáte dostatek oprávnění nebo zdroj neobsahuje data (např.: disk není "
+"v mechanice)"
+
+msgid "A problem occurred while loading a library or a decoder"
+msgstr "Při nahrávání knihovny nebo dekodéru došlo k chybě."
+
+msgid "The source seems encrypted, and can't be read."
+msgstr "Zdá se, že zdroj je zašifrovaný a nelze ho přečíst."
+
+msgid ""
+"\n"
+"Your DVD is probably crypted. According to your country laws, you can or "
+"can't install/use libdvdcss to be able to read this disc, which you bought."
+msgstr ""
+"\n"
+"Vaše DVD je pravděpodobně šifrované. V souladu se zákony ve vaší zemi můžete "
+"nebo nemůžete ke čtení tohoto disku, který jste si koupili, instalovat a "
+"používat libdvdcss."
+
+msgid ""
+"The audio device is unavailable. Please verify if another program already "
+"uses it."
+msgstr ""
+"Zvukové zařízení není k dispozici. Prosím ověřte, jestli ho již nepoužívá "
+"jiný program."
+
+msgid "Sorry, not implemented (authentication)"
+msgstr "Litujeme, není implementováno (autentizace)"
+
+msgid "The following stream has finished recording:"
+msgstr ""
+
+msgid "*sight*, unknown error."
+msgstr "*sight*, neznámá chyba."
+
+msgid "No information available."
+msgstr "Informace nejsou k dispozici."
+
+#, c-format
+msgid "Require xine library version 1.0.0, found %d.%d.%d.\n"
+msgstr "Vyžadována knihovna xine verze 1.0.0, nalezena %d.%d.%d.\n"
+
+#, c-format
+msgid "video driver id required for -V option\n"
+msgstr "u volby -V vyžadován video ovladač\n"
+
+#, c-format
+msgid "audio driver id required for -A option\n"
+msgstr "u volby -A vyžadován zvukový ovladač\n"
+
+#, c-format
+msgid "Bad aspect ratio mode '%s', see xine --help\n"
+msgstr "Špatný režim poměru stran '%s', viz. xine --help\n"
+
+#, c-format
+msgid "Bad port number: %d\n"
+msgstr "Špatné číslo portu: %d\n"
+
+#, c-format
+msgid "Bad loop mode '%s', see xine --help\n"
+msgstr "Špatný režim opakování '%s', viz. xine --help\n"
+
+#, c-format
+msgid "*** NOTE ***\n"
+msgstr "*** POZNÁMKA ***\n"
+
+#, c-format
+msgid ""
+" Bug Report mode: All output messages will be added in BUG-REPORT.TXT file.\n"
+msgstr ""
+" Režim zprávy o chybě: Všechny výstupní zprávy budou přidány do souboru BUG-"
+"REPORT.TXT.\n"
+
+#, c-format
+msgid "window id required for -W option\n"
+msgstr "u volby -W je vyžadováno id okna\n"
+
+#, c-format
+msgid "invalid argument %d => exit\n"
+msgstr "neplatný argument %d ==> konec\n"
+
+#, c-format
+msgid "You should specify at least one MRL to enqueue!\n"
+msgstr "K zařazení do fronty byste měli uvést nejméně jedno MRL!\n"
+
+msgid "Automatically reload old playlist"
+msgstr "Automaticky znovu načítat starý playlist"
+
+msgid ""
+"If it's enabled and if you don't specify any MRL in command line, xine will "
+"automatically load previous playlist."
+msgstr ""
+"Je-li povoleno a jestliže nespecifikujete na příkazové řádce žádné MRL, xine "
+"bude automaticky načítat poslední playlist."
+
+msgid "Subtitle autoloading"
+msgstr "Automatické načítání titulků"
+
+msgid "Automatically load subtitles if they exist."
+msgstr "Automaticky načíst titulky, pokud existují"
+
+msgid "Enable deinterlacing by default"
+msgstr "Standardně povolit korekci prokládání"
+
+msgid ""
+"Deinterlace plugin will be enabled on startup. Progressive streams are "
+"automatically detected with no performance penalty."
+msgstr ""
+"Modul na korekci prokládání bude při startu povolen. Progresivní sekvence "
+"jsou automaticky rozpoznány bez ztráty výkonu."
+
+msgid "Logo MRL"
+msgstr "MRL loga"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "There is no MRL."
+msgstr "Zde neni zadne MRL."
+
+msgid "!!Invalid entry!!"
+msgstr "!!Neplatná položka!!"
+
+#, c-format
+msgid "Playlist file (%s) is invalid.\n"
+msgstr "Soubor playlistu (%s) je neplatný.\n"
+
+#, c-format
+msgid "Unable to save playlist (%s): %s.\n"
+msgstr "Nelze uložit playlist (%s): %s.\n"
+
+# window title
+msgid "Mediamark Editor"
+msgstr "Editor záložek"
+
+msgid "Identifier"
+msgstr "Identifikátor"
+
+msgid "Mrl"
+msgstr "MRL"
+
+msgid "Start at"
+msgstr "Začít na"
+
+msgid "End at"
+msgstr "Skončit na"
+
+msgid "A/V offset"
+msgstr "Odstup A/V"
+
+msgid "SPU offset"
+msgstr "Odstup titulků"
+
+msgid "Mediamark Identifier"
+msgstr "Identifikátor záložky"
+
+msgid "Mediamark Mrl"
+msgstr "MRL záložky"
+
+msgid "Subtitle File"
+msgstr "Soubor s titulky"
+
+msgid "Sub File"
+msgstr "Titulky"
+
+msgid "Select a subtitle file to use together with the mrl."
+msgstr "Vybrat soubor s titulky, který se použije s MRL"
+
+msgid "Mediamark start time (secs)."
+msgstr "Počáteční čas záložky (s)."
+
+msgid "Mediamark end time (secs)."
+msgstr "Koncový čas záložky (s)."
+
+msgid "Offset of Audio and Video."
+msgstr "Odstup zvuku a videa"
+
+msgid "Subpicture offset."
+msgstr "Odstup titulků."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Apply the changes and close the window."
+msgstr "Použít změny a zavřít okno."
+
+msgid "Apply the changes to the playlist."
+msgstr "Použít změny na playlist."
+
+msgid "Discard changes and dismiss the window."
+msgstr "Zrušit změny a zavřít okno."
+
+# window title
+msgid "xine MRL Browser"
+msgstr "Prohlížeč MRL xine"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Source:"
+msgstr "Zdroj:"
+
+msgid "post animation"
+msgstr "dodatečná animace"
+
+msgid "unknown"
+msgstr "neznámo"
+
+msgid "Audio: "
+msgstr "Zvuk: "
+
+msgid "of"
+msgstr "z"
+
+msgid "Position in Stream"
+msgstr "Pozice v sekvenci"
+
+msgid "Subtitles: "
+msgstr "Titulky: "
+
+msgid "Audio Channel: "
+msgstr "Zvukový kanál: "
+
+msgid "Play previous chapter or mrl"
+msgstr "Předchozí kapitola nebo MRL"
+
+msgid "Play next chapter or mrl"
+msgstr "Následující kapitola nebo MRL"
+
+msgid "Play previous entry from playlist"
+msgstr "Předchozí položka playlistu"
+
+msgid "Play next entry from playlist"
+msgstr "Následující položka playlistu"
+
+msgid "Total time: "
+msgstr "Celkový čas: "
+
+#, c-format
+msgid "Amp: %s"
+msgstr "Zesílení: %s"
+
+msgid "Muted"
+msgstr "je ztlumen"
+
+msgid "Unmuted"
+msgstr "není ztlumen"
+
+#, c-format
+msgid "Audio: %s"
+msgstr "Zvuk: %s"
+
+msgid "More sources..."
+msgstr "Více ..."
+
+msgid "gui panel visibility"
+msgstr "Viditelnost GUI panelu"
+
+msgid "Volume control"
+msgstr "Ovládání hlasitosti"
+
+msgid "Mute toggle"
+msgstr "Ztlumit"
+
+# window title
+msgid "xine Panel"
+msgstr "Panel xine"
+
+msgid "panel: couldn't find image for background\n"
+msgstr "panel: nelze nalézt obrázek na pozadí\n"
+
+msgid "panel: couldn't create window\n"
+msgstr ""
+
+msgid "Previous audio channel"
+msgstr "Předchozí zvukový kanál"
+
+msgid "Previous SPU channel"
+msgstr "Předchozí kanál s titulky"
+
+msgid "Slow motion"
+msgstr "Zpomalit přehrávání"
+
+msgid "Next audio channel"
+msgstr "Další zvukový kanál"
+
+msgid "Next SPU channel"
+msgstr "Další kanál s titulky"
+
+msgid "Fast motion"
+msgstr "Zrychlit přehrávání"
+
+msgid "Stop playback"
+msgstr "Stop"
+
+msgid "Play selected entry"
+msgstr "Přehrání vybrané položky"
+
+msgid "Eject current medium"
+msgstr "Vysunout současné médium"
+
+msgid "Setup window"
+msgstr "Okno s nastavením"
+
+msgid "Navigator"
+msgstr "Navigátor"
+
+msgid "Fullscreen/Window mode"
+msgstr "Celoobrazovkový/okenní režim"
+
+msgid "Control"
+msgstr "Ovládání"
+
+msgid "Audio control"
+msgstr ""
+
+msgid "Open Location"
+msgstr "Otevřít umístění"
+
+msgid "Hide GUI"
+msgstr "Skrýt GUI"
+
+msgid "Take a snapshot"
+msgstr "Získat snímek"
+
+msgid "Total time: --:--:--"
+msgstr "Celkový čas: --:--:--"
+
+msgid "Stream playback position slider"
+msgstr "Posuvník pozice"
+
+msgid "Pause/Resume playback"
+msgstr "Pauza/Přehrávání"
+
+msgid "gui tips visibility"
+msgstr "Zobrazovat tipy GUI"
+
+msgid "If disabled, no tooltips are shown."
+msgstr "Pokud je zakázáno, nebudou se zobrazovat žádné tipy."
+
+msgid "Tips timeout (ms)"
+msgstr "Časový limit tipů (ms)"
+
+msgid "Persistence time of tooltips, in milliseconds."
+msgstr "Doba trvání zobrazení tipů, v milisekundách."
+
+msgid "Load"
+msgstr "Načíst"
+
+# window title
+msgid "Load a playlist"
+msgstr "Načtení playlistu"
+
+# window title
+msgid "Save a playlist"
+msgstr "Uložení playlistu"
+
+# window title
+msgid "xine Playlist Editor"
+msgstr "Editor playlistu xine"
+
+msgid "playlist: couldn't find image for background\n"
+msgstr "playlist: nelze nalézt obrázek na pozadí\n"
+
+msgid "Move up selected MRL"
+msgstr "Posunutí vybraného MRL nahoru"
+
+msgid "Move down selected MRL"
+msgstr "Posunutí vybraného MRL dolů"
+
+msgid "Start playback of selected MRL"
+msgstr "Start přehrávání vybraného MRL"
+
+msgid "Delete selected MRL from playlist"
+msgstr "Smazání vybraného MRL z playlistu"
+
+msgid "Delete all entries in playlist"
+msgstr "Smazání všech položek v playlistu"
+
+msgid "Add one or more entries in playlist"
+msgstr "Přidání jedné nebo více položek do playlistu"
+
+msgid "Load saved playlist"
+msgstr "Načtení uloženého playlistu"
+
+msgid "Save playlist"
+msgstr "Uložení playlistu"
+
+msgid "Close playlist window"
+msgstr "Zavření okna playlistu"
+
+#. TRANSLATORS: only ASCII characters (skin)
+msgctxt "skin"
+msgid "Scan for:"
+msgstr "Hledani:"
+
+msgid "Direct MRL entry"
+msgstr "Přímé zadání MRL"
+
+msgid "Audio visualization plugin"
+msgstr "Zvukový vizualizační modul"
+
+msgid "Post audio plugin to used when playing streams without video"
+msgstr ""
+"Koncový zvukový modul, který se má použít při přehrávání sekvencí bez videa"
+
+#, c-format
+msgid "Entered value is out of bounds (%d>%d<%d)."
+msgstr "Zadaná hodnota je mimo rozsah (%d>%d<%d)."
+
+#, c-format
+msgid "Entered value is out of bounds (%e>%e<%e)."
+msgstr "Zadaná hodnota je mimo rozsah (%e>%e<%e)."
+
+msgid "parameter type POST_PARAM_TYPE_STRING not supported yet.\n"
+msgstr "Typ parametru POST_PARAM_TYPE_STRING ještě není podporován.\n"
+
+msgid "parameter type POST_PARAM_TYPE_STRINGLIST not supported yet.\n"
+msgstr "Typ parametru POST_PARAM_TYPE_STRINGLIST ještě není podporován.\n"
+
+msgid "No description available"
+msgstr "Nápověda není k dispozici"
+
+msgid "No Filter"
+msgstr "Žádný filtr"
+
+msgid "Plugin Help"
+msgstr "Nápověda k modulu"
+
+msgid "There is no parameter available for this plugin."
+msgstr "Pro tento modul není k dispozici žádný parametr."
+
+msgid "Video Chain Reaction"
+msgstr "Zřetězený účinek na video"
+
+msgid "Audio Chain Reaction"
+msgstr "Zřetězený účinek na zvuk"
+
+msgid "Enable"
+msgstr "Povolit"
+
+msgid "Deinterlace plugin."
+msgstr "Modul korekce prokládání"
+
+msgid ""
+"Plugin (with optional parameters) to use when deinterlace is used (plugin "
+"separator is ';')."
+msgstr ""
+"Modul (s volitelnými parametry), který se má použít pro korekci prokládání "
+"(oddělovací znak modulů je ';')."
+
+#, c-format
+msgid "Session %d isn't running.\n"
+msgstr "Relace %d neběží.\n"
+
+msgid "Important Notice"
+msgstr "Důležité upozornění"
+
+msgid ""
+"You changed some configuration value which require to restart xine to take "
+"effect."
+msgstr ""
+"Změnili jste některou konfigurační volbu, která vyžaduje restartování xine, "
+"aby měla účinek."
+
+msgid "No help available"
+msgstr "Nápověda není k dispozici"
+
+msgid ""
+"There is no configuration option available in this user experience level."
+msgstr "V této úrovni znalostí uživatele není k dispozici žádná volba."
+
+# window title
+msgid "xine Setup"
+msgstr "Nastavení xine"
+
+msgid "(*)  you need to restart xine for this setting to take effect"
+msgstr "(*)  potřebujete restartovat xine, aby mělo toto nastavení účinek"
+
+msgid "Skin theme"
+msgstr "Námět grafického skinu"
+
+#, c-format
+msgid "Failed to load %s/%s. Load fallback skin %s\n"
+msgstr "Nepodařilo se načíst %s/%s. Načte se náhradní skin %s.\n"
+
+#, c-format
+msgid "Failed to load %s/%s. Reload old skin '%s'.\n"
+msgstr "Nepodařilo se načíst %s/%s. Načte se znovu starý skin '%s'.\n"
+
+#, c-format
+msgid "Failed to load %s, wrong version. Load fallback skin '%s'.\n"
+msgstr ""
+"Nepodařilo se načíst %s, špatná verze. Použije se náhradní skin '%s'.\n"
+
+#, c-format
+msgid "No available skin found. Say goodbye.\n"
+msgstr "Nenalezeny žádné skiny. Konec.\n"
+
+msgid "gui skin theme"
+msgstr "Námět grafického skinu"
+
+msgid "Grapics quality"
+msgstr ""
+
+msgid "Trade speed for quality with some screen modes."
+msgstr ""
+
+#, c-format
+msgid "Ooch, gui.skin config entry isn't registered. Say goodbye.\n"
+msgstr "Jejda, konfigurační položka gui.skin není zaregistrovaná. Konec.\n"
+
+#, c-format
+msgid "Ooch, skin '%s' not found, use fallback '%s'.\n"
+msgstr "Jejda, skin '%s' nenalezen, použije se náhradní '%s'.\n"
+
+#, c-format
+msgid "Failed to load fallback skin. Check your installed skins. Exiting.\n"
+msgstr ""
+"Selhalo načtení náhradního skinu. Zkontrolujte vaše instalované skiny. "
+"Konec.\n"
+
+#, c-format
+msgid "Failed to load %s/%s. Exiting.\n"
+msgstr "Selhalo načtení %s/%s. Konec.\n"
+
+#, c-format
+msgid "Failed to load %s skin, wrong version. Load fallback skin '%s'.\n"
+msgstr ""
+"Selhalo načítání skinu %s, špatná verze. Načte se náhradní skin '%s'.\n"
+
+#, c-format
+msgid "Unable to retrieve skin list from %s: %s"
+msgstr "Nelze získat seznam skinů z %s: %s"
+
+#, c-format
+msgid "Unable to download '%s': %s"
+msgstr "Nelze stáhnout '%s': %s"
+
+#, c-format
+msgid "Unable to create '%s' directory: %s."
+msgstr "Nelze vytvořit adresář '%s': %s."
+
+#, c-format
+msgid "Unable to create '%s'."
+msgstr "Nelze vytvořit '%s'."
+
+#, c-format
+msgid "Skin %s correctly installed"
+msgstr "Skin %s korektně nainstalován"
+
+msgid "Be patient..."
+msgstr "Buďte trpěliví..."
+
+#, c-format
+msgid "Retrieving skin list from %s"
+msgstr "Získává se seznam skinů z %s"
+
+msgid "Choose a skin to download..."
+msgstr "Vyberte skin ke stáhnutí..."
+
+msgid "Error: "
+msgstr "Chyba:"
+
+msgid "PNG Parsing failed\n"
+msgstr "Zpracování PNG selhalo\n"
+
+msgid "xine_grab_video_frame.grab () failed\n"
+msgstr "xine_grab_video_frame.grab () selhalo\n"
+
+msgid "xine_new_grab_video_frame () failed\n"
+msgstr "xine_new_grab_video_frame () selhalo\n"
+
+msgid "Wrong image size: "
+msgstr "Špatná velikost obrazu: "
+
+msgid ". Snapshot aborted."
+msgstr ". Získávaní snímku zrušeno."
+
+msgid "File open failed"
+msgstr "Otevření souboru selhalo"
+
+msgid "png_create_write_struct() failed\n"
+msgstr "png_create_write_struct() selhalo\n"
+
+msgid "png_create_info_struct() failed\n"
+msgstr "png_create_info_struct() selhalo\n"
+
+msgid "File written: "
+msgstr "Soubor zapsán: "
+
+msgid "xine_get_current_frame() failed\n"
+msgstr "xine_get_current_frame() selhalo\n"
+
+msgid "prvt_image_alloc failed\n"
+msgstr "prvt_image_alloc selhalo\n"
+
+msgid "Framegrabber failed\n"
+msgstr "Framegrabber selhal\n"
+
+msgid "Not supported for this video out driver\n"
+msgstr "Není podporováno tímto výstupním ovladačem videa\n"
+
+msgid "Error: yuy2_fudge failed\n"
+msgstr "Chyba: yuy2_fudge selhalo\n"
+
+msgid "rgb_alloc() failed\n"
+msgstr "rgb_alloc() selhalo\n"
+
+msgid "xine Splash"
+msgstr "Úvodní obrázek xine"
+
+msgid "General"
+msgstr "Všeobecné"
+
+msgid "Misc"
+msgstr "Různé"
+
+msgid "Title: "
+msgstr "Název: "
+
+msgid "Comment: "
+msgstr "Komentář: "
+
+msgid "Artist: "
+msgstr "Autor: "
+
+msgid "Genre: "
+msgstr "Žánr: "
+
+msgid "Year: "
+msgstr "Rok: "
+
+msgid "Album: "
+msgstr "Album: "
+
+msgid "Input Plugin: "
+msgstr "Vstupní modul: "
+
+msgid "System Layer: "
+msgstr "Systémová vrstva: "
+
+msgid "Bitrate: "
+msgstr "Rychlost dat (bitů/s): "
+
+msgid "Frame Duration: "
+msgstr "Doba snímku: "
+
+msgid "Is Seekable: "
+msgstr "Nastavitelná pozice: "
+
+msgid "Has Chapters: "
+msgstr "Má kapitoly: "
+
+msgid "Ignore Spu: "
+msgstr "Ignorují se titulky: "
+
+msgid "Has Still: "
+msgstr "Je nehybné: "
+
+msgid "Has: "
+msgstr "Má: "
+
+msgid "Handled: "
+msgstr "Zpracováváno: "
+
+msgid "Ignore: "
+msgstr "Ignoruje se: "
+
+msgid "Codec: "
+msgstr "Kodek: "
+
+msgid "FourCC: "
+msgstr "FourCC: "
+
+msgid "Channel(s): "
+msgstr "Kanálů: "
+
+msgid "Resolution: "
+msgstr "Rozlišení: "
+
+msgid "Ratio: "
+msgstr "Poměr výšky a šířky: "
+
+msgid "Stream(s): "
+msgstr "Sekvencí: "
+
+msgid "Bits: "
+msgstr "Bitů: "
+
+msgid "Samplerate: "
+msgstr "Frekvence: "
+
+# window title
+msgid "Stream Information"
+msgstr "Informace o datech"
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Update"
+msgstr "Obnovit"
+
+msgid "nvtv TV output system"
+msgstr "Výstupní systém nvtv TV"
+
+msgid "Select which TV output system supported by your TV."
+msgstr "Vyberte, který výstupní systém TV je podporován vaší TV."
+
+msgid "Enable XRandr extension"
+msgstr "Povolit rozšíření XRandr"
+
+msgid ""
+"Enable the use of xrandr to autofit the screen to match the TV-resolution"
+msgstr ""
+"Povolit použití xrandr k automatickému přizpůsobení obrazovky rozlišení TV"
+
+msgid "Command to turn off TV out"
+msgstr "Příkaz k vypnutí TV výstupu"
+
+msgid "atitvout command line used to turn on TV output."
+msgstr "Příkazová řádka atitvout použitá k zapnutí TV výstupu."
+
+msgid "Command to turn on TV out"
+msgstr "Příkaz k zapnutí TV výstupu"
+
+msgid "TV Analog Video Parameters"
+msgstr "Parametry videa analogové TV"
+
+msgid "Input: "
+msgstr "Vstup: "
+
+msgid "Broadcast System: "
+msgstr "Systém vysílání: "
+
+msgid "Channel: "
+msgstr "Kanál: "
+
+msgid "Standard"
+msgstr "Standard"
+
+msgid "Frame Rate: "
+msgstr "Rychlost snímků: "
+
+msgid "Analog Standard: "
+msgstr "Analogový standard: "
+
+msgid "Frame Size"
+msgstr "Velikost snímku"
+
+msgid "MPEG2"
+msgstr "MPEG2"
+
+#, c-format
+msgid "videowin: output driver cannot select a working visual\n"
+msgstr "videowin: výstupní ovladač nemůže vybrat fungující zobrazení\n"
+
+#, c-format
+msgid "videowin: output driver overrides selected visual to visual id 0x%lx\n"
+msgstr "videowin: výstupní ovladač vybral zobrazení s ID 0x%lx\n"
+
+msgid ""
+"Screens to use in order to do a very fullscreen in xinerama mode. (example 0 "
+"2 3)"
+msgstr ""
+"Obrazovky, které se mají použít pro víceobrazovkový režim xinerama (příklad: "
+"0 2 3)."
+
+msgid ""
+"Example, if you want the display to expand on screen 0, 2 and 3, enter 0 2 3"
+msgstr ""
+"Příklad: jestliže chcete rozšířit plochu zobrazení na obrazovky 0, 2 a 3, "
+"zadejte 0 2 3"
+
+msgid "x coordinate for xinerama fullscreen (-8192 = autodetect)"
+msgstr ""
+"Souřadnice X pro celou obrazovku xinerama (-8192 = zjistit automaticky)"
+
+msgid "y coordinate for xinerama fullscreen (-8192 = autodetect)"
+msgstr ""
+"Souřadnice Y pro celou obrazovku xinerama (-8192 = zjistit automaticky)"
+
+msgid "width for xinerama fullscreen (-8192 = autodetect)"
+msgstr "Šířka pro celou obrazovku xinerama (-8192 = zjistit automaticky)"
+
+msgid "height for xinerama fullscreen (-8192 = autodetect)"
+msgstr "Výška pro celou obrazovku xinerama (-8192 = zjistit automaticky)"
+
+msgid "Name of video display"
+msgstr "Jméno obrazovky videa"
+
+msgid ""
+"Use this setting to configure to which display xine will show videos. When "
+"left blank, the main display will be used. Setting this option to something "
+"like ':0.1' or ':1' makes possible to display video and control on different "
+"screens (very useful for TV presentations)."
+msgstr ""
+"Použijte toto nastavení k nakonfigurování, do kterého display bude xine "
+"zobrazovat videa. Pokud pole ponecháte prázdné, použije se hlavní display. "
+"Nastavení této volby na např. ':0.1' nebo ':1' dává možnost zobrazit video a "
+"řízení na různých obrazovkách (velmi užitečné pro TV prezentace)."
+
+#, c-format
+msgid "Cannot open display '%s' for video. Falling back to primary display.\n"
+msgstr "Nelze otevřít display '%s' pro video. Použije je primární display.\n"
+
+#, c-format
+msgid "Cannot open any X11 display for video.\n"
+msgstr ""
+
+#, c-format
+msgid "Bad geometry '%s'\n"
+msgstr "Špatně zadaná velikost a umístění '%s'\n"
+
+msgid "xine Video Window"
+msgstr "Okno videa xine"
+
+msgid "xine Video Fullscreen Window"
+msgstr "Okno videa xine přes celou obrazovku"
+
+msgid "xine Video Borderless Window"
+msgstr "Okno videa xine bez okrajů"
+
+msgid "New stream sizes resize output window"
+msgstr "Měnit velikost výstupního okna podle rozměrů nového videa"
+
+msgid "Double size for small streams (require stream_resize_window)"
+msgstr "Dvojnásobná velikost pro malá videa (vyžaduje stream_resize_window)"
+
+msgid "use XVidModeExtension when switching to fullscreen"
+msgstr "Při přepnutí na celou obrazovku použít XVidModeExtension"
+
+msgid "log info"
+msgstr "log info"
+
+#, c-format
+msgid "There is no log entry for logging section '%s'.\n"
+msgstr "Pro logování sekce '%s' zde není žádná položka.\n"
+
+# window title
+msgid "xine Log Viewer"
+msgstr "Prohlížeč zpráv xine"
+
+msgid "Refresh"
+msgstr "Obnovit"
+
+#~ msgid "Open"
+#~ msgstr "Otevřít"
+
+#~ msgid "Stream"
+#~ msgstr "Sekvence"
+
+#~ msgid "Video/Postprocess"
+#~ msgstr "Video/Dodatečné zpracování"
+
+#~ msgid "Audio/Volume"
+#~ msgstr "Zvuk/Hlasitost"
+
+#~ msgid "Settings"
+#~ msgstr "Nastavení"
+
+#~ msgid "All files"
+#~ msgstr "Všechny soubory"
+
+#, fuzzy
+#~ msgid "All media files"
+#~ msgstr "Všechny známé titulky"
+
+#~ msgid "All subtitles"
+#~ msgstr "Všechny titulky"
+
+#~ msgid "All playlists"
+#~ msgstr "Všechny playlisty"
+
+#~ msgid "All extensions"
+#~ msgstr "Všechny přípony"
+
+#~ msgid "Do you really want to delete the file '%s%s%s' ?"
+#~ msgstr "Opravdu chcete smazat soubor '%s%s%s'?"
+
+#~ msgid "XF86VidMode Extension (%d.%d) detected, trying to use it.\n"
+#~ msgstr "Detekováno XF86VidMode Extension (%d.%d), zkusí se použít.\n"
+
+#~ msgid "XF86VidMode Extension: %d modelines found.\n"
+#~ msgstr "XF86VidMode Extension: nalezeno %d řádkových režimů.\n"
+
+#~ msgid "XF86VidModeModeLine %dx%d isn't valid: discarded.\n"
+#~ msgstr "XF86VidModeModeLine %dx%d není platný: zahozen.\n"
+
+#~ msgid ""
+#~ "XF86VidMode Extension: could not get list of available modelines. "
+#~ "Failed.\n"
+#~ msgstr ""
+#~ "XF86VidMode Extension: nelze získat seznam dostupných řádkových režimů. "
+#~ "Selhalo.\n"
+
+#~ msgid "XF86VidMode Extension: initialization failed, not using it.\n"
+#~ msgstr "XF86VidMode Extension: inicializace selhala, nepoužije se.\n"
+
+#~ msgid "XF86VidMode Extension: modeline switching failed.\n"
+#~ msgstr "XF86VidMode Extension: selhalo přepnutí řádkového režimu.\n"
+
+#~ msgid "Error"
+#~ msgstr "Chyba"
+
+#~ msgid "You can only delete alias entries."
+#~ msgstr "Můžete smazat pouze zastupující položky."
+
+#~ msgid "XAllocWMHints() failed\n"
+#~ msgstr "XAllocWMHints() selhalo\n"
+
+#~ msgid "Event Receiver Window:  Press keyboard keys to bind..."
+#~ msgstr "Okno k zachytávání událostí:  Tiskněte klávesy k přiřazení..."
+
+#~ msgid "XSendEvent(display, 0x%x ...) failed.\n"
+#~ msgstr "XSendEvent(display, 0x%x ...) selhalo.\n"
+
+#~ msgid "Warning"
+#~ msgstr "Varování"
+
+#~ msgid ""
+#~ "gui_main: selected visual %#lx does not exist, trying default visual\n"
+#~ msgstr "gui_main: vybrané zobrazení %#lx neexistuje, zkusí se standardní\n"
+
+#~ msgid "gui_main: couldn't find true color visual.\n"
+#~ msgstr "gui_main: nelze nalézt true color zobrazení.\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "XInitThreads failed - looks like you don't have a thread-safe xlib.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Selhalo XInitThreads - vypadá to, že vaše xlib není bezpečná s vlákny.\n"
+
+#~ msgid "Warning! Synchronized X activated - this is very slow...\n"
+#~ msgstr "Varování! Aktivován synchronizovaný X - tento způsob je pomalý...\n"
+
+#~ msgid "Unable to initialize Imlib\n"
+#~ msgstr "Nelze inicializovat Imlib\n"
+
+#~ msgid "Accept?"
+#~ msgstr "Přijmout?"
+
+#~ msgid "Bad visual '%s'\n"
+#~ msgstr "Špatné zobrazení '%s'\n"
+
+#~ msgid "Bad geometry '%s', see xine --help\n"
+#~ msgstr "Špatně zadaná velikost a umístění '%s', viz. xine --help\n"
+
+#~ msgid "Ooch, skin not found, use fallback '%s'.\n"
+#~ msgstr "Jejda, skin nenalezen, použije se náhradní '%s'.\n"
+
+#~ msgid "Noise reduction"
+#~ msgstr "Redukce šumu"
+
+#~ msgid "..."
+#~ msgstr "Více ..."
+
+#~ msgid "New Filter"
+#~ msgstr "Nový filtr"
+
+# window title
+#~ msgid "Event receiver window"
+#~ msgstr "Okno pro příjem událostí"
+
+#~ msgid "No Informations available."
+#~ msgstr "Informace nejsou k dispozici."
+
+#~ msgid "Ok"
+#~ msgstr "OK"
+
+#~ msgid "Use wm layer property to place window on top."
+#~ msgstr "Použít vlastnosti okenního manažeru k umístění okna na popředí"
+
+#~ msgid "Screensaver wakeup"
+#~ msgstr "Probouzení šetřiče obrazovky"
+
+#~ msgid "GUI visiblity"
+#~ msgstr "Viditelnost GUI"
+
+#~ msgid ""
+#~ "Key bindings of '%s' and '%s' are the same.\n"
+#~ "\n"
+#~ "What do you want to do with current key bindings?\n"
+#~ msgstr ""
+#~ "Klávesové zkratky '%s' a '%s' jsou stejné.\n"
+#~ "Co si přejete udělat s aktuálními klávesovými zkratkami ?\n"
+
+#~ msgid "%d:%.2d:%.2d (%.0f%%) of %d:%.2d:%.2d"
+#~ msgstr "%d:%.2d:%.2d (%.0f%%) z %d:%.2d:%.2d"
+
+#~ msgid "Total time: %02d:%02d:%02d"
+#~ msgstr "Celkový čas: %02d:%02d:%02d"
+
+#~ msgid "Error: %s\n"
+#~ msgstr "Chyba: %s\n"
+
+#~ msgid "  -p, --auto-play [opt]        Play on start. Can be followed by:\n"
+#~ msgstr ""
+#~ "  -p, --auto-play [opt]        Při startu začít přehrávat. Může "
+#~ "následovat:\n"
+
+#~ msgid "                    'f': in fullscreen mode.\n"
+#~ msgstr "                    'f': v celoobrazovkovém režimu.\n"
+
+#~ msgid "                    'h': hide GUI (panel, etc.).\n"
+#~ msgstr "                    'h': skrýt GUI (panel, atd.).\n"
+
+#~ msgid "                    'w': hide video window.\n"
+#~ msgstr "                    'w': skrýt okno s videem.\n"
+
+#~ msgid "                    'q': quit when play is done.\n"
+#~ msgstr "                    'q': skončit, když skončí přehrávání.\n"
+
+#~ msgid ""
+#~ "                    'd': retrieve playlist from DVD. (deprecated. use -s "
+#~ "DVD)\n"
+#~ msgstr ""
+#~ "                    'd': získat playlist z DVD. (raději použijte -s DVD)\n"
+
+#~ msgid ""
+#~ "                    'v': retrieve playlist from VCD. (deprecated. use -s "
+#~ "VCD)\n"
+#~ msgstr ""
+#~ "                    'v': získat playlist z VCD. (raději použijte -s VCD)\n"
+
+#~ msgid ""
+#~ "      --visual <class-or-id>   Use the specified X11 visual. <class-or-"
+#~ "id>\n"
+#~ msgstr ""
+#~ "      --visual <třída-nebo-id> Použít specifikované zobrazení X11.\n"
+
+#~ msgid "      --keymap [=option]       Display keymap. Option are:\n"
+#~ msgstr ""
+#~ "      --keymap [=volba]        Zobrazit mapu klávesnice. Volby jsou:\n"
+
+#~ msgid ""
+#~ "                                 'default': display default keymap "
+#~ "table,\n"
+#~ msgstr ""
+#~ "                                 'default': zobrazit implicitní mapu "
+#~ "klávesnice,\n"
+
+#~ msgid ""
+#~ "                                 'lirc': display draft of a .lircrc "
+#~ "config file.\n"
+#~ msgstr ""
+#~ "                                 'lirc': zobrazit vzorový konfigurační "
+#~ "soubor .lircrc.\n"
+
+#~ msgid ""
+#~ "                                 'remapped': user remapped keymap table.\n"
+#~ msgstr ""
+#~ "                                 'remapped': uživatelem pozměněnou mapu "
+#~ "klávesnice.\n"
+
+#~ msgid ""
+#~ "                                 'file:<filename>': use <filename> as "
+#~ "keymap.\n"
+#~ msgstr ""
+#~ "                                 'file:<soubor>': použít <soubor> jako "
+#~ "mapu klávesnice.\n"
+
+#~ msgid ""
+#~ "                                 -if no option is given, 'default' is "
+#~ "selected.\n"
+#~ msgstr ""
+#~ "                                 -jestliže není zadána žádná volba, je "
+#~ "vybráno 'default'.\n"
+
+#~ msgid "                                 -can be used more than one time.\n"
+#~ msgstr ""
+#~ "                                 -může být použito více než jednou.\n"
+
+#~ msgid ""
+#~ "  -l, --loop [=mode]           Set playlist loop mode (default: loop). "
+#~ "Modes are:\n"
+#~ msgstr ""
+#~ "  -l, --loop [=režim]          Nastavit režim opakování playlistu "
+#~ "(implicitně: loop). Režimy jsou:\n"
+
+#~ msgid "                                 'loop': loop entire playlist.\n"
+#~ msgstr "                                 'loop': opakovat celý playlist.\n"
+
+#~ msgid ""
+#~ "                                 'repeat': repeat current playlist "
+#~ "entry.\n"
+#~ msgstr ""
+#~ "                                 'repeat': opakovat aktuální položku "
+#~ "playlistu.\n"
+
+#~ msgid ""
+#~ "                                 'shuffle': select randomly a yet "
+#~ "unplayed entry from playlist\n"
+#~ msgstr ""
+#~ "                                 'shuffle': náhodně vybrat zatím "
+#~ "nepřehranou položku playlistu.\n"
+
+#~ msgid ""
+#~ "                                 'shuffle+': same as 'shuffle', but "
+#~ "indefinetely replay the playlist.\n"
+#~ msgstr ""
+#~ "                                 'shuffle+': stejně jako 'shuffle', ale "
+#~ "do nekonečna přehrávat playlist.\n"
+
+#~ msgid "  -S, --session <option1,option2,...>\n"
+#~ msgstr "  -S, --session <volba1,volba2,...>\n"
+
+#~ msgid ""
+#~ "                               Session managements. Options can be:\n"
+#~ msgstr "                               Správa relací. Volby mohou být:\n"
+
+#~ msgid "                    session=n   specify session <n> number,\n"
+#~ msgstr "                    session=n   specifikování čísla relace <n>,\n"
+
+#~ msgid "                    mrl=m       add mrl <m> to the playlist,\n"
+#~ msgstr "                    mrl=m       přidat MRL <m> do playlistu,\n"
+
+#~ msgid ""
+#~ "                    audio=c     select audio channel (<c>: 'next' or "
+#~ "'prev'),\n"
+#~ msgstr ""
+#~ "                    audio=k     vybrat zvukový kanál (<k>: 'next' nebo "
+#~ "'prev'),\n"
+
+#~ msgid ""
+#~ "                    spu=c       select spu channel (<c>: 'next' or "
+#~ "'prev'),\n"
+#~ msgstr ""
+#~ "                    spu=k       vybrat kanál s titulky (<k>:'next' nebo "
+#~ "'prev'),\n"
+
+#~ msgid "                    volume=v    set audio volume,\n"
+#~ msgstr "                    volume=v    nastavit hlasitost zvuku,\n"
+
+#~ msgid "                    amp=v       set amplification level,\n"
+#~ msgstr "                    amp=v       nastavit úroveň zesílení\n"
+
+#~ msgid ""
+#~ "                    loop=m      set loop mode (<m>: 'none' 'loop' "
+#~ "'repeat' 'shuffle' or 'shuffle+'),\n"
+#~ msgstr ""
+#~ "                    loop=r      nastavit režim opakování (<r>: 'none' "
+#~ "'loop' 'repeat' 'shuffle' nebo 'shuffle+'),\n"
+
+#~ msgid "                    (playlist|pl)=p\n"
+#~ msgstr "                    (playlist|pl)=p\n"
+
+#~ msgid "                                 <p> can be:\n"
+#~ msgstr "                                 <p> může být:\n"
+
+#~ msgid "                                   'clear'  clear the playlist,\n"
+#~ msgstr "                                   'clear': vyčistit playlist,\n"
+
+#~ msgid ""
+#~ "                                   'first'  play first entry in the "
+#~ "playlist,\n"
+#~ msgstr ""
+#~ "                                   'first'  přehrát první položku "
+#~ "playlistu,\n"
+
+#~ msgid ""
+#~ "                                   'prev'   play previous playlist "
+#~ "entry,\n"
+#~ msgstr ""
+#~ "                                   'prev': přehrát předchozí položku "
+#~ "playlistu,\n"
+
+#~ msgid ""
+#~ "                                   'next'   play next playlist entry,\n"
+#~ msgstr ""
+#~ "                                   'next': přehrát další položku "
+#~ "playlistu,\n"
+
+#~ msgid ""
+#~ "                                   'last'   play last entry in the "
+#~ "playlist,\n"
+#~ msgstr ""
+#~ "                                   'last'   přehrát poslední položku "
+#~ "playlistu,\n"
+
+#~ msgid ""
+#~ "                                   'load:s' load playlist file <s>,\n"
+#~ msgstr ""
+#~ "                                   'load:s' načíst soubor playlistu <s>,\n"
+
+#~ msgid ""
+#~ "                                   'stop'   stop playback at the end of "
+#~ "current playback.\n"
+#~ msgstr ""
+#~ "                                   'stop'   zastavit přehrávání na konci "
+#~ "aktuálního přehrávání.\n"
+
+#~ msgid ""
+#~ "                                   'cont'   continue playback at the end "
+#~ "of current playback.\n"
+#~ msgstr ""
+#~ "                                   'cont'   pokračovat v přehrávání na "
+#~ "konci aktuálního přehrávání.\n"
+
+#~ msgid "                    play, slow2, slow4, pause, fast2,\n"
+#~ msgstr "                    play, slow2, slow4, pause, fast2,\n"
+
+#~ msgid "                    fast4, stop, quit, fullscreen, eject.\n"
+#~ msgstr "                    fast4, stop, quit, fullscreen, eject.\n"
+
+#~ msgid ""
+#~ "  -r, --aspect-ratio <mode>    Set aspect ratio of video output. Modes "
+#~ "are:\n"
+#~ msgstr ""
+#~ "  -r, --aspect-ratio <režim>   Nastavit poměr stran výstupu videa. Režimy "
+#~ "jsou:\n"
+
+#~ msgid ""
+#~ "      --broadcast-port <port>  Set port of xine broadcaster (master "
+#~ "side)\n"
+#~ msgstr ""
+#~ "      --broadcast-port <port>  Nastavit port vysílače xine (strana "
+#~ "mastera)\n"
+
+#~ msgid "      --post <plugin>[:parameter=value][,...][;...]\n"
+#~ msgstr "      --post <modul>[:parametr=hodnota][,...][;...]\n"
+
+#~ msgid "                               Load one or many post plugin(s).\n"
+#~ msgstr ""
+#~ "                               Použít jeden nebo více koncových modulů.\n"
+
+#~ msgid "                               Parameters are comma separated.\n"
+#~ msgstr "                               Parametry jsou odděleny čárkou.\n"
+
+#~ msgid ""
+#~ "                               This option can be used more than one "
+#~ "time.\n"
+#~ msgstr ""
+#~ "                               Tato volba může být použita více než "
+#~ "jednou.\n"
+
+#~ msgid ""
+#~ "      --list-plugins [=type]   Display the list of all available "
+#~ "plugins,\n"
+#~ msgstr ""
+#~ "      --list-plugins [=typ]    Zobrazit seznam všech dostupných modulů,\n"
+
+#~ msgid "                               Optional <type> can be:\n"
+#~ msgstr "                               Volba <typ> může být:\n"
+
+#~ msgid "                    audio_out, video_out, demux, input, sub, post,\n"
+#~ msgstr ""
+#~ "                    audio_out, video_out, demux, input, sub, post,\n"
+
+#~ msgid "                    audio_decoder, video_decoder.\n"
+#~ msgstr "                    audio_decoder, video_decoder.\n"
+
+#~ msgid "examples for valid MRLs (media resource locator):\n"
+#~ msgstr "Příklady platných MRL (media resource locator):\n"
+
+#~ msgid "  File:  'path/foo.vob'\n"
+#~ msgstr " Soubor: 'cesta/soubor.vob'\n"
+
+#~ msgid "         '/path/foo.vob'\n"
+#~ msgstr "         '/cesta/soubor.vob'\n"
+
+#~ msgid "         'file://path/foo.vob'\n"
+#~ msgstr "         'file://cesta/soubor.vob'\n"
+
+#~ msgid "         'fifo://[[mpeg1|mpeg2]:/]path/foo'\n"
+#~ msgstr "         'fifo://[[mpeg1|mpeg2]:/]cesta/soubor'\n"
+
+#~ msgid "         'stdin://[mpeg1|mpeg2]' or '-' (mpeg2 only)\n"
+#~ msgstr "         'stdin://[mpeg1|mpeg2]' nebo '-' (pouze mpeg2)\n"
+
+#~ msgid "  DVD:   'dvd://VTS_01_2.VOB'\n"
+#~ msgstr "  DVD:   'dvd://VTS_01_2.VOB'\n"
+
+#~ msgid "  VCD:   'vcd://<track number>'\n"
+#~ msgstr "  VCD:   'vcd://<číslo stopy>'\n"
+
+#~ msgid "XServer Vendor: %s. Release: %d,\n"
+#~ msgstr "Dodavatel XServeru: %s. Vydání: %d,\n"
+
+#~ msgid "        Protocol Version: %d, Revision: %d,\n"
+#~ msgstr "        Verze protokolu: %d, revize: %d,\n"
+
+#~ msgid "        Available Screen(s): %d, using %d\n"
+#~ msgstr "        Dostupné obrazovky: %d, použije se %d\n"
+
+#~ msgid "        Depth: %d.\n"
+#~ msgstr "        Barevná hloubka: %d.\n"
+
+# TODO: XShmQueryVersion help
+#~ msgid "        XShmQueryVersion: %d.%d.\n"
+#~ msgstr "        XShmQueryVersion: %d.%d.\n"
+
+#~ msgid "sigprocmask() failed.\n"
+#~ msgstr "sigprocmask() selhalo.\n"
+
+# window title
+#~ msgid "xine video output"
+#~ msgstr "Výstup videa xine"
+
+#~ msgid "Stream/OSD Information"
+#~ msgstr "Sekvence/Informace v OSD"
+
+#~ msgid "Stream/Window Information..."
+#~ msgstr "Sekvence/Informace v okně"
+
+#~ msgid "Settings/Logs..."
+#~ msgstr "Nastavení/Zprávy..."
+
+#~ msgid "README"
+#~ msgstr "README"
+
+#~ msgid "FAQ"
+#~ msgstr "FAQ"
+
+#~ msgid "  -D, --deinterlace            Deinterlace video output\n"
+#~ msgstr "  -D, --deinterlace            Korekce prokládání výstupu videa\n"
+
+#~ msgid "Playlist file (%s) is valid (%s).\n"
+#~ msgstr "Soubor playlistu (%s) je platný (%s).\n"
+
+#~ msgid "Playlist '%s' saved.\n"
+#~ msgstr "Playlist '%s' uložen.\n"
+
+#~ msgid "Post audio plugin"
+#~ msgstr "Koncový zvukový modul"
+
+#~ msgid "Key Bindings"
+#~ msgstr "Kláv. zkratky"
+
+# window title
+#~ msgid "Xine Control Panel"
+#~ msgstr "Ovládací panel xine"
+
+#~ msgid "GUI font"
+#~ msgstr "Font GUI"
+
+# This message should match with FAQ_cs.
+#~ msgid "No video plugin available to decode '%s'."
+#~ msgstr "Žádný dostupný video modul k dekódování '%s'."
+
+#~ msgid "No audio plugin available to decode '%s'."
+#~ msgstr "Žádný dostupný zvukový modul k dekódování '%s'."
+
+#~ msgid "Display popup window on unhandled codecs"
+#~ msgstr "Zobrazit varovný dialog při neexistujících kodecích"
+
+#~ msgid "Can't read %s: %s\n"
+#~ msgstr "Nelze číst %s: %s\n"
+
+#~ msgid "unknown widget slider caller\n"
+#~ msgstr "neznámý volající widgetu posuvníku\n"
+
+#~ msgid "main: probing audio drivers...\n"
+#~ msgstr "main: zkouší se zvukové ovladače...\n"
+
+#~ msgid "main: trying to autoload '%s' audio driver: "
+#~ msgstr "main: zkouší se automaticky načíst zvukový ovladač '%s': "
+
+#~ msgid "main: ...worked, using '%s' audio driver.\n"
+#~ msgstr "main: ...funguje, použije se zvukový ovladač '%s'.\n"
+
+#~ msgid "main: the specified audio driver '%s' failed\n"
+#~ msgstr "main: specifikovaný zvukový ovladač '%s' selhal\n"
+
+#~ msgid "never"
+#~ msgstr "nikdy"
+
+#~ msgid "video only"
+#~ msgstr "jen video"
+
+#~ msgid "always"
+#~ msgstr "vždy"
